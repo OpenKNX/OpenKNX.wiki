@@ -18,7 +18,7 @@ Wird ein (oder mehrere) OFM von einer OpenKNX-Applikation (OAM - OpenKNX Applica
 
 Da ETS-Applikationen selbst kein Modularisierungskonzept bieten - es gibt nur genau ein großes XML, dass alle Daten enthalten muss - wird das Zusammenbauen der Applikation aus mehreren Teilen von einem Werkzeug unterstützt (OpenKNXproducer). 
 
-Das OpenKNX-Toolset erlaubt dadurch auf einfach Weise das zusammenbauen von Firmware (per include von Coding) und das zusammenbauen von Applikationen (per include von Applikations-XML). Dieser Prozess erlaubt auch auf einfache Weise ein Update einer Applikation+Firmware, wenn sich eines der beteiligten Module geändert haben sollte.
+Das OpenKNX-Toolset erlaubt dadurch auf einfache Weise das Zusammenbauen von Firmware (per include von Coding) und das Zusammenbauen von Applikationen (per include von Applikations-XML). Dieser Prozess erlaubt auch auf einfache Weise ein Update einer Applikation+Firmware, wenn sich eines der beteiligten Module geändert haben sollte.
 
 ## Problembeschreibung
 
@@ -32,7 +32,27 @@ Ein OFM muss für die Versionierung in src eine Datei zur Verfügung stellen, di
 
 ### Die Versionsdatei
 
-Die Namenskonvention für den Dateinamen ist ModuleVersion.h. Das OFM-VirtualButton würde somit die Datei
+Die Version eines OFM ist in der Datei library.json beschrieben. Dort gibt es einen Eintrag
+
+    "version": "1.9.3",
+
+Die Datei library.json ist eine Standard-Datei für platformio, in der nicht nur die Version, sondern auch Abhängigkeiten zu anderen Bibliotheken angegeben werden können. Ferner wird die Version aus der library.json auch auf der Konsole (Serial Monitor), in der ETS-Applikation (sofern vom Entwickler vorgesehen) und zukünftig auch im Diagnosemodus ausgegeben. Durch die Nutzung der Version für die OFM-Versionierung wird Mehrfachpflege vermieden.
+
+Allerdings muss die Version so gebildet werden, dass sie der Versionierung in der ETS genügt. Folgendes gilt bei einer Version *x.y.z*:
+
+* *x* ist die Major-Version und kann nur die Werte 0-15 annehmen
+* *y* ist die Minor-Version und kann nur die Werte 0-15 annehmen
+* *z* ist die Revision und kann jeden beliebigen Wert > 0 annehmen. *Z* wird nicht für die OFM-Versionierung herangezogen.
+
+Die Version sollte sich spätestens bei einem Release ändern. Wurde nur C++ Coding geändert, reicht es, die Revision zu erhöhen. Falls aber auch etwas an der ETS-Applikation des OFM geändert wurde (XML-Files), muss mindestens die Minor-Version erhöht werden. Falls die Minor-Version den Wert 15 hat, muss diese auf 0 gesetzt werden und die Major-Version erhöht werden.
+
+Auf diese Weise können (nur) 256 Versionen abgebildet werden. Außerdem führt jede Versionsänderung (Major/Minor, nicht Revision) zu einer Erhöhung der Version in **allen verwendenden Modulen**. Bitte also umsichtig mit Versionserhöhungen umgehen, also keine Testversionen als echte Versionen ausrollen.
+
+Sobald die Major-Version von 15 auf 16 erhöht werden müsste, muss über das weitere Versionsverfahren innerhalb des OpenKNX-Teams diskutiert werden. 
+
+### Der Versions-Header
+
+Die Versionsüberprüfung zur Compilezeit erfolgt über eine Datei ModuleVersion.h, die einfach in das OFM-Projekt eingebunden werden kann. Das Projekt OFM-VirtualButton würde somit die Datei
 
     src/ModuleVersion.h
 
@@ -40,29 +60,31 @@ enthalten.
 
 Der Inhalt der Datei ist:
 
-    // change this, if OFM changed its ETS-Application the way it influences the Application of an OAM
-    #define ModuleVersion 25 
+    #include "versions.h"
 
-    // Optional: change this if just coding is changed (bugfix in C++)
-    #define ModuleRevision 3 
+    // Change the following 3 lines and adopt to your module names 
+    #define ModuleVersion_ModuleName VirtualButton
+    #define ModuleVersion_knxprod_h VALUE(BTN_ModuleVersion)
+    #define ModuleVersion_versions_h MODULE_VirtualButton_ETS
 
     // ATTENTION: This file is evaluated during build, by OpenKNXproducer and some build scripts.
-    // Do not add any other information than the module version/revision of this OFM.
+    // No changes needed behind this point
+
     #define VALUE_TO_STRING(x) #x
     #define VALUE(x) VALUE_TO_STRING(x)
 
-    #if BTN_ModuleVersion != ModuleVersion
-    #pragma message "\n\n\nYou need to >>> INCREASE YOUR <<< ETS ApplicationVersion and manually synchronize op:verify of the LOG Module to ModuleVersion " VALUE(ModuleVersion) "\n\n( see https://github.com/OpenKNX/OpenKNX/wiki/Versionierung-von-Modulen-(OFM)#fehler-vom-compiler )\n\n\n"
+    #if ModuleVersion_knxprod_h != ModuleVersion_version_h
+        #pragma message "\n\n\nYou need to >>> INCREASE YOUR <<< ETS ApplicationVersion and manually synchronize op:verify of " ModuleVersion_ModuleName " to " VALUE(ModuleVersion_version_h) "\n\n(see https://github.com/OpenKNX/OpenKNX/wiki/Versionierung-von-Modulen-(OFM)#fehler-vom-compiler )\n\n\n"
         #pragma GCC error "\n\nETS Application Version problem (see next message)\n\n"
     #endif
 
-Dabei ist das #define ModuleVersion notwendig, die ModuleRevision ist optional (zu Dokumentationszwecken über reine Coding-Änderungen).
+Die ersten drei #define-Anweisungen sind für das jeweilige Modul anzupassen. Dabei sind
 
-Der Wertebereich für ModuleVersion ist der selbe wie der für ETS-Applikationen, XML-Tag "ApplicationVersion": 0-255. Der Wert sollte nur erhöht werden, wenn man im OFM an der Applikation etwas geändert hat, dass Auswirkungen auf die Nutzer (OAM) dieses OFM haben, da bei 255 Schluss ist! Man sollte auch immer bedenken, das eine Änderung dieses Wertes für alle nutzenden OAM eine Anpassung der eigenen Applikationsversion erfordert. Bitte also umsichtig mit Änderungen umgehen.
+1. Name des Moduls, wird nur für die Fehlermeldung verwendet, falls Versionen nicht übereinstimmen.
+2. Version des Moduls aus der knxprod.h-Datei, diese Version wird vom OpenKNXproducer generiert und besteht immer aus dem Modulpräfix, gefolgt von "ModuleVersion".
+3. Version des Moduls aus der versions.h-Datei. Diese wird vom Prepare-Step während Firmware-Build-Prozesses generiert und enthält die Version, die in der library.json angegeben worden ist, konvertiert in den Nummernbereich der ETS. Der Name besteht immer aus "MODULE", gefolgt von Namen des Moduls, gefolgt von "ETS".
 
-Die ModuleRevision hat den Wertebereich von 0-31, angelehnt an den Revisions-Wertebereich in der ETS.
-
-Das Coding nach "ATTENTION" sorgt nur für eine halbwegs menschenwürdige Fehlermeldung beim Build und einem Buid-Abbruch und muss nicht angepasst werden. 
+Das Coding nach "ATTENTION" sorgt nur für eine halbwegs menschenwürdige Fehlermeldung beim Build und einem Build-Abbruch und muss nicht angepasst werden. 
 
 ### Die Nutzung der Versionsdatei im OFM
 
@@ -74,25 +96,9 @@ In dieser Datei muss die Versionsdatei per #include eingefügt werden. Wichtig i
 
     #include "OpenKNX.h"
 
-    #inlcude "ModuleVersion.h"
+    #include "ModuleVersion.h"
 
 (Die Leerzeile ist auch wichtig, sie verhindert, dass die Includereihenfolge beim Speichern automatisch umsortiert wird).
-
-### Zusätzliche Nutzung der Version (optional)
-
-Da die Versionsdatei sowieso schon in der Hauptdatei referenziert wird, und die dort implementierte Klasse von OpenKNX::Module ableitet, kann diese Klasse eine Version implementieren
-
-    const std::string version() override;
-
-Per default bekommt man als Version die library-Version und den git-hash, wenn man aber ModuleVersion und ModuleRevision zurückgibt, bekommt man eine semantische Version (diese wird auf der Console zur Laufzeit ausgegeben):
-
-    const std::string VirtualButtonModule::version()
-    {
-        // do not use any string functions, especially strigstream, it uses 120k Flash
-        char lVersion[9];
-        // example implementation using ModuleVersion and ModuleRevision will be provided
-        return lVersion; // would be "1.9.3" for ModuleVersion 25 and Revision 3
-    }
 
 ## Nutzung der Version des OFM im einem OAM
 
@@ -106,21 +112,23 @@ Um die Versionierung auf OAM Ebene zu aktivieren, muss in der XML-Hauptdatei (da
 wird
 
     <op:define prefix="BTN" header="VirtualButtonModuleKnxprod.h" NumChannels="10" KoOffset="400" ModuleType="2">
-        <op:verify File="../lib/OFM-VirtualButton/src/ModuleVersion.h" ModuleVersion="25" />
+        <op:verify File="../lib/OFM-VirtualButton/library.json" ModuleVersion="25" />
     </op:define>
 
 Dabei bedeuten
 
 * op:verify - neuer Tag, der OpenKNXproducer anweist, die Version eines benutzten OFM zu prüfen
-* File - Dateiname der .h-Datei, die das **#define ModuleVersion** enthält. Der Pfad sollte immer relativ formuliert werden.
+* File - Dateiname (mit vollständigem - **relativen** - Pfad) der library.json-Datei, die den **version**-String enthält.
 * Version - (optional) - Enthält die Version, mit der die OAM-Applikation das letzte mal compiliert wurde. Für den Fall, dass die Version in der .h-Datei und die hier angegebene nicht gleich sind, meldet der OpenKNXproducer einen Fehler. 
 Für den Fall, dass die Version nicht angegeben wurde, wird immer die aktuellste Version angenommen und es gibt keine Fehlermeldung, sondern eine Warnung. Das ist ein Modus, der während der Entwicklung helfen kann, wenn man intensiv am UI arbeitet, an vielen Stellen ändert und nicht immer von Versionierungsfehlern tangiert werden will. **Das sollte man im produktiven Betrieb nicht nutzen**
 
-* Regex - (optional) Falls in der .h-Datei die Version nicht über eine Variable **ModuleVersion** sondern über ein anderes Konstrukt definiert wird, kann hier ein Regex stehen, dass dieses Konstrukt findet. Der Default für Regex ist 
+* Regex - (optional) Falls in der library.json-Datei die Version über ein anderes Konstrukt definiert wird, kann hier ein Regex stehen, dass dieses Konstrukt findet. Der Default für Regex ist (Notation für ein xml-File):
   
-        #define\s*ModuleVersion\s*(\d{1,3})"
+        \s&quot;version&quot;:\s&quot;(\d{1,2}).(\d{1,2}).*&quot;,
 
-> **WICHTIG:** Diese Funktionalität steht erst ab der Version 2.3.5 des OpenKNXproducer zur Verfügung.
+
+
+> **WICHTIG:** Diese Funktionalität steht erst ab der Version 2.4.0 des OpenKNXproducer zur Verfügung.
 ### Zusammenfassung
 
 Mit dem Einbinden eines passenden ModuleVersion.h Files auf der OFM-Seite und der Erweiterung des **op:define**-Tags mit **op:verify** auf der OAM-Seite wird die Infrastruktur so erweitert, dass sowohl beim Bauen der Firmware (compilieren) wie auch beim Bauen der ETS-Applikation (OpenKNXproducer) Versionsunstimmigkeiten erkannt werden, die sonst zur Laufzeit zu unerwarteten Auswirkungen führen können.
@@ -136,7 +144,7 @@ Der Compiler meldet
         ETS Application Version problem (see next message)
 
         You need to >>> INCREASE YOUR <<< ETS ApplicationVersion and manually 
-        synchronize op:verify to ModuleVersion 25
+        synchronize op:verify of VirtualButton to ModuleVersion 25
 
         ( see https://github.com/OpenKNX/OpenKNX/wiki/Versionierung-von-Modulen-(OFM)#fehler-vom-compiler )
 
@@ -158,19 +166,21 @@ Der OpenKNXproducer meldet
 Im Prinzip realisieren die obigen Ergänzungen eine 3-Punkte-Prüfung. 
 
 
-Wenn der OpenKNXproducer innerhalb eines op:define einen op:verify-Tag findet, liest er zuerst das angegebene File und holt sich daraus anhand des angegebenen Regex die ModuleVersion raus. In dem knxprod.h-File, dass der OpenKNXproducer für die Firmware generiert, wird ein Eintrag "#define ***Modulpräfix***_ModuleVersion ***gelesene Version***" generiert, in unserem Beispiel
+Wenn der OpenKNXproducer innerhalb eines op:define einen op:verify-Tag findet, liest er zuerst das angegebene File (library.json) und holt sich daraus anhand des angegebenen Regex die version raus. Diese Version (Major/Minor) wird in die ETS-Repräsentation umgerechnet und in dem knxprod.h-File, dass der OpenKNXproducer für die Firmware generiert, wird ein Eintrag "#define ***Modulpräfix***_ModuleVersion ***gelesene Version***" generiert, in unserem Beispiel
 
     #define BTN_ModuleVersion 25
 
-Das ist letztendlich genau das, was in dem ModuleVersion.h-File steht, nur ergänzt durch den Modulpräfix. Durch dieses Define kann beim Compilieren der Firmware die in dem ModuleVersion.h-File enthaltene Prüfung funktionieren:
+Beim Compilieren gibt es einen Prepare-Schritt, der aus der Version in der library.json
+ein passendes #define MODULE_[Modulname]_ETS in der versions.h erzeugt.
+Durch dieses Define kann beim Compilieren der Firmware die in dem ModuleVersion.h-File enthaltene Prüfung funktionieren:
 
-    #if BTN_ModuleVersion != ModuleVersion
+    #if ModuleVersion_knxprod_h != ModuleVersion_versions_h
 
-Hat sich an *ModuleVersion* was geändert, ohne dass der OpenKNXproducer gelaufen ist, ist in der knxprod.h noch ein *BTN_ModuleVersion* mit einem alten Wert enthalten und das Compilieren schlägt fehl. 
+Hat sich an *ModuleVersion_versions_h* was geändert, ohne dass der OpenKNXproducer gelaufen ist, ist in der knxprod.h noch ein *BTN_ModuleVersion* mit einem alten Wert enthalten und das Compilieren schlägt fehl. 
 
 Somit muss man erst einmal den OpenKNXproducer laufen lassen, der dann einen neuen *BTN_ModuleVersion*-Eintrag generiert, der aber auch noch die neuste knxprod.h generiert und eine neue ETS-Applikation mit dem aktuellsten Stand baut.
 
-Nachdem der OpenKNXproducer das .h-File gelesen hat, vergleicht er den Wert auch mit dem Wert von ModuleVersion, der in dem op:verify-Tag angegeben ist. Wenn die Versionen unterschiedlich sind, bedeutet das (indirekter Schluss), dass die Applikationsversion des OAM nicht korrekt ist (weil sich ja das darunterliegende OFM geändert hat).
+Nachdem der OpenKNXproducer das library.json-File gelesen hat, vergleicht er den Wert auch mit dem Wert von ModuleVersion, der in dem op:verify-Tag angegeben ist. Wenn die Versionen unterschiedlich sind, bedeutet das (indirekter Schluss), dass die Applikationsversion des OAM nicht korrekt ist (weil sich ja das darunterliegende OFM geändert hat).
 
 Bei einem Unterschied muss man manuell die Version anpassen, wobei man dabei auch immer die Applikationsversion des OAM erhöhen muss. Das ist auch der Grund, warum dieser Schritt manuell zu erfolgen hat.
 
