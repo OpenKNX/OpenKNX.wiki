@@ -62,10 +62,12 @@ Der Inhalt der Datei ist:
 
     #include "versions.h"
 
-    // Change the following 3 lines and adopt to your module names 
-    #define ModuleVersion_ModuleName VirtualButton
-    #define ModuleVersion_knxprod_h VALUE(BTN_ModuleVersion)
-    #define ModuleVersion_versions_h MODULE_VirtualButton_ETS
+    //////////////////////////////////////////////////////////////
+    // Change the following 3 lines and adopt to your module names
+    ////////////////////////////////////////////////////////////// 
+    #define ModuleVersion_ModuleName <PutYourModuleName>
+    #define ModuleVersion_knxprod_h VALUE(XXX_ModuleVersion)
+    #define ModuleVersion_versions_h MODULE_<PutYourModuleName>_ETS
 
     // ATTENTION: This file is evaluated during build, by OpenKNXproducer and some build scripts.
     // No changes needed behind this point
