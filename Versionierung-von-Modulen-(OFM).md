@@ -8,7 +8,7 @@ Derzeit gibt es bereits Module, die einfach in andere Applikationen integrierbar
 
 * OFM-LogicModule - universelle Logik
 * OFM-PresenceModule - virtueller Präsenzmelder
-* OFM-FileTransferModule - erlaubt Applikationsupdate über den KNX-Bus sowie den Dateiaustausch mit dem onboard Speicher.
+* OFM-FileTransferModule - erlaubt Dateitransfers inkl. Applikationsupdate über den KNX-Bus
 * OFM-VirtualButton - virtueller Taster
 * OFM-BinaryInput - generischer Binäreingang
 
