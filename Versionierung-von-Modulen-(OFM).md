@@ -52,9 +52,9 @@ Sobald die Major-Version von 15 auf 16 erhöht werden müsste, muss über das we
 
 ### Der Versions-Header
 
-Die Versionsüberprüfung zur Compilezeit erfolgt über eine Datei ModuleVersion.h, die einfach in das OFM-Projekt eingebunden werden kann. Das Projekt OFM-VirtualButton würde somit die Datei
+Die Versionsüberprüfung zur Compilezeit erfolgt über eine Datei ModuleVersionCheck.h, die einfach in das OFM-Projekt eingebunden werden kann. Das Projekt OFM-VirtualButton würde somit die Datei
 
-    src/ModuleVersion.h
+    src/ModuleVersionCheck.h
 
 enthalten. 
 
@@ -98,7 +98,7 @@ In dieser Datei muss die Versionsdatei per #include eingefügt werden. Wichtig i
 
     #include "OpenKNX.h"
 
-    #include "ModuleVersion.h"
+    #include "ModuleVersionCheck.h"
 
 (Die Leerzeile ist auch wichtig, sie verhindert, dass die Includereihenfolge beim Speichern automatisch umsortiert wird).
 
@@ -133,7 +133,7 @@ Für den Fall, dass die Version nicht angegeben wurde, wird immer die aktuellste
 > **WICHTIG:** Diese Funktionalität steht erst ab der Version 2.4.0 des OpenKNXproducer zur Verfügung.
 ### Zusammenfassung
 
-Mit dem Einbinden eines passenden ModuleVersion.h Files auf der OFM-Seite und der Erweiterung des **op:define**-Tags mit **op:verify** auf der OAM-Seite wird die Infrastruktur so erweitert, dass sowohl beim Bauen der Firmware (compilieren) wie auch beim Bauen der ETS-Applikation (OpenKNXproducer) Versionsunstimmigkeiten erkannt werden, die sonst zur Laufzeit zu unerwarteten Auswirkungen führen können.
+Mit dem Einbinden eines passenden ModuleVersionCheck.h Files auf der OFM-Seite und der Erweiterung des **op:define**-Tags mit **op:verify** auf der OAM-Seite wird die Infrastruktur so erweitert, dass sowohl beim Bauen der Firmware (compilieren) wie auch beim Bauen der ETS-Applikation (OpenKNXproducer) Versionsunstimmigkeiten erkannt werden, die sonst zur Laufzeit zu unerwarteten Auswirkungen führen können.
 
 ## Vorgehen bei einer aus der Versionsprüfung resultierenden Fehlermeldung
 
@@ -174,7 +174,7 @@ Wenn der OpenKNXproducer innerhalb eines op:define einen op:verify-Tag findet, l
 
 Beim Compilieren gibt es einen Prepare-Schritt, der aus der Version in der library.json
 ein passendes #define MODULE_[Modulname]_ETS in der versions.h erzeugt.
-Durch dieses Define kann beim Compilieren der Firmware die in dem ModuleVersion.h-File enthaltene Prüfung funktionieren:
+Durch dieses Define kann beim Compilieren der Firmware die in dem ModuleVersionCheck.h-File enthaltene Prüfung funktionieren:
 
     #if ModuleVersion_knxprod_h != ModuleVersion_versions_h
 
