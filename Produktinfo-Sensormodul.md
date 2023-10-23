@@ -62,6 +62,8 @@ Zur Hardwareplattform gilt das gleiche wie beim [Logikmodul](Logikmodul-%E2%80%9
 Die Software läuft auf folgender Hardware "out-of-the-box":
 
 * **Smart-MF Sensormodul** [www.smart-mf.de](https://www.smart-mf.de), als virtueller Präsenzmelder, um die Applikationen von alten oder unzuverlässigen Präsenzmeldern zu verbessern. Das Sensormodul ist als v3.1 (SAMD) und als v4.0 (RP2040) verfügbar.
+* **1TE-RP2040-Smart-MF** [www.smart-mf.de](https://www.smart-mf.de), in allen 3 Varianten (Logikmodul, Präsenzmelder und 1-Wire-Modul).
+* **Smart-MF RealPresence** [www.smart-mf.de](https://www.smart-mf.de), als vollständiger Präsenzmelder, der auch Personen ohne Bewegung zuverlässig erkennt (RP2040)
 
 ## Verwendet
 
@@ -84,6 +86,9 @@ Es gibt 3 Varianten des Sensormoduls:
 Eine detaillierte Änderungshistorie findet ihr immer am Anfang der [Applikationsbeschreibung-Sensor](../../OAM-SensorModule/blob/main/doc/Applikationsbeschreibung-Sensor.md#änderungshistorie).
 
 Im Folgenden werden nur größere Änderungen aufgeführt:
+
+### Firmware 1.5.2, Applikation 1.5
+* Neue Hardware **Smart-MF RealPresence** ist als Beta hinzugekommen. Damit ist es technisch möglich, mehr als nur Helligkeit über den RealPresence auswerten zu lassen.
 
 ### Firmware 1.1.3, Applikation 1.1
 
