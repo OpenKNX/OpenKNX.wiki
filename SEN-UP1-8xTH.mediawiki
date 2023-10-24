@@ -26,7 +26,7 @@ With FDM print they normally not needed.
 
 == Software ==
 
-there is no release yet, but a working alpha version can be build from the [https://github.com/OpenKNX/SEN-UP1-8xTH repo].
+* [https://github.com/OpenKNX/SEN-UP1-8xTH/releases/tag/0.1.0-release Firmware V0.1.0]
 
 == User Documentation ==
 
@@ -35,6 +35,7 @@ there is no release yet, but a working alpha version can be build from the [http
 
 
 === Firmware ===
+* [https://github.com/OpenKNX/SEN-UP1-8xTH/tree/main Repository]
 
 === Ressources ===
 * [https://github.com/OpenKNX/SEN-UP1-8xTH/blob/main/doc/SEN-UP1-8xTH_V00.02.sch.pdf Schematic V00.02]
