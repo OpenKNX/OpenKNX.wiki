@@ -16,7 +16,7 @@ Open PowerShell
 > **IMPORTANT:** You should not use PowerShell ISE (the development environment for PowerShell) except you know what you do.
 
 Go to your favorite development directory. For PIO the default is `~/Documents/PlatformIO/Projects`
-In case it is not there (because you never created a PlatformIO project before), you can create ist with
+In case it is not there (because you never created a PlatformIO project before), you can create it with
 
     mkdir ~/Documents/PlatformIO/Projects
 
