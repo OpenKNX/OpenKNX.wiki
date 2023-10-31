@@ -35,7 +35,7 @@ Please read [[How to create an OpenKNX device]]
 we agreed to use 0xA000 to 0xAFFF:
 <table>
 <tr><th>AppId HEX</th><th>AppId DEC</th><th>Manufacturer</th></tr>
-<tr><td>0xA000 to 0xA0FF</td><td>40960 to 41215</td><td><a href="#mumpf">mumpf</a></td></tr>
+<tr><td>0xA000 to 0xA0FF</td><td>40960 to 41215</td><td><a href="https://github.com/mumpf">mumpf</a></td></tr>
 <tr><td>0xA100 to 0xA1FF</td><td>41216 to 41471</td><td><a href="https://github.com/Ing-Dom">Ing-Dom</a></td></tr>
 <tr><td>0xA200 to 0xA2FF</td><td>41472 to 41727</td><td><a href="https://github.com/Smart-MF">Masifi</a></td></tr>
 <tr><td>0xA300 to 0xA3FF</td><td>41728 to 41983</td><td><a href="https://github.com/traxanos">traxanos</a></td></tr>
