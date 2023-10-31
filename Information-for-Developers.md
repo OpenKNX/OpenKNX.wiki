@@ -29,11 +29,12 @@ Get information about our versioning tools.
 
  - [OpenKNXproducer](https://github.com/OpenKNX/OpenKNXproducer)  
 Here you have full control of your knxprod by writing direct in xml.  
-You can multiply channels and use other modules.
+You can multiply channels and use other openknx modules.
  - [Kaenx-Creator](https://github.com/OpenKNX/Kaenx-Creator)  
 Create your knxprod with a UI.  
 Don't mind the memory or ids they will be calculated automaticly.
- - [Information about KnxProd](/OpenKNX/OpenKNX/wiki/Information-about-KnxProd)
+ - [Information about KnxProd](/OpenKNX/OpenKNX/wiki/Information-about-KnxProd)  
+ApplicationNumber, ApplicationVersion, Loadprocedures , OrderNumber, OpenKNXproducer
 
 
 ### Hardware Deveopement
