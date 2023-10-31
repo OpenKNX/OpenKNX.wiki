@@ -1,5 +1,5 @@
 ### Setup Environment and Build first firmware
-If you want to setup your environment please follow the steps 1 to 4 under Software Development.  
+If you want to setup your environment please follow the steps 1 to 3 under Software Development.  
 Pleas make sure you also read [[Information for Users]].
 
 ***
