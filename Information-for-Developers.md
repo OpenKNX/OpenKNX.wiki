@@ -1,35 +1,45 @@
-## Quick Start Guide
-
 ### Setup Environment and Build first firmware
+If you want to setup your environment please follow the steps 1 to 4 under Software Development.  
+Pleas make sure you also read [[Information for Users]].
 
-1. See [[Information for Users]]
-2. [[Installation of OpenKNX development environment for PlatformIO (PIO)]]
-3. [[Getting (cloning) an OpenKNX Project from Github]]
-4. [[Building an OpenKNX project locally on your PC]]
-
-## Reference
+***
 
 ### General
 
- - [Naming Conventions](Naming-Conventions)
- - [[Repository structure]]
+ - [Naming Conventions](Naming-Conventions)  
+If you want to create a new repo please use our naming conventions.
+ - [[Repository structure]]  
+This is how we organize our repos.
 
 ### Software Developement
 
- - [[Installation of OpenKNX development environment for PlatformIO (PIO)]]
- - [[Getting (cloning) an OpenKNX Project from Github]]
- - [[Building an OpenKNX project locally on your PC]]
- - [[In Circuit Debugging]]
- - [[Versionierung von Modulen (OFM)]]
+ - [[Installation of OpenKNX development environment for PlatformIO (PIO)]]  
+Get your environment ready for building openknx firmware.  
+You will set up Powershell and Git CLI.
+ - [[Getting (cloning) an OpenKNX Project from Github]]  
+Clone your first OpenKNX repo and restore a build system with our powershell scripts.
+ - [[Building an OpenKNX project locally on your PC]]  
+Build and upload your first firmware with the builtin PlatformIO tasks.
+ - [[In Circuit Debugging]]  
+Some helpful information if you want to debug your device.
+ - [[Versionierung von Modulen (OFM)]]  
+Get information about our versioning tools.
 
 ### KNX Product Database (knxprod)
 
- - [OpenKNXproducer](https://github.com/OpenKNX/OpenKNXproducer)
- - [Kaenx-Creator](https://github.com/OpenKNX/Kaenx-Creator)
+ - [OpenKNXproducer](https://github.com/OpenKNX/OpenKNXproducer)  
+Here you have full control of your knxprod by writing direct in xml.  
+You can multiply channels and use other modules.
+ - [Kaenx-Creator](https://github.com/OpenKNX/Kaenx-Creator)  
+Create your knxprod with a UI.  
+Don't mind the memory or ids they will be calculated automaticly.
  - [Information about KnxProd](/OpenKNX/OpenKNX/wiki/Information-about-KnxProd)
 
 
 ### Hardware Deveopement
 
- - [[Hardware Toolchain]]
- - [[OpenKNX KiCad Lib]]
+ - [[Hardware Toolchain]]  
+A list of tools we use.  
+(KiCAD, FreeCAD, ...)
+ - [[OpenKNX KiCad Lib]]  
+A lib of our PCBs (NanoBCU, ...) to use in KiCAD.
