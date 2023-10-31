@@ -33,36 +33,52 @@ To prevent collisions of IDs in the event of the merging and multiplication of m
 Please read [[How to create an OpenKNX device]]
 
 we agreed to use 0xA000 to 0xAFFF:
+<table>
+<tr><th>AppId HEX</th><th>AppId DEC</th><th>Manufacturer</th></tr>
+<tr><td>0xA000 to 0xA0FF</td><td>40960 to 41215</td><td><a href="#mumpf">mumpf</a></td></tr>
+<tr><td>0xA100 to 0xA1FF</td><td>41216 to 41471</td><td><a href="https://github.com/Ing-Dom">Ing-Dom</a></td></tr>
+<tr><td>0xA200 to 0xA2FF</td><td>41472 to 41727</td><td><a href="https://github.com/Smart-MF">Masifi</a></td></tr>
+<tr><td>0xA300 to 0xA3FF</td><td>41728 to 41983</td><td><a href="https://github.com/traxanos">traxanos</a></td></tr>
+<tr><td>0xA400 to 0xA4FF</td><td>41984 to 42239</td><td><a href="https://github.com/thewhobox">thewhobox</a></td></tr>
+<tr><td>0xA500 to 0xA5FF</td><td>42240 to 42495</td><td>damic</td></tr>
+<tr><td>0xAA00 to 0xAA0F</td><td>43520 to 43535</td><td><a href="https://github.com/ecarjat">ecarjat</a></td></tr>
+<tr><td>0xAC00 to 0xACFF</td><td>44032 to 44287</td><td><a href="https://github.com/cornelius-koepp">cornelius-koepp</a></td></tr>
+<tr><td>0xAE00 to 0xAE28</td><td>44544 to 44584</td><td><a href="https://github.com/ginkel">ginkel</a></td></tr>
+<tr><td>0xAE29 to 0xAE69</td><td>44585 to 44649</td><td><a href="https://github.com/mgeramb">mgeramb</a></td></tr>
+<tr><td colspan="3"></td></tr>
+<tr><td>0xAF00 to 0xAFFF</td><td>44800 to 45055</td><td>No public usage</td></tr>
+</table>
 
-* 0xA000 to 0xA0FF (40960 to 41215): reserved for [https://github.com/mumpf mumpf]
-* 0xA100 to 0xA1FF (41216 to 41471): reserved for [https://github.com/Ing-Dom Ing-Dom]
-* 0xA200 to 0xA2FF (41472 to 41727): reserved for [https://github.com/Smart-MF Masifi]
-* 0xA300 to 0xA3FF (41728 to 41983): reserved for [https://github.com/traxanos traxanos]
-* 0xA400 to 0xA4FF (41984 to 42239): reserved for [https://github.com/thewhobox thewhobox]
-* 0xA500 to 0xA5FF (42240 to 42495): reserved for damic
-* 0xAA00 to 0xAA0F (43520 to 43535): reserved for [https://github.com/ecarjat ecarjat]
-* 0xAC00 to 0xACFF (44032 to 44287): reserved for Cornelius 
-* 0xAE00 to 0xAE28 (44544 to 44584): reserved for [https://github.com/ginkel ginkel]
-* 0xAE29 to 0xAE69 (44585 to 44649): reserved for [https://github.com/mgeramb mgeramb]
-* 0xAF00 to 0xAFFF (44800 to 45055): reserved for Testing/Debugging etc... (no public usage)
+
 
 Following ApplicationNumbers are already in use:
 
-* 0xA000 (40960) - PresenceModule ([https://github.com/mumpf mumpf])
-* 0xA002 (40962) - PresenceModule-Big ([https://github.com/mumpf mumpf])
-* 0xA010 (40976) - SensorModule-Wire ([https://github.com/mumpf mumpf])
-* 0xA012 (40978) - SensorModule-Big ([https://github.com/mumpf mumpf])
-* 0xA020 (40992) - OneWireGateway ([https://github.com/mumpf mumpf])
-* 0xA030 (41008) - LogicModule ([https://github.com/mumpf mumpf])
-* 0xA040 (41024) - SensorModule-Vpm ([https://github.com/mumpf mumpf])
-* 0xA200 (41472) - EnocenGateway ([https://github.com/Smart-MF Masifi])
-* 0xA210 (41488) - GardenControl ([https://github.com/Smart-MF Masifi])
-* 0xA220 (41504) - 28CH Binäreingang ([https://github.com/Smart-MF Masifi])
-* 0xA230 (41520) - ModbusGateway ([https://github.com/Smart-MF Masifi])
-* 0xA300 (41728) - SoundModul ([https://github.com/traxanos traxanos])
-* 0xA400 (41984) - IrModul ([https://github.com/thewhobox thewhobox])
-* 0xA401 (41985) - DaliGW ([https://github.com/thewhobox thewhobox])
-* 0xAE2A (44586) - SmartHomeBridge ([https://github.com/mgeramb mgeramb])
+<table>
+<tr><th>AppId HEX</th><th>AppId DEC</th><th>App Name</th><th>Repository</th></tr>
+<tr><th colspan="4"><a id="mumpf" href="https://github.com/mumpf">mumpf</a></th></tr>
+<tr><td>0xA000</td><td>40960</td><td>PresenceModule-Big</td><td><a href="https://github.com/OpenKNX/OAM-PresenceModule">Link</a></td></tr>
+<tr><td>0xA002</td><td>40962</td><td>SensorModule-Wire</td><td></td></tr>
+<tr><td>0xA010</td><td>40976</td><td></td><td></td></tr>
+<tr><td>0xA012</td><td>40978</td><td>SensorModule-Big</td><td><a href="https://github.com/OpenKNX/OAM-SensorModule">Link</a></td></tr>
+<tr><td>0xA020</td><td>40992</td><td>OneWireGateway</td><td><a href="https://github.com/OpenKNX/OAM-OneWireModule">Link</a></td></tr>
+<tr><td>0xA030</td><td>41008</td><td>LogicModule</td><td><a href="https://github.com/OpenKNX/OAM-LogicModule">Link</a></td></tr>
+<tr><td>0xA040</td><td>41024</td><td>SensorModule-Vpm</td><td><a href="https://github.com/OpenKNX/OAM-SensorVpmModule">Link</a></td></tr>
+<tr><th colspan="4"><a id="Masifi" href="https://github.com/Smart-MF">Masifi</a></th></tr>
+<tr><td>0xA200</td><td>41472</td><td>EnocenGateway</td><td><a href="https://github.com/OpenKNX/OAM-EnoceanGateway">Link</a></td></tr>
+<tr><td>0xA210</td><td>41488</td><td>GardenControl</td><td></td></tr>
+<tr><td>0xA220</td><td>41504</td><td>28CH Binäreingang</td><td></td></tr>
+<tr><td>0xA230</td><td>41520</td><td>ModbusGateway</td><td><a href="https://github.com/OpenKNX/OAM-ModbusGateway">Link</a></td></tr>
+<tr><th colspan="4"><a id="traxanos" href="https://github.com/traxanos">traxanos</a></th></tr>
+<tr><td>0xA300</td><td>41728</td><td>SoundModul</td><td></td></tr>
+<tr><td>0xA302</td><td>41730</td><td>VirtualButton</td><td><a href="https://github.com/OpenKNX/OAM-VirtualButton">Link</a></td></tr>
+<tr><th colspan="4"><a id="thewhobox" href="https://github.com/thewhobox">thewhobox</a></th></tr>
+<tr><td>0xA400</td><td>41984</td><td>IrModul</td><td></td></tr>
+<tr><td>0xA401</td><td>41985</td><td>DaliGW</td><td><a href="https://github.com/OpenKNX/GW-REG1-Dali">Link</a></td></tr>
+<tr><th colspan="4"><a id="cornelius-koepp" href="https://github.com/cornelius-koepp">cornelius-koepp</a></th></tr>
+<tr><td>0xAC0B</td><td>44043</td><td>StateEngine</td><td><a href="https://github.com/OpenKNX/OAM-StateEngine">Link</a></td></tr>
+<tr><th colspan="4"><a id="mgeramb" href="https://github.com/mgeramb">mgeramb</a></th></tr>
+<tr><td>0xAE2A</td><td>44586</td><td>SmartHomeBridge</td><td><a href="https://github.com/OpenKNX/OAM-SmartHomeBridge">Link</a></td></tr>
+</table>
 
 === ApplicationVersion ===
 ApplicationVersion (im XML -> angezeigt in der ETS):
@@ -136,12 +152,8 @@ OrderNumber="15-15", in der Product-Id muss dann "....15.2D15..." stehen.
 
 == Tools ==
 
-There are some tools for creating/modifying knxprods:
-
-* [[https://github.com/mumpf/multiply-channels]] Infos [https://knx-user-forum.de/forum/%C3%B6ffentlicher-bereich/knx-eib-forum/diy-do-it-yourself/1414532-commandline-tool-f%C3%BCr-knx-mit-ets-projekt KNX-User-Forum]
-* [[https://github.com/OpenKNX/Kaenx-Creator]] Infos [https://knx-user-forum.de/forum/projektforen/openknx/1778683-kaenx-creator-erstelle-knx-produktdatenbanken-mit-gui KNX-User-Forum]
-* [[https://github.com/thelsing/CreateKnxProd]]
-* [[https://github.com/knxprodeditor/KNXprodEditor]]
+There are some tools for creating/modifying knxprods.  
+You can find them <a href="https://github.com/OpenKNX/OpenKNX/wiki/Information-for-Developers#knx-product-database-knxprod">here</a>.  
 
 == Misc ==
 
