@@ -9,7 +9,7 @@
 (OGM-Common, OFM-FileTransferModule, ...)
 
 ### [Applications](https://github.com/OpenKNX/OpenKNX/wiki/Application-Overview)
-(LogicModule, PresenceModule, SOM-UP, ...  
+(LogicModule, PresenceModule, SOM-UP, ...)
 
 ### [Devices](https://github.com/OpenKNX/OpenKNX/wiki/Device-Overview)
 (REG1-Base, REG1-Module, SEN-UP1-8xTH, ...)
