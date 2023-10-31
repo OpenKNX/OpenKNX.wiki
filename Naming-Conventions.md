@@ -41,7 +41,7 @@ all devices should be named reagrding this rules
 * SEN-UP1-8xTH
 * TAS-UP1-TouchRGB
 * LED-REG9-24x24V
-* GW-DALI
+* GW-REG-DALI
 
 ## Software modules
 
@@ -54,7 +54,8 @@ The following prefixes will classify the repositories:
 
 ## Manufacturer ID 
 
-OpenKNX uses 0x00 FA
+OpenKNX uses 0x00 FA  
+For more information abotu Application ID see [here](https://github.com/OpenKNX/OpenKNX/wiki/Information-about-KnxProd)
 
 ##  Hardware Type 
 
