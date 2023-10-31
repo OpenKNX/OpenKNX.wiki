@@ -55,7 +55,7 @@ Following ApplicationNumbers are already in use:
 
 <table>
 <tr><th>AppId HEX</th><th>AppId DEC</th><th>App Name</th><th>Repository</th></tr>
-<tr><th colspan="4"><a id="mumpf" href="https://github.com/mumpf">mumpf</a></th></tr>
+<tr><th colspan="4"><a name="mumpf" href="https://github.com/mumpf">mumpf</a></th></tr>
 <tr><td>0xA000</td><td>40960</td><td>PresenceModule-Big</td><td><a href="https://github.com/OpenKNX/OAM-PresenceModule">Link</a></td></tr>
 <tr><td>0xA002</td><td>40962</td><td>SensorModule-Wire</td><td></td></tr>
 <tr><td>0xA010</td><td>40976</td><td></td><td></td></tr>
