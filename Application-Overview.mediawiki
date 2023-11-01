@@ -1,14 +1,18 @@
+Eine OpenKNX Applikationen besteht aus einer Produktdatenbank (knxprod) sowie einer Firmware (ggf. für mehrere Hardware-Plattfrmen vorkompiliert) für ein OpenKNX-Device (Gerät).
+
+Das ist eine Übersicht über alle existierenden OpenKNX Applikationen.
+
 <table>
 <tr><th colspan="2">AppId</th><th rowspan=2">App Name</th><th rowspan=2">Description</th><th rowspan=2">Status</th><th rowspan=2">Repository</th></tr>
 <tr><th>HEX</th><th>DEC</th></tr>
-<tr><th colspan="4"><a name="mumpf" href="https://github.com/mumpf">mumpf</a></th></tr>
+<tr><th colspan="6"><a name="mumpf" href="https://github.com/mumpf">mumpf</a></th></tr>
 <tr><td>0xA000</td><td>40960</td><td>PresenceModule-Big</td><td></td><td></td><td><a href="https://github.com/OpenKNX/OAM-PresenceModule">OAM-PresenceModule</a></td></tr>
 <tr><td>0xA002</td><td>40962</td><td>SensorModule-Wire</td><td></td><td></td><td></td></tr>
 <tr><td>0xA010</td><td>40976</td><td></td><td></td><td></td><td></td></tr>
 <tr><td>0xA012</td><td>40978</td><td>SensorModule-Big</td><td></td><td></td><td><a href="https://github.com/OpenKNX/OAM-SensorModule">OAM-SensorModule</a></td></tr>
 <tr><td>0xA020</td><td>40992</td><td>OneWireGateway</td><td></td><td></td><td><a href="https://github.com/OpenKNX/OAM-OneWireModule">OAM-OneWireModule</a></td></tr>
 <tr><td>0xA030</td><td>41008</td><td>LogicModule</td><td></td><td></td><td><a href="https://github.com/OpenKNX/OAM-LogicModule">OAM-LogicModule</a></td></tr>
-<tr><td>0xA040</td><td>41024</td><td>SensorModule-Vpm</td><td></td><td></td><td><a href="https://github.com/OpenKNX/OAM-SensorVpmModule">/OAM-SensorVpmModule</a></td></tr>
+<tr><td>0xA040</td><td>41024</td><td>SensorModule-Vpm</td><td></td><td></td><td><a href="https://github.com/OpenKNX/OAM-SensorVpmModule">OAM-SensorVpmModule</a></td></tr>
 <tr><th colspan="6"><a name="ing-dom" href="https://github.com/Ing-Dom">Ing-Dom</a></th></tr>
 <tr><td>0xA102</td><td>41219</td><td>SEN-UP1-8xTH</td><td>8(16)-kanaliger Temperatur/Feuchte Sensor</td><td>Public Beta</td><td><a href="https://github.com/OpenKNX/SEN-UP1-8xTH">SEN-UP1-8xTH</a></td></tr>
 <tr><th colspan="6"><a id="Masifi" href="https://github.com/Smart-MF">Masifi</a></th></tr>
