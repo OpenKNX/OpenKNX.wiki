@@ -8,7 +8,7 @@
 ### [Modules List](https://github.com/OpenKNX/OpenKNX/wiki/OpenKNX-Modules)
 [Common](https://github.com/OpenKNX/OGM-Common) - [FileTransferModule](https://github.com/OpenKNX/OFM-FileTransferModule)
 ***
-### [Applications](https://github.com/OpenKNX/OpenKNX/wiki/Information-about-KnxProd#user-content-ApplicationNumber)
+### [Applications](https://github.com/OpenKNX/OpenKNX/wiki/Application-Overview)
 [LogicModule](https://github.com/OpenKNX/OAM-LogicModule) - [PresenceModule](https://github.com/OpenKNX/OAM-PresenceModule) - [SOM-UP](https://github.com/OpenKNX/SOM-UP)
 ***
 ### [Devices](https://github.com/OpenKNX/OpenKNX/wiki/Device-Overview)
