@@ -14,7 +14,9 @@ Das ist eine Übersicht über alle existierenden OpenKNX Applikationen.
 <tr><td>0xA030</td><td>41008</td><td>LogicModule</td><td></td><td></td><td><a href="https://github.com/OpenKNX/OAM-LogicModule">OAM-LogicModule</a></td></tr>
 <tr><td>0xA040</td><td>41024</td><td>SensorModule-Vpm</td><td></td><td></td><td><a href="https://github.com/OpenKNX/OAM-SensorVpmModule">OAM-SensorVpmModule</a></td></tr>
 <tr><th colspan="6"><a name="ing-dom" href="https://github.com/Ing-Dom">Ing-Dom</a></th></tr>
-<tr><td>0xA102</td><td>41219</td><td>SEN-UP1-8xTH</td><td>8(16)-kanaliger Temperatur/Feuchte Sensor</td><td>Public Beta</td><td><a href="https://github.com/OpenKNX/SEN-UP1-8xTH">SEN-UP1-8xTH</a></td></tr>
+<tr><td>0xA102</td><td>41218</td><td>SEN-UP1-8xTH</td><td>8(16)-fach Temp/Hum-Sensor (alt. Binäreingänge)</td><td>Public Beta</td><td><a href="https://github.com/OpenKNX/SEN-UP1-8xTH">SEN-UP1-8xTH</a></td></tr>
+<tr><td>0xA10A</td><td>41226</td><td>TAS-UP1-Touch-BE</td><td>LED-Touch-Taster mit Temp/Hum-Sensor und Binäreingängen</td><td>Alpha</td><td></td></tr>
+<tr><td>0xA11E</td><td>41246</td><td>IP-Router</td><td>IP-Router (IP-TP Koppler)</td><td>Closed Beta</td><td></td></tr>
 <tr><th colspan="6"><a id="Masifi" href="https://github.com/Smart-MF">Masifi</a></th></tr>
 <tr><td>0xA200</td><td>41472</td><td>EnocenGateway</td><td></td><td></td><td><a href="https://github.com/OpenKNX/OAM-EnoceanGateway">OAM-EnoceanGateway</a></td></tr>
 <tr><td>0xA210</td><td>41488</td><td>GardenControl</td><td></td><td></td><td><a href="https://github.com/OpenKNX/BEM-GardenControl">BEM-GardenControl</a></td></tr>
