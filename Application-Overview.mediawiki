@@ -44,11 +44,14 @@ Das ist eine Übersicht über alle existierenden OpenKNX Applikationen.
 
 <tr><th colspan="7"><a id="traxanos" href="https://github.com/traxanos">traxanos</a></th></tr>
 <tr><td>0xA302</td><td>41730</td><td>VirtualButton</td><td></td><td></td><td><a href="https://github.com/OpenKNX/OAM-VirtualButton">OAM-VirtualButton</a></td><td></td></tr>
+
 <tr><th colspan="7"><a id="thewhobox" href="https://github.com/thewhobox">thewhobox</a></th></tr>
-<tr><td>0xA400</td><td>41984</td><td>IrModul</td><td>Empfangen und Senden von IR Codes. </td><td>Closed Beta</td><td></td><td>UP1 IR</td></tr>
-<tr><td>0xA401</td><td>41985</td><td>GW-REG1-Dali</td><td>Dali Gateway mit einer Dali Linie</td><td>Beta</td><td><a href="https://github.com/OpenKNX/GW-REG1-Dali">GW-REG1-Dali</a></td><td>REG1 mit Dali-Appl</td></tr>
+<tr><td>0xA400</td><td>41984</td><td>IrModul</td><td>Empfangen und Senden von IR Codes.</td><td>Closed Beta</td><td><a href="https://github.com/OpenKNX/GW-UP1-IR">GW-UP1-IR</a></td><td>GW-UP1-IR</td></tr>
+<tr><td>0xA401</td><td>41985</td><td>GW-REG1-Dali</td><td>Dali Gateway mit einer Dali Linie</td><td>Beta</td><td><a href="https://github.com/OpenKNX/GW-REG1-Dali">GW-REG1-Dali</a></td><td>GW-REG1-Dali</td></tr>
+
 <tr><th colspan="7"><a id="cornelius-koepp" href="https://github.com/cornelius-koepp">cornelius-koepp</a></th></tr>
 <tr><td>0xAC0B</td><td>44043</td><td>StateEngine</td><td></td><td></td><td><a href="https://github.com/OpenKNX/OAM-StateEngine">OAM-StateEngine</a></td><td></td></tr>
+
 <tr><th colspan="7"><a id="mgeramb" href="https://github.com/mgeramb">mgeramb</a></th></tr>
 <tr><td>0xAE2A</td><td>44586</td><td>SmartHomeBridge</td><td></td><td></td><td><a href="https://github.com/OpenKNX/OAM-SmartHomeBridge">OAM-SmartHomeBridge</a></td><td></td></tr>
 </table>
