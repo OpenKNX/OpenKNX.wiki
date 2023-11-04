@@ -6,12 +6,11 @@ Ein OpenKNX Device ist eine Hardware die vollständig definiert ist und eine Ope
 
 {| class="wikitable" style="margin:auto"
 |-
-! Bild !! Name !! Beschreibung !! BUILDFLAG !! Status !! System !! Applications !! Quelle
+! Bild !! Name !! Beschreibung !! Status !! System !! Applications !! Quelle
 |-
 | [[media/devices/SEN-UP1-8xTH.thumb.jpg]]
 | [[SEN-UP1-8xTH]]
 | KNX-TP1 Unterputz-Sensormodul mit 8 herausgeführten I2C-Kanälen, 3.3V und GND. Technisch sind 16 ESD-geschützte GPIOs mit optionalen PullUps auf den externen Klemmen verfügbar.
-| -
 | Public Beta
 | [[OpenKNX-UP1|UP1]]
 | SEN-UP1-8xTH
@@ -20,7 +19,6 @@ Ein OpenKNX Device ist eine Hardware die vollständig definiert ist und eine Ope
 | [[media/devices/REG1-Base-V1.thumb.jpg]]
 | [[REG1-Base]]
 | KNX-TP1 Reiheneinbaugerät für 35mm Hutschiene. Mit herausgeführtem I2C/UART-Kanal, 3.3V und GND. Ideale Basis für Applikationen mit keinem oder wenig IO-Bedarf.
-| OKNXHW_REG1_BASE OKNXHW_REG1_BASE_V1 
 | Public Beta
 | [[OpenKNX-REG1|REG1]]
 | Logic
@@ -30,7 +28,6 @@ Presence
 | [[media/devices/REG1-Base-IP.thumb.jpg]]
 | [[REG1-Base-IP]]
 | KNX-IP Reiheneinbaugerät für 35mm Hutschiene. Ideale Basis für Applikationen mit hohem Datenaufkommen und ohne IO-Bedarf.
-| OKNXHW_REG1_BASE_IP
 | Public Beta
 | [[OpenKNX-REG1|REG1]]
 | Logic *1
@@ -40,7 +37,6 @@ Presence *1
 | [[media/devices/REG1-Eth-V1.thumb.jpg]]
 | [[REG1-Eth]]
 | KNX-TP Reiheneinbaugerät für 35mm Hutschiene und REG1-App-Eth Erweiterung mit 10/100Base-T Ethernet. Komplett busversorgt. Ideale Basis für Interoperabilität zwischen KNX und IP-Welt
-| OKNXHW_REG1_ETH_V1
 | Public Beta
 | [[OpenKNX-REG1|REG1]]
 | IP-Router *1
