@@ -53,5 +53,5 @@ Das ist eine Übersicht über alle existierenden OpenKNX Applikationen.
 <tr><td>0xAC0B</td><td>44043</td><td>StateEngine</td><td></td><td></td><td><a href="https://github.com/OpenKNX/OAM-StateEngine">OAM-StateEngine</a></td><td></td></tr>
 
 <tr><th colspan="7"><a id="mgeramb" href="https://github.com/mgeramb">mgeramb</a></th></tr>
-<tr><td>0xAE2A</td><td>44586</td><td>SmartHomeBridge</td><td></td><td></td><td><a href="https://github.com/OpenKNX/OAM-SmartHomeBridge">OAM-SmartHomeBridge</a></td><td></td></tr>
+<tr><td>0xAE2A</td><td>44586</td><td>SmartHomeBridge</td><td></td>KNX Geräte in Apple HomeKit und mit Alexa (Philips Hue Emulation) verwenden<td></td><td><a href="https://github.com/OpenKNX/OAM-SmartHomeBridge">OAM-SmartHomeBridge</a></td><td></td></tr>
 </table>
