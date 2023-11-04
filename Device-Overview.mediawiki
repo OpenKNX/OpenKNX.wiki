@@ -1,5 +1,5 @@
 === OpenKNX Device ===
-Ein OpenKNX Device ist eine Hardware die vollständig definiert ist und eine OpenKNX Application ausführen kann.
+Ein OpenKNX Device ist eine komplette Hardware die eine OpenKNX Application ausführen kann.
 
 === Übersicht ===
 (ohne Anspruch auf Vollständigkeit)
