@@ -15,18 +15,20 @@
 {| class="wikitable" style="margin:auto"
 |+ OpenKNX Devices
 |-
-! Bild !! Name !! Beschreibung !! Status !! System !! Quelle
+! Bild !! Name !! Beschreibung !! BUILDFLAG !! Status !! System !! Quelle
 |-
 | [[https://github.com/OpenKNX/SEN-UP1-8xTH/blob/main/doc/SEN-UP1-8xTH_V00.10_complete_kit_assembled.jpg|width=150px]]
 | SEN-UP1-8xTH
 | KNX-TP1 Unterputz-Sensormodul mit 8 herausgeführten I2C-Kanälen, 3.3V und GND. Technisch sind 16 ESD-geschützte GPIOs mit optionalen PullUps auf den externen Klemmen verfügbar.
+| -
 | Public Beta
 | [[OpenKNX-UP1|UP1]]
 | Ing-Dom
 |-
 | [[https://github.com/OpenKNX/SEN-UP1-8xTH/blob/main/doc/SEN-UP1-8xTH_V00.10_complete_kit_assembled.jpg|width=150px]]
 | REG1-Base
-| KNX-TP1 Reiheneinbaugerät für 35mm Hutschiene. Mit herausgeführtem I2C/UART-Kanal, 3.3V und GND. Ideale Basis für Applikationen mit keinem oder wenig IO-Bedarf. 
+| KNX-TP1 Reiheneinbaugerät für 35mm Hutschiene. Mit herausgeführtem I2C/UART-Kanal, 3.3V und GND. Ideale Basis für Applikationen mit keinem oder wenig IO-Bedarf.
+| OKNXHW_REG1_BASE OKNXHW_REG1_BASE_V1 
 | Public Beta
 | [[OpenKNX-REG1|REG1]]
 | Ing-Dom
