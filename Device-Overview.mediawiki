@@ -1,3 +1,19 @@
+{| class="wikitable" style="margin:auto"
+|-
+! Bild !! Name !! Status !! System !! Applications !! Quelle
+|-
+| rowspan="2" | [[media/devices/SEN-UP1-8xTH.thumb.jpg]]
+| [[SEN-UP1-8xTH]]
+| Public Beta
+| [[OpenKNX-UP1|UP1]]
+| SEN-UP1-8xTH
+| Ing-Dom
+|-
+| colspan="5" |KNX-TP1 Unterputz-Sensormodul mit 8 herausgeführten I2C-Kanälen, 3.3V und GND. Technisch sind 16 ESD-geschützte GPIOs mit optionalen PullUps auf den externen Klemmen verfügbar.
+|}
+
+
+
 === OpenKNX Device ===
 Ein OpenKNX Device ist eine komplette Hardware die eine OpenKNX Application ausführen kann.
 
@@ -43,22 +59,7 @@ Presence *1
 | Ing-Dom
 |}
 
-{| class="wikitable" style="margin:auto"
-|-
-! Bild !! Name / Beschreibung !! Status !! System !! Applications !! Quelle
-|-
-| rowspan="2" | [[media/devices/SEN-UP1-8xTH.thumb.jpg]]
-| [[SEN-UP1-8xTH]]
-| 
-| Public Beta
-| [[OpenKNX-UP1|UP1]]
-| SEN-UP1-8xTH
-| Ing-Dom
-|-
-| colspan="2" |KNX-TP1 Unterputz-Sensormodul mit 8 herausgeführten I2C-Kanälen, 3.3V und GND. Technisch sind 16 ESD-geschützte GPIOs mit optionalen PullUps auf den externen Klemmen verfügbar.
-|
-|
-|}
+
 
 
  *1: geplant
