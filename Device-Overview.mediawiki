@@ -13,7 +13,7 @@ Ein OpenKNX Device ist eine komplette Hardware die eine OpenKNX Application ausf
 | Public Beta
 | [[OpenKNX-UP1|UP1]]
 | [[SEN-UP1-8xTH]]
-| Ing-Dom
+| [[Bezugsquelle-Ing-Dom|Ing-Dom]]
 |-
 | colspan="5" |KNX-TP1 Unterputz-Sensormodul mit 8 herausgeführten I2C-Kanälen, 3.3V und GND. Technisch sind 16 ESD-geschützte GPIOs mit optionalen PullUps auf den externen Klemmen verfügbar.
 |-
@@ -23,7 +23,7 @@ Ein OpenKNX Device ist eine komplette Hardware die eine OpenKNX Application ausf
 | [[OpenKNX-REG1|REG1]]
 | [https://github.com/OpenKNX/OAM-LogicModule LogicModule] ‎<br />
 [https://github.com/OpenKNX/OAM-PresenceModule PresenceModule ]
-| Ing-Dom
+| [[Bezugsquelle-Ing-Dom|Ing-Dom]]
 |-
 | colspan="5" |KNX-TP1 Reiheneinbaugerät für 35mm Hutschiene. Mit herausgeführtem I2C/UART-Kanal, 3.3V und GND. Ideale Basis für Applikationen mit keinem oder wenig IO-Bedarf.
 |-
@@ -33,7 +33,7 @@ Ein OpenKNX Device ist eine komplette Hardware die eine OpenKNX Application ausf
 | [[OpenKNX-REG1|REG1]]
 | [https://github.com/OpenKNX/OAM-LogicModule LogicModule] *1 ‎<br />
 [https://github.com/OpenKNX/OAM-PresenceModule PresenceModule] *1
-| Ing-Dom
+| [[Bezugsquelle-Ing-Dom|Ing-Dom]]
 |-
 | colspan="5" |KNX-IP Reiheneinbaugerät für 35mm Hutschiene. Ideale Basis für Applikationen mit hohem Datenaufkommen und ohne IO-Bedarf. Auch für Anwendung abseits KNX anwendbar.
 |-
@@ -42,7 +42,7 @@ Ein OpenKNX Device ist eine komplette Hardware die eine OpenKNX Application ausf
 | Public Beta
 | [[OpenKNX-REG1|REG1]]
 | IP-Router *1
-| Ing-Dom
+| [[Bezugsquelle-Ing-Dom|Ing-Dom]]
 |-
 | colspan="5" |KNX-TP Reiheneinbaugerät für 35mm Hutschiene und REG1-App-Eth Erweiterung mit 10/100Base-T Ethernet. Komplett busversorgt. Ideale Basis für Interoperabilität zwischen KNX und IP-Welt.
 |}
