@@ -24,11 +24,11 @@ Das ist eine Übersicht über alle existierenden OpenKNX Applikationen.
 
 <tr><th colspan="7"><a name="ing-dom" href="https://github.com/Ing-Dom">Ing-Dom</a></th></tr>
 
-<tr><td>0xA102</td><td>41218</td><td>SEN-UP1-8xTH</td><td>8(16)-fach Temp/Hum-Sensor (alt. Binäreingänge)</td><td>Public Beta</td><td><a href="https://github.com/OpenKNX/SEN-UP1-8xTH">SEN-UP1-8xTH</a></td><td>SEN-UP1-8xTH</td></tr>
+<tr><td>0xA102</td><td>41218</td><td>SEN-UP1-8xTH</td><td>8(16)-fach Temp/Hum-Sensor (alt. Binäreingänge)</td><td>Public Beta</td><td><a href="https://github.com/OpenKNX/SEN-UP1-8xTH">SEN-UP1-8xTH</a></td><td>[[SEN-UP1-8xTH]]</td></tr>
 
-<tr><td>0xA10A</td><td>41226</td><td>TAS-UP1-Touch-BE</td><td>LED-Touch-Taster mit Temp/Hum-Sensor und Binäreingängen</td><td>Alpha</td><td></td><td>TAS-UP1-Touch-BE</td></tr>
+<tr><td>0xA10A</td><td>41226</td><td>TAS-UP1-Touch-BE</td><td>LED-Touch-Taster mit Temp/Hum-Sensor und Binäreingängen</td><td>Alpha</td><td></td><td>[[TAS-UP1-Touch-BE]]</td></tr>
 
-<tr><td>0xA11E</td><td>41246</td><td>IP-Router</td><td>IP-Router (IP-TP Koppler)</td><td>Closed Beta</td><td></td><td>REG1-Base-Eth</td></tr>
+<tr><td>0xA11E</td><td>41246</td><td>IP-Router</td><td>IP-Router (IP-TP Koppler)</td><td>Closed Beta</td><td></td><td>[[REG1-Eth]]</td></tr>
 
 <tr><th colspan="7"><a id="Masifi" href="https://github.com/Smart-MF">Masifi</a></th></tr>
 
