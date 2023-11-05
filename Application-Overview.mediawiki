@@ -59,4 +59,6 @@ Das ist eine Übersicht über alle existierenden OpenKNX Applikationen.
 
 <tr><td></td><td></td><td>Internet Wetter Info</td><td>OpenWeatherMap Daten auf den KNX Bus</td><td>Geplant</td><td></td><td>ESP32 Dev Board + Nano BCU</td></tr>
 
+<tr><td></td><td></td><td>Beschattungssteuerung</td><td>Beschattungssteuerung</td><td>Geplant</td><td></td><td></td></tr>
+
 </table>
