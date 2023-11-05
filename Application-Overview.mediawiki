@@ -5,30 +5,34 @@ Eine OpenKNX Applicationen besteht aus einer Produktdatenbank (knxprod) sowie ei
 (ohne Anspruch auf Vollständigkeit)
 
 {| class="wikitable" style="margin:auto"
+
+<!-- ############################## mumpf 0xA0 ############################## -->
 |-
 ! ID !! Application !! Status !! Entwickler !! Repo !! Device
+|-
+! colspan="6" |0xA0 mumpf
 
 |-
 | rowspan="2" | 0xA000
-| <b>[[Präsenzmelder]]</b>
+| <b>Präsenzmelder</b>
 | 
 | [https://github.com/mumpf mumpf]
 | [https://github.com/OpenKNX/OAM-PresenceModule OAM-PresenceModule]
 | [https://www.smart-mf.de/ Real Presence]
 |-
 | colspan="5" | hier Beschreibung einfügen
-<br><b>Empfohlene Devices (virtueller Präsenzmelder):</b> [[REG1-Base]], [https://www.smart-mf.de/ VPM]
+<br>Empfohlene Devices (virtueller Präsenzmelder): [[REG1-Base]], [https://www.smart-mf.de/ VPM]
 
 |-
 | rowspan="2" | 0xA002
-| <b>[[Präsenzmelder (groß)]]</b>
+| <b>Präsenzmelder (groß)</b>
 | 
 | [https://github.com/mumpf mumpf]
 | [https://github.com/OpenKNX/OAM-PresenceModule OAM-PresenceModule]
 | [https://www.smart-mf.de/ Real Presence]
 |-
 | colspan="5" | hier Beschreibung einfügen
-<br><b>Empfohlene Devices (virtueller Präsenzmelder):</b> [[REG1-Base]], [https://www.smart-mf.de/ VPM]
+<br>Empfohlene Devices (virtueller Präsenzmelder): [[REG1-Base]], [https://www.smart-mf.de/ VPM]
 
 |-
 | rowspan="2" | 0xA0??
@@ -41,7 +45,7 @@ Eine OpenKNX Applicationen besteht aus einer Produktdatenbank (knxprod) sowie ei
 | colspan="5" | hier Beschreibung einfügen
 
 |-
-| rowspan="2" | 0xA0
+| rowspan="2" | 0xA0??
 | <b>???</b>
 | 
 | [https://github.com/mumpf mumpf]
@@ -59,8 +63,24 @@ Eine OpenKNX Applicationen besteht aus einer Produktdatenbank (knxprod) sowie ei
 | Diverse
 |-
 | colspan="5" | hier Beschreibung einfügen
-<br><b>Empfohlene Devices:</b> [[REG1-Base]], [https://www.smart-mf.de/ Logikmodul]
+<br>Empfohlene Devices: [[REG1-Base]], [https://www.smart-mf.de/ Logikmodul]
 
+|-
+| rowspan="2" | 0xA040
+| <b>Sensor-VPM-Modul</b>
+| Alpha
+| [https://github.com/mumpf mumpf]
+| [https://github.com/OpenKNX/OAM-SensorVpmModule OAM-SensorVpmModule]
+| [https://www.smart-mf.de/ Sensormodul]
+|-
+| colspan="5" | hier Beschreibung einfügen
+<br>Empfohlene Devices: [[REG1-Base]], [https://www.smart-mf.de/ Logikmodul]
+
+<!-- ############################## Ing-Dom 0xA1 ############################## -->
+|-
+! colspan="6" | 
+|-
+! colspan="6" | 0xA1 Ing-Dom
 
 |-
 | rowspan="2" | 0xA102
@@ -94,6 +114,11 @@ Eine OpenKNX Applicationen besteht aus einer Produktdatenbank (knxprod) sowie ei
 |-
 | colspan="5" |IP-Router (IP-TP Koppler)
 
+<!-- ############################## Smart-MF 0xA2 ############################## -->
+|-
+! colspan="6" | 
+|-
+! colspan="6" | 0xA2 Smart-MF
 
 |-
 | rowspan="2" | 0xA200
@@ -101,16 +126,6 @@ Eine OpenKNX Applicationen besteht aus einer Produktdatenbank (knxprod) sowie ei
 | ???
 | [https://github.com/Smart-MF Smart-MF]
 | [https://github.com/OpenKNX/OAM-EnoceanGateway OAM-EnoceanGateway]
-| 
-|-
-| colspan="5" |hier Beschreibung einfügen
-
-|-
-| rowspan="2" | 0xA2
-| <b></b>
-| ???
-| [https://github.com/Smart-MF Smart-MF]
-| [https://github.com/OpenKNX/]
 | 
 |-
 | colspan="5" |hier Beschreibung einfügen
@@ -144,6 +159,74 @@ Eine OpenKNX Applicationen besteht aus einer Produktdatenbank (knxprod) sowie ei
 | 
 |-
 | colspan="5" |hier Beschreibung einfügen
+
+|-
+| rowspan="2" | 0xA230
+| <b>Modbus-RTU / S0 / Binär Gateway</b>
+| ???
+| [https://github.com/Smart-MF Smart-MF]
+| [https://github.com/OpenKNX/OAM-ModbusGateway OAM-ModbusGateway]
+| 
+|-
+| colspan="5" |hier Beschreibung einfügen
+
+<!-- ############################## traxanos  0xA3 ############################## -->
+|-
+! colspan="6" | 
+|-
+! colspan="6" | 0xA3 traxanos  
+
+|-
+| rowspan="2" | 0xA302
+| <b>VirtualButtonModul</b>
+| 
+| [https://github.com/traxanos traxanos ]
+| [https://github.com/OpenKNX/OAM-VirtualButton OAM-VirtualButton]
+| [[REG1-Eth]]
+|-
+| colspan="5" |hier Beschreibung einfügen
+
+<!-- ############################## thewhobox 0xA4 ############################## -->
+|-
+! colspan="6" | 
+|-
+! colspan="6" | 0xA4 thewhobox 
+
+|-
+| rowspan="2" | 0xA400
+| <b>IrModul</b>
+| Closed Beta
+| [https://github.com/thewhobox thewhobox ]
+| [https://github.com/OpenKNX/GW-UP1-IR GW-UP1-IR]
+| [[GW-UP1-IR]]
+|-
+| colspan="5" |Empfangen und Senden von IR Codes.
+
+|-
+| rowspan="2" | 0xA401
+| <b>GW-REG1-Dali</b>
+| Beta
+| [https://github.com/thewhobox thewhobox ]
+| [https://github.com/OpenKNX/GW-REG1-Dali GW-REG1-Dali]
+| [[GW-REG1-Dali]]
+|-
+| colspan="5" |Dali Gateway mit einer Dali Linie
+
+<!-- ############################## cornelius-koepp 0xAC ############################## -->
+|-
+! colspan="6" | 
+|-
+! colspan="6" | 0xAC cornelius-koepp
+
+|-
+| rowspan="2" | 0xAC0B
+| <b>StateEngine</b>
+| 
+| [https://github.com/cornelius-koepp cornelius-koepp]
+| [https://github.com/OpenKNX/OAM-StateEngine OAM-StateEngine]
+| 
+|-
+| colspan="5" |Deterministischer endlicher Automat
 
 
 |}
