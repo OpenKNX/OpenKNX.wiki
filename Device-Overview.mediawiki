@@ -1,8 +1,10 @@
-=== OpenKNX Device ===
+== OpenKNX Device ==
 Ein OpenKNX Device ist eine komplette Hardware die eine OpenKNX Application ausführen kann.
 
-=== Übersicht ===
+== Übersicht ==
 (ohne Anspruch auf Vollständigkeit)
+
+=== Unterputz (UP) ===
 
 {| class="wikitable" style="margin:auto"
 |-
@@ -16,6 +18,13 @@ Ein OpenKNX Device ist eine komplette Hardware die eine OpenKNX Application ausf
 | [[Bezugsquelle-Ing-Dom|Ing-Dom]]
 |-
 | colspan="5" |KNX-TP1 Unterputz-Sensormodul mit 8 herausgeführten I2C-Kanälen, 3.3V und GND. Technisch sind 16 ESD-geschützte GPIOs mit optionalen PullUps auf den externen Klemmen verfügbar.
+|}
+
+=== Reiheneinbaugerät (REG) ===
+
+{| class="wikitable" style="margin:auto"
+|-
+! Bild !! Name !! Status !! System !! Applications !! Quelle
 |-
 | rowspan="2" | [[media/devices/REG1-Base-V1.thumb.jpg]]
 | [[REG1-Base]]
