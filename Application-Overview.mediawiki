@@ -45,8 +45,8 @@ Eine OpenKNX Applicationen besteht aus einer Produktdatenbank (knxprod) sowie ei
 | colspan="5" | hier Beschreibung einfügen
 
 |-
-| rowspan="2" | 0xA0??
-| <b>???</b>
+| rowspan="2" | 0xA020
+| <b>1-Wire-Gateway</b>
 | 
 | [https://github.com/mumpf mumpf]
 | [https://github.com/OpenKNX/OAM-OneWireModule OAM-OneWireModule]
