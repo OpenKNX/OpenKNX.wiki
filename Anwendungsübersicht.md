@@ -27,7 +27,7 @@ Hier findest du eine Übersicht der verfügbaren OpenKNX-Anwendungen. Einige kö
 <td align="center" valign="top" rowspan="2"><a href="https://github.com/OpenKNX/OpenKNX/wiki/SEN-UP1-8xTH">SEN-UP1-8xTH</a></td>
 </tr>
 <tr>
-<td colspan="4">8(16)-fach Temp/Hum-Sensor (alt. Binäreingänge)</td>
+<td colspan="5">8(16)-fach Temp/Hum-Sensor (alt. Binäreingänge)</td>
 </tr>
 
 <tr>
@@ -39,7 +39,7 @@ Hier findest du eine Übersicht der verfügbaren OpenKNX-Anwendungen. Einige kö
 <td align="center" valign="top" rowspan="2"><a href="https://github.com/OpenKNX/SOM-UP">SOM-UP</a></td>
 </tr>
 <tr>
-<td valign="top" colspan="4">Das OpenKNX SOM-UP ist ein KNX-MP3-Player mit integriertem Verstärker zum direkten Anschluss an einen UP-Lautsprecher. Es wurde zur Nutzung als Klingel bzw. Signalgeber konzipiert.</td>
+<td valign="top" colspan="5">Das OpenKNX SOM-UP ist ein KNX-MP3-Player mit integriertem Verstärker zum direkten Anschluss an einen UP-Lautsprecher. Es wurde zur Nutzung als Klingel bzw. Signalgeber konzipiert.</td>
 </tr>
 
 <tr>
@@ -51,7 +51,7 @@ Hier findest du eine Übersicht der verfügbaren OpenKNX-Anwendungen. Einige kö
 <td align="center" valign="top" rowspan="2">Diverse</td>
 </tr>
 <tr>
-<td colspan="4">Logikmodul mit 99 Kanälen. Logische Verknüpfungen, (Astro-)Zeitschaltuhren, diverse Datentypen etc.</td>
+<td colspan="5">Logikmodul mit 99 Kanälen. Logische Verknüpfungen, (Astro-)Zeitschaltuhren, diverse Datentypen etc.</td>
 </tr>
 
 </tbody>
