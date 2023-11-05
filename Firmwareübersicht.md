@@ -19,7 +19,7 @@ Hier findest du eine Übersicht der verfügbaren OpenKNX-Firmware. Einige könne
 <tbody>
 
 <tr>
-<td valign="top" rowspan="2">0xA0102</td>
+<td valign="top" rowspan="2">0xA102</td>
 <td><strong><a href="https://github.com/OpenKNX/OpenKNX/wiki/SEN-UP1-8xTH">Sensormodul</a></strong></td>
 <td align="center">Public Beta</strong></td>
 <td align="center"><a href="https://github.com/Ing-Dom">Ing-Dom</a></strong></td>
@@ -31,7 +31,7 @@ Hier findest du eine Übersicht der verfügbaren OpenKNX-Firmware. Einige könne
 </tr>
 
 <tr>
-<td valign="top" rowspan="2">0xA102</td>
+<td valign="top" rowspan="2">0xA240</td>
 <td><strong>Soundmodul</strong></td>
 <td align="center">Beta</strong></td>
 <td align="center"><a href="https://github.com/traxanos">traxanos</a></strong></td>
