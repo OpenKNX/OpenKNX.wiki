@@ -95,5 +95,19 @@ Hier findest du eine Übersicht der verfügbaren OpenKNX-Anwendungen. Einige kö
 <td valign="top" colspan="4">Das OpenKNX SOM-UP ist ein KNX-MP3-Player mit integriertem Verstärker zum direkten Anschluss an einen UP-Lautsprecher. Es wurde zur Nutzung als Klingel bzw. Signalgeber konzipiert.<br /><b>Hardware</b>: <a href="https://github.com/OpenKNX/SOM-UP">SOM-UP</a></td>
 </tr>
 
+<tr>
+<td valign="top" rowspan="3">0xA240</td>
+<td><strong>Soundmodul</strong></td>
+<td align="center">Beta</strong></td>
+<td align="center"><a href="https://github.com/traxanos">traxanos</a></strong></td>
+<td align="center"><a href="https://github.com/OpenKNX/SOM-UP">SOM-UP</a></strong></td>
+</tr>
+<tr>
+<td valign="top" colspan="4">Das OpenKNX SOM-UP ist ein KNX-MP3-Player mit integriertem Verstärker zum direkten Anschluss an einen UP-Lautsprecher. Es wurde zur Nutzung als Klingel bzw. Signalgeber konzipiert.</td>
+</tr>
+<tr>
+<td valign="top" colspan="4">Hardware: <a href="https://github.com/OpenKNX/SOM-UP">SOM-UP</a></td>
+</tr>
+
 </tbody>
 </table>
