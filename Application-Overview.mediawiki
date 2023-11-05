@@ -1,6 +1,37 @@
+=== OpenKNX Application ===
 Eine OpenKNX Applikationen besteht aus einer Produktdatenbank (knxprod) sowie einer Firmware (ggf. für mehrere Hardware-Plattfrmen vorkompiliert) für ein OpenKNX-Device (Gerät).
 
-Das ist eine Übersicht über alle existierenden OpenKNX Applikationen.
+=== Entwurf ===
+
+{| class="wikitable" style="margin:auto"
+|-
+! ID !! Name !! Status !! Repository !! Author !! Arch !! Devices
+|-
+| rowspan="2" | 0xA102  <br \> 41216
+| [[SEN-UP1-8xTH]]
+| Public Beta
+| [https://github.com/OpenKNX/SEN-UP1-8xTH SEN-UP1-8xTH]
+| [https://github.com/Ing-Dom Ing-Dom]
+| rowspan="2" | RP2040
+| rowspan="2" | [[SEN-UP1-8xTH]]
+|-
+| colspan="4" |8(16)-fach Temp/Hum-Sensor (alt. Binäreingänge)
+|-
+| rowspan="2" | 0xA030  <br \> 41008
+| LogicModule
+| Productive
+| [https://github.com/OpenKNX/OAM-LogicModule OAM-LogicModule]
+| [https://github.com/mumpf mumpf ]
+| rowspan="2" | RP2040 <br \> SAMD21
+| rowspan="2" | [[REG1-Base]] <br \>1TE SmartMF<br \> [[PiPico-BCU-Connector]]  <br \>
+|-
+| colspan="4" | Logikmodul mit 99 Kanälen. Logische Verknüpfungen, (Astro-)Zeitschaltuhren, diverse Datentypen etc.
+|}
+
+
+
+=== Übersicht ===
+(ohne Anspruch auf Vollständigkeit)
 
 <table>
 <tr><th colspan="2">AppId</th><th rowspan=2">App Name</th><th rowspan=2">Description</th><th rowspan=2">Status</th><th rowspan=2">Repository</th><th rowspan=2">Empf. HW</th></tr>
