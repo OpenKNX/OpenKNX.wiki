@@ -18,6 +18,19 @@ Hier findest du eine Übersicht der verfügbaren OpenKNX-Anwendungen. Einige kö
 </thead>
 <tbody>
 
+
+<tr>
+<td valign="top" rowspan="2">0xA102</td>
+<td><strong><a href="https://github.com/OpenKNX/OpenKNX/wiki/SEN-UP1-8xTH">Sensormodul</a></strong></td>
+<td align="center">Public Beta</strong></td>
+<td align="center"><a href="https://github.com/Ing-Dom">Ing-Dom</a></strong></td>
+<td align="center"><a href="https://github.com/OpenKNX/SEN-UP1-8xTH">SEN-UP1-8xTH</a></strong></td>
+<td align="center">Diverse</td>
+</tr>
+<tr>
+<td colspan="5">8(16)-fach Temp/Hum-Sensor (alt. Binäreingänge)<br /><b>Geräteliste</b>: <a href="#">ABC</a>, XAS, Reg1-ABC</td>
+</tr>
+
 <tr>
 <td valign="top" rowspan="2">0xA102</td>
 <td><strong><a href="https://github.com/OpenKNX/OpenKNX/wiki/SEN-UP1-8xTH">Sensormodul</a></strong></td>
@@ -27,7 +40,7 @@ Hier findest du eine Übersicht der verfügbaren OpenKNX-Anwendungen. Einige kö
 <td align="center" valign="top" style="white-space: nowrap"><a href="https://github.com/OpenKNX/OpenKNX/wiki/SEN-UP1-8xTH">SEN-UP1-8xTH</a></td>
 </tr>
 <tr>
-<td colspan="5">8(16)-fach Temp/Hum-Sensor (alt. Binäreingänge)<br />Geräte: ABC, XAS, Reg1-ABC</td>
+<td colspan="5">8(16)-fach Temp/Hum-Sensor (alt. Binäreingänge)<br /><b>Geräte</b>: ABC, XAS, Reg1-ABC</td>
 </tr>
 
 <tr>
