@@ -19,7 +19,7 @@ Hier findest du eine Übersicht der verfügbaren OpenKNX-Anwendungen. Einige kö
 <tbody>
 
 
-<tr>
+<tr style="bgcolor: red">
 <td valign="top" rowspan="2">0xA102</td>
 <td><strong><a href="https://github.com/OpenKNX/OpenKNX/wiki/SEN-UP1-8xTH">Dummy</a></strong></td>
 <td align="center">Public Beta</strong></td>
