@@ -24,7 +24,7 @@ Hier findest du eine Übersicht der verfügbaren OpenKNX-Firmware. Einige könne
 <td align="center">Public Beta</strong></td>
 <td align="center"><a href="https://github.com/Ing-Dom">Ing-Dom</a></strong></td>
 <td align="center"><a href="https://github.com/OpenKNX/SEN-UP1-8xTH">SEN-UP1-8xTH</a></strong></td>
-<td align="center" valign="top" rowspan="2"><a href="https://github.com/OpenKNX/OpenKNX/wiki/SEN-UP1-8xTH">SEN-UP1-8xTH</a></td>
+<td align="center" valign="top" rowspan="2"><nobr><a href="https://github.com/OpenKNX/OpenKNX/wiki/SEN-UP1-8xTH">SEN-UP1-8xTH</a></nobr></td>
 </tr>
 <tr>
 <td colspan="4">8(16)-fach Temp/Hum-Sensor (alt. Binäreingänge)</td>
