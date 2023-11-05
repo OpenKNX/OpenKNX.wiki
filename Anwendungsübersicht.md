@@ -28,7 +28,7 @@ Hier findest du eine Übersicht der verfügbaren OpenKNX-Anwendungen. Einige kö
 <td align="center">Diverse</td>
 </tr>
 <tr>
-<td colspan="5">8(16)-fach Temp/Hum-Sensor (alt. Binäreingänge)<br /><b>Geräteliste</b>: <a href="#">ABC</a>, XAS, Reg1-ABC</td>
+<td colspan="5">Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet. Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet.<br /><b>Geräteliste</b>: <a href="#">ABC</a>, XAS, Reg1-ABC</td>
 </tr>
 
 <tr>
