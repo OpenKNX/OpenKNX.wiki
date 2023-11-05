@@ -1,9 +1,9 @@
 
-# Firmwareübersicht
+# Anwendungsübersicht
 
 > WIP: Diese Seite befindet sich im Aufbau
 
-Hier findest du eine Übersicht der verfügbaren OpenKNX-Firmware. Einige können auf verschiedenen Geräten genutzt werden, andere wiederum sind an eine bestimmte Hardware gebunden
+Hier findest du eine Übersicht der verfügbaren OpenKNX-Anwendungen. Einige können auf verschiedenen Geräten genutzt werden, andere wiederum sind an eine bestimmte Hardware gebunden.
 
 <table>
 <thead>
@@ -11,9 +11,9 @@ Hier findest du eine Übersicht der verfügbaren OpenKNX-Firmware. Einige könne
 <th>ID</th>
 <th align="left">Info</th>
 <th>Status</th>
-<th>Author</th>
+<th>Entwickler</th>
 <th>Repository</th>
-<th>Plattform</th>
+<th>Geräte</th>
 </tr>
 </thead>
 <tbody>
@@ -48,7 +48,7 @@ Hier findest du eine Übersicht der verfügbaren OpenKNX-Firmware. Einige könne
 <td align="center">Stable</strong></td>
 <td align="center"><a href="https://github.com/mumpf">mumpf</a></strong></td>
 <td align="center"><a href="https://github.com/OpenKNX/OAM-LogicModule">OAM-LogicModule</a></strong></td>
-<td align="center" valign="top" rowspan="2">Diverse (RP2040, SAMD)</td>
+<td align="center" valign="top" rowspan="2">Diverse</td>
 </tr>
 <tr>
 <td colspan="4">Logikmodul mit 99 Kanälen. Logische Verknüpfungen, (Astro-)Zeitschaltuhren, diverse Datentypen etc.</td>
