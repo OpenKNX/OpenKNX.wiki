@@ -9,7 +9,7 @@ Hier findest du eine Übersicht der verfügbaren OpenKNX-Anwendungen. Einige kö
 <thead>
 <tr>
 <th>ID</th>
-<th align="left">Applicakation</th>
+<th align="left">Applikation</th>
 <th>Status</th>
 <th>Entwickler</th>
 <th>Repository</th>
