@@ -8,225 +8,207 @@ Eine OpenKNX Applicationen besteht aus einer Produktdatenbank (knxprod) sowie ei
 
 <!-- ############################## mumpf 0xA0 ############################## -->
 |-
-! ID !! Application !! Status !! Entwickler !! Repo !! Device
+! ID !! Application !! Status !!  Repo !! Device
 |-
-! colspan="6" |0xA0 mumpf
+! colspan="5" |0xA0 mumpf
 
 |-
 | rowspan="2" | 0xA000
 | <b>Präsenzmelder</b>
 | 
-| [https://github.com/mumpf mumpf]
 | [https://github.com/OpenKNX/OAM-PresenceModule OAM-PresenceModule]
 | [https://www.smart-mf.de/ Real Presence]
 |-
-| colspan="5" | hier Beschreibung einfügen
+| colspan="4" | hier Beschreibung einfügen
 <br>Empfohlene Devices (virtueller Präsenzmelder): [[REG1-Base]], [https://www.smart-mf.de/ VPM]
 
 |-
 | rowspan="2" | 0xA002
 | <b>Präsenzmelder (groß)</b>
 | 
-| [https://github.com/mumpf mumpf]
 | [https://github.com/OpenKNX/OAM-PresenceModule OAM-PresenceModule]
 | [https://www.smart-mf.de/ Real Presence]
 |-
-| colspan="5" | hier Beschreibung einfügen
+| colspan="4" | hier Beschreibung einfügen
 <br>Empfohlene Devices (virtueller Präsenzmelder): [[REG1-Base]], [https://www.smart-mf.de/ VPM]
 
 |-
 | rowspan="2" | 0xA0??
 | <b>Sensormodul</b>
 | 
-| [https://github.com/mumpf mumpf]
 | [https://github.com/OpenKNX/OAM-SensorModule OAM-SensorModule]
 | [https://www.smart-mf.de/ Sensormodul]
 |-
-| colspan="5" | hier Beschreibung einfügen
+| colspan="4" | hier Beschreibung einfügen
 
 |-
 | rowspan="2" | 0xA020
 | <b>1-Wire-Gateway</b>
 | 
-| [https://github.com/mumpf mumpf]
 | [https://github.com/OpenKNX/OAM-OneWireModule OAM-OneWireModule]
 | [https://www.smart-mf.de/ 1-Wire Gateway]
 |-
-| colspan="5" | hier Beschreibung einfügen
+| colspan="4" | hier Beschreibung einfügen
 
 |-
 | rowspan="2" | 0xA030
 | <b>Logikmodul</b>
 | 
-| [https://github.com/mumpf mumpf]
 | [https://github.com/OpenKNX/OAM-LogicModule OAM-LogicModule]
 | Diverse
 |-
-| colspan="5" | hier Beschreibung einfügen
+| colspan="4" | hier Beschreibung einfügen
 <br>Empfohlene Devices: [[REG1-Base]], [https://www.smart-mf.de/ Logikmodul]
 
 |-
 | rowspan="2" | 0xA040
 | <b>Sensor-VPM-Modul</b>
 | Alpha
-| [https://github.com/mumpf mumpf]
 | [https://github.com/OpenKNX/OAM-SensorVpmModule OAM-SensorVpmModule]
 | [https://www.smart-mf.de/ Sensormodul]
 |-
-| colspan="5" | hier Beschreibung einfügen
+| colspan="4" | hier Beschreibung einfügen
 <br>Empfohlene Devices: [[REG1-Base]], [https://www.smart-mf.de/ Logikmodul]
 
 <!-- ############################## Ing-Dom 0xA1 ############################## -->
 |-
-! colspan="6" | 
+! colspan="5" | 
 |-
-! colspan="6" | 0xA1 Ing-Dom
+! colspan="5" | 0xA1 Ing-Dom
 
 |-
 | rowspan="2" | 0xA102
 | <b>[[SEN-UP1-8xTH]]</b>
 | Public Beta
-| [https://github.com/Ing-Dom Ing-Dom]
 | [https://github.com/OpenKNX/SEN-UP1-8xTH SEN-UP1-8xTH]
 | [[SEN-UP1-8xTH]]
 |-
-| colspan="5" |Sensormodul mit Anschlussmöglichkeit für 8 digitale Zweidrahtsensoren (I2C) für Temperatur, Luftfeuchtigkeit und Luftdruck. Jeder Kanal kann alternativ auch für zwei One-Wire Temperatursensoren oder zwei potentialfreie Binäreingänge genutzt werden.
+| colspan="4" |Sensormodul mit Anschlussmöglichkeit für 8 digitale Zweidrahtsensoren (I2C) für Temperatur, Luftfeuchtigkeit und Luftdruck. Jeder Kanal kann alternativ auch für zwei One-Wire Temperatursensoren oder zwei potentialfreie Binäreingänge genutzt werden.
 <br><b>Unterstützte Sensoren:</b> SHT2x, SHT3x, BME280, BME680 (ohne VOC), DS18B20
 
 |-
 | rowspan="2" | 0xA10A
 | <b>[[TAS-UP1-Touch-BE]]</b>
 | Alpha
-| [https://github.com/Ing-Dom Ing-Dom]
 | [https://github.com/OpenKNX/TAS-UP1-Touch-BE TAS-UP1-Touch-BE]
 | [[TAS-UP1-Touch-BE]]
 |-
-| colspan="5" |LED-Touch-Taster mit bis zu 12 Tastenfeldern, Temp/Hum-Sensor und 8 Binäreingängen
+| colspan="4" |LED-Touch-Taster mit bis zu 12 Tastenfeldern, Temp/Hum-Sensor und 8 Binäreingängen
 <br><b>Unterstützte Sensoren:</b> SHT2x, SHT3x, BME280, BME680 (ohne VOC), DS18B20 (2x)
 
 |-
 | rowspan="2" | 0xA11E
 | <b>[[IP-Router]]</b>
 | Closed Beta
-| [https://github.com/Ing-Dom Ing-Dom]
 | [https://github.com/OpenKNX/IP-Router IP-Router]
 | [[REG1-Eth]]
 |-
-| colspan="5" |IP-Router (IP-TP Koppler)
+| colspan="4" |IP-Router (IP-TP Koppler)
 
 <!-- ############################## Smart-MF 0xA2 ############################## -->
 |-
-! colspan="6" | 
+! colspan="5" | 
 |-
-! colspan="6" | 0xA2 Smart-MF
+! colspan="5" | 0xA2 Smart-MF
 
 |-
 | rowspan="2" | 0xA200
 | <b>EnocenGateway</b>
 | ???
-| [https://github.com/Smart-MF Smart-MF]
 | [https://github.com/OpenKNX/OAM-EnoceanGateway OAM-EnoceanGateway]
 | 
 |-
-| colspan="5" |hier Beschreibung einfügen
+| colspan="4" |hier Beschreibung einfügen
 
 |-
 | rowspan="2" | 0xA210
 | <b>GardenControl</b>
 | ???
-| [https://github.com/Smart-MF Smart-MF]
 | [https://github.com/OpenKNX/BEM-GardenControl BEM-GardenControl]
 | 
 |-
-| colspan="5" |hier Beschreibung einfügen
+| colspan="4" |hier Beschreibung einfügen
 
 |-
 | rowspan="2" | 0xA220
 | <b>Binäreingang pot 28CH</b>
 | ???
-| [https://github.com/Smart-MF Smart-MF]
 | [https://github.com/OpenKNX/BE-REG4-28xPOT BE-REG4-28xPOT]
 | 
 |-
-| colspan="5" |hier Beschreibung einfügen
+| colspan="4" |hier Beschreibung einfügen
 
 |-
 | rowspan="2" | 0xA228
 | <b>SoundModule</b>
 | ???
-| [https://github.com/traxanos traxanos]
 | [https://github.com/OpenKNX/SOM-UP SOM-UP]
 | 
 |-
-| colspan="5" |hier Beschreibung einfügen
+| colspan="4" |hier Beschreibung einfügen
 
 |-
 | rowspan="2" | 0xA230
 | <b>Modbus-RTU / S0 / Binär Gateway</b>
 | ???
-| [https://github.com/Smart-MF Smart-MF]
 | [https://github.com/OpenKNX/OAM-ModbusGateway OAM-ModbusGateway]
 | 
 |-
-| colspan="5" |hier Beschreibung einfügen
+| colspan="4" |hier Beschreibung einfügen
 
 <!-- ############################## traxanos  0xA3 ############################## -->
 |-
-! colspan="6" | 
+! colspan="5" | 
 |-
-! colspan="6" | 0xA3 traxanos  
+! colspan="5" | 0xA3 traxanos  
 
 |-
 | rowspan="2" | 0xA302
 | <b>VirtualButtonModul</b>
 | 
-| [https://github.com/traxanos traxanos ]
 | [https://github.com/OpenKNX/OAM-VirtualButton OAM-VirtualButton]
 | [[REG1-Eth]]
 |-
-| colspan="5" |hier Beschreibung einfügen
+| colspan="4" |hier Beschreibung einfügen
 
 <!-- ############################## thewhobox 0xA4 ############################## -->
 |-
-! colspan="6" | 
+! colspan="5" | 
 |-
-! colspan="6" | 0xA4 thewhobox 
+! colspan="5" | 0xA4 [https://github.com/thewhobox thewhobox]
 
 |-
 | rowspan="2" | 0xA400
 | <b>IrModul</b>
 | Closed Beta
-| [https://github.com/thewhobox thewhobox ]
 | [https://github.com/OpenKNX/GW-UP1-IR GW-UP1-IR]
 | [[GW-UP1-IR]]
 |-
-| colspan="5" |Empfangen und Senden von IR Codes.
+| colspan="4" |Empfangen und Senden von IR Codes.
 
 |-
 | rowspan="2" | 0xA401
 | <b>GW-REG1-Dali</b>
 | Beta
-| [https://github.com/thewhobox thewhobox ]
 | [https://github.com/OpenKNX/GW-REG1-Dali GW-REG1-Dali]
 | [[GW-REG1-Dali]]
 |-
-| colspan="5" |Dali Gateway mit einer Dali Linie
+| colspan="4" |Dali Gateway mit einer Dali Linie
 
 <!-- ############################## cornelius-koepp 0xAC ############################## -->
 |-
-! colspan="6" | 
+! colspan="5" | 
 |-
-! colspan="6" | 0xAC cornelius-koepp
+! colspan="5" | 0xAC [https://github.com/cornelius-koepp cornelius-koepp]
 
 |-
 | rowspan="2" | 0xAC0B
 | <b>StateEngine</b>
 | 
-| [https://github.com/cornelius-koepp cornelius-koepp]
 | [https://github.com/OpenKNX/OAM-StateEngine OAM-StateEngine]
 | 
 |-
-| colspan="5" |Deterministischer endlicher Automat
+| colspan="4" |Deterministischer endlicher Automat
 
 
 |}
