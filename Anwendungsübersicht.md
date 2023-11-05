@@ -80,7 +80,7 @@ Hier findest du eine Übersicht der verfügbaren OpenKNX-Anwendungen. Einige kö
 <td align="center">Public Beta</strong></td>
 <td align="center"><a href="https://github.com/Ing-Dom">Ing-Dom</a></strong></td>
 <td align="center"><a href="https://github.com/OpenKNX/SEN-UP1-8xTH">SEN-UP1-8xTH</a></strong></td>
-<td align="center" valign="top"><a href="https://github.com/OpenKNX/OpenKNX/wiki/SEN-UP1-8xTH">SEN-UP1-8xTH</a></td>
+<td align="center" valign="top" style="white-space: nowrap"><a href="https://github.com/OpenKNX/OpenKNX/wiki/SEN-UP1-8xTH">SEN-UP1-8xTH</a></td>
 </tr>
 <tr>
 <td colspan="5">8(16)-fach Temp/Hum-Sensor (alt. Binäreingänge)</td>
