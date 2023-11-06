@@ -20,7 +20,7 @@ Eine OpenKNX Applicationen besteht aus einer Produktdatenbank (knxprod) sowie ei
 | [https://www.smart-mf.de/ Real Presence]
 |-
 | colspan="4" | hier Beschreibung einfügen
-<br>Empfohlene Devices (virtueller Präsenzmelder): [[REG1-Base]], [https://www.smart-mf.de/ VPM]
+<br><br>Empfohlene Devices (virtueller Präsenzmelder): [[REG1-Base]], [https://www.smart-mf.de/ VPM]
 
 |-
 | rowspan="2" | 0xA002
@@ -30,7 +30,7 @@ Eine OpenKNX Applicationen besteht aus einer Produktdatenbank (knxprod) sowie ei
 | [https://www.smart-mf.de/ Real Presence]
 |-
 | colspan="4" | hier Beschreibung einfügen
-<br>Empfohlene Devices (virtueller Präsenzmelder): [[REG1-Base]], [https://www.smart-mf.de/ VPM]
+<br><br>Empfohlene Devices (virtueller Präsenzmelder): [[REG1-Base]], [https://www.smart-mf.de/ VPM]
 
 |-
 | rowspan="2" | 0xA0??
@@ -58,7 +58,7 @@ Eine OpenKNX Applicationen besteht aus einer Produktdatenbank (knxprod) sowie ei
 | Diverse
 |-
 | colspan="4" | hier Beschreibung einfügen
-<br>Empfohlene Devices: [[REG1-Base]], [https://www.smart-mf.de/ Logikmodul]
+<br><br>Empfohlene Devices: [[REG1-Base]], [https://www.smart-mf.de/ Logikmodul]
 
 |-
 | rowspan="2" | 0xA040
@@ -68,7 +68,7 @@ Eine OpenKNX Applicationen besteht aus einer Produktdatenbank (knxprod) sowie ei
 | [https://www.smart-mf.de/ Sensormodul]
 |-
 | colspan="4" | hier Beschreibung einfügen
-<br>Empfohlene Devices: [[REG1-Base]], [https://www.smart-mf.de/ Logikmodul]
+<br><br>Empfohlene Devices: [[REG1-Base]], [https://www.smart-mf.de/ Logikmodul]
 
 <!-- ############################## Ing-Dom 0xA1 ############################## -->
 |-
@@ -78,27 +78,27 @@ Eine OpenKNX Applicationen besteht aus einer Produktdatenbank (knxprod) sowie ei
 
 |-
 | rowspan="2" | 0xA102
-| <b>[[SEN-UP1-8xTH]]</b>
+| <b>SEN-UP1-8xTH</b> [[SEN-UP1-8xTH|Info]]
 | Public Beta
 | [https://github.com/OpenKNX/SEN-UP1-8xTH SEN-UP1-8xTH]
 | [[SEN-UP1-8xTH]]
 |-
 | colspan="4" |Sensormodul mit Anschlussmöglichkeit für 8 digitale Zweidrahtsensoren (I2C) für Temperatur, Luftfeuchtigkeit und Luftdruck. Jeder Kanal kann alternativ auch für zwei One-Wire Temperatursensoren oder zwei potentialfreie Binäreingänge genutzt werden.
-<br><b>Unterstützte Sensoren:</b> SHT2x, SHT3x, BME280, BME680 (ohne VOC), DS18B20
+<br><br>Unterstützte Sensoren: SHT2x, SHT3x, BME280, BME680 (ohne VOC), DS18B20
 
 |-
 | rowspan="2" | 0xA10A
-| <b>[[TAS-UP1-Touch-BE]]</b>
+| <b>TAS-UP1-Touch-BE</b> [[TAS-UP1-Touch-BE|Info]]
 | Alpha
 | [https://github.com/OpenKNX/TAS-UP1-Touch-BE TAS-UP1-Touch-BE]
 | [[TAS-UP1-Touch-BE]]
 |-
 | colspan="4" |LED-Touch-Taster mit bis zu 12 Tastenfeldern, Temp/Hum-Sensor und 8 Binäreingängen
-<br><b>Unterstützte Sensoren:</b> SHT2x, SHT3x, BME280, BME680 (ohne VOC), DS18B20 (2x)
+<br><br>Unterstützte Sensoren: SHT2x, SHT3x, BME280, BME680 (ohne VOC), DS18B20 (2x)
 
 |-
 | rowspan="2" | 0xA11E
-| <b>[[IP-Router]]</b>
+| <b>IP-Router</b> [[IP-Router|Info]]
 | Closed Beta
 | [https://github.com/OpenKNX/IP-Router IP-Router]
 | [[REG1-Eth]]
