@@ -1,5 +1,5 @@
 === OpenKNX Application ===
-Eine OpenKNX Applicationen besteht aus einer Produktdatenbank (knxprod) sowie einer Firmware (ggf. für mehrere Hardware-Plattformen vorkompiliert) für ein OpenKNX-Device (Gerät).
+Eine OpenKNX Applicationen besteht aus einer Produktdatenbank (knxprod) sowie einer Firmware (ggf. für mehrere Hardware-Plattformen vorkompiliert) für ein [[Device-Overview|OpenKNX-Device (Gerät)]].
 
 === Übersicht ===
 (ohne Anspruch auf Vollständigkeit)
