@@ -48,9 +48,9 @@ Hier ist eine Übersicht der OpenKNX Applikationen: [[Application-Overview]]
 |-
 | CatalogSection || Number || <code>"OpenKNX"</code> ||
 |-
-| CatalogSection || Name|| <code>"OpenKNX: <ApplicationName>"</code> ||
+| CatalogItem || Name|| <code>"OpenKNX: <ApplicationName>"</code> ||
 |-
-| CatalogSection || Number || <code>1</code> || ???
+| CatalogItem || Number || <code>1</code> || ???
 |}
 
 <code>$ApplicationName</code> = Name der Application, z.B. "Logikmodul"
