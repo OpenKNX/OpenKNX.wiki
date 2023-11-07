@@ -28,11 +28,10 @@ Hier ist eine Übersicht der OpenKNX Applikationen: [[Application-Overview]]
 === Werte ===
 
 {| class="wikitable" style="margin:auto"
-|+ Caption text
 |-
 ! Tag !! Attribut !! Wert !! Kommentar
 |-
-| ApplicationProgram || Name || <code>"OpenKNX: <ApplicationName>"</code> || oder ohne "OpenKNX: " ?
+| ApplicationProgram || Name || <code>"OpenKNX: $ApplicationName"</code> || oder ohne "OpenKNX: " ?
 |-
 | Hardware || Name || || ???
 |-
