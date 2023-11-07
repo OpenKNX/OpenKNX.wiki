@@ -26,14 +26,11 @@ we agreed to use 0xA000 to 0xAFFF:
 Hier ist eine Übersicht der OpenKNX Applikationen: [[Application-Overview]]
 
 === Werte ===
-<code>$ApplicationName</code> = Name der Application, z.B. "Logikmodul"
-
-<code>$AppID</code> = ID der Application in hexadezimaler Darstellung ohne 0x, z.B. "AF01"
 
 {| class="wikitable" style="margin:auto"
 |+ Caption text
 |-
-! Tag !! Attribut !! Wert !! Kommentar ApplicationProgram
+! Tag !! Attribut !! Wert !! Kommentar
 |-
 | ApplicationProgram || Name || <code>"OpenKNX: <ApplicationName>"</code> || oder ohne "OpenKNX: " ?
 |-
@@ -56,12 +53,10 @@ Hier ist eine Übersicht der OpenKNX Applikationen: [[Application-Overview]]
 | CatalogSection || Number || <code>1</code> || ???
 |}
 
+<code>$ApplicationName</code> = Name der Application, z.B. "Logikmodul"
 
-* Product - OrderNumber: <code>???</code> (wird im Katalog in der Spalte "Bestellnummer" angezeigt)
-* CatalogSection - Name: <code>"OpenKNX"</code>
-* CatalogSection - Number: <code>"OpenKNX"</code>
-* CatalogItem - Name: <code>"OpenKNX: <ApplicationName>"</code>
-* CatalogItem - Number: <code>1</code> (???)
+<code>$AppID</code> = ID der Application in hexadezimaler Darstellung ohne 0x, z.B. "AF01"
+
 
 Hinweis: muss noch diskutiert werden. Draft !!
 
