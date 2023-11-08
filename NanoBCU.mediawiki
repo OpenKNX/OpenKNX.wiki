@@ -1,28 +1,44 @@
-== Description ==
+== Beschreibung ==
 
 {|
 |-
-| A very compact bus coupling unit for KNX building automation based on the NCN5120 knx transceiver. It serves as a power supply and UART access to KNX bus, only 18mmx18mm.
-| [[https://github.com/OpenKNX/OpenKNX/blob/main/accessories/NanoBCU/doc/Pictures/NanoBCU_V00_10_soldered_top%20-%20Small.jpg|width=200px]] [[https://github.com/OpenKNX/OpenKNX/blob/main/accessories/NanoBCU/doc/Pictures/NanoBCU_superflat_V00_11_soldered_bot.jpg|width=200px]]
+| Die NanoBCU ist eine sehr kleine BCU (Bus Coupling Unit) für den KNX-TP1 Gebäudeautomatisierungsbus.<br>Sie basiert auf den OnSemi NCN51xx KNX-Tranceiver-ICs. Die Größe der NanoBCU V2 beträgt lediglich 18x17x8 mm.<br><br>Mit der BCU können per UART Telegramme auf KNX-TP1 gesendet und empfangen werden. Weiterhin stellt sie die Spannungsversorgung der Geräts über den KNX-TP1 sicher.<br><br>Die Informationen hier gelten für die NanBCU V2, für die älteren V0 und V1 Versionen siehe [[NanoBCU-V1]]
+
+| [[https://github.com/OpenKNX/OpenKNX/blob/main/accessories/NanoBCU/doc/Pictures/NanoBCU_V00_10_soldered_top%20-%20Small.jpg|width=300px]]
 |}
 
-== Hardware features ==
-* IC: NCN5120 (ready for NCN5121 / 5130)
-* Size: 18 x 18 x 9 mm (18 x 18 x 5 mm  see Superflat assembling option)
-* Weight: about 4g
-* Voltage 1: 3.3V
-* Voltage 2 (optional): 5V (default), can be changed: 3.3V - 21V
-* Ripple at VCC1+2: about 50-100mV (depends on load)
-* Max. current: 80 - 100mA
+== Eigenschaften ==
+=== NanoBCU V02.00 ===
+* IC: NCN5130 (also NCN5121 und NCN5120)
+* Größe: 18 x 17 x 8 mm
+* Gewicht: ca. 4g
+* Spannung 1: 3.3V
+* Spannung 2 (optional): 5V (default), kann durch Tausch der Widerstands R4 geändert werden: 1.2V - 21V
+* Ripple: ca. 50-100mV (Abhängig von Spannung und Strom)
+* Max. Strom: 100mA @ 3.3V + 100mA @ 5V (2x 100mA nur mit NCN5130)
+* Max. Busstrom: 40mA/20mA (5130/ 512x)
+* UART: 19200bps 8E1 / **3.3V**
+=== NanoBCU V00.xx / V01.xx ===
+* IC: NCN5120
+* Größe: 18 x 18 x 9 mm (18 x 18 x 5 mm  see Superflat Variante)
+* Gewicht: ca. 4g
+* Spannung 1: 3.3V
+* Spannung 2 (optional): 5V (default), kann durch Tausch der Widerstände R4/R5 geändert werden: 1.2V - 21V
+* Ripple: ca. 50-100mV (Abhängig von Spannung und Strom)
+* Max. Strom: 80mA @ 3.3V
+* Max. Busstrom: 20mA
 * UART: 19200bps 8E1 / **3.3V**
 
 
-== Sourcing ==
-You can get soldering kits with all TOP parts already be soldered [http://shop.sirsydom.de here] for a donation. Some soldering skills are still  neccessary.
+== Verfügbarkeit ==
+Der Schaltplan der NanoBCU ist unter der freien [https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode.de CC-BY-NC-SA] verfügbar.
 
-There is also a variant availible with all components already be soldered now.
+SMD-bestückte Bausätze können erworben werden, siehe [[Bezugsquelle-Ing-Dom]]
 
-== Final assembly ==
+== Bestückung ==
+=== V2.00 ===
+
+=== V00.xx / V01.xx ===
 
 NanoBCU comes as a kit where the big parts on the bottom side have to be soldered:
 * C4 - 100µF / 35V electrolytic capacitor. Polarization is important, refer to silkscreen or photo
