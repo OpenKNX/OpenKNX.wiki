@@ -8,7 +8,7 @@
 |}
 
 == Eigenschaften ==
-* IC: NCN5130 (also NCN5121 und NCN5120)
+* IC: NCN5130 (auch NCN5121 und NCN5120)
 * Größe: 18 x 17 x 8 mm
 * Gewicht: ca. 4g
 * Spannung 1: 3.3V
