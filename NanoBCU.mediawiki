@@ -4,7 +4,7 @@
 |-
 | Die NanoBCU ist eine sehr kleine BCU (Bus Coupling Unit) für den KNX-TP1 Gebäudeautomatisierungsbus.<br>Sie basiert auf den OnSemi NCN51xx KNX-Tranceiver-ICs. Die Größe der NanoBCU V2 beträgt lediglich 18x17x8 mm.<br><br>Mit der BCU können per UART Telegramme auf KNX-TP1 gesendet und empfangen werden. Weiterhin stellt sie die Spannungsversorgung der Geräts über den KNX-TP1 sicher.<br><br>Die Informationen hier gelten für die NanBCU V2, für die älteren V0 und V1 Versionen siehe [[NanoBCU-V1]]
 
-| [[https://github.com/OpenKNX/OpenKNX/blob/main/accessories/NanoBCU/doc/Pictures/NanoBCU_V00_10_soldered_top%20-%20Small.jpg|width=300px]]
+| [[https://github.com/OpenKNX/OpenKNX/blob/NanoBCU_V02.00/accessories/NanoBCU/doc/Pictures/NanoBCU_V02.00_soldered_Top.jpg|width=300px]]
 |}
 
 == Eigenschaften ==
@@ -28,20 +28,22 @@ SMD-bestückte Bausätze können erworben werden, siehe [[Bezugsquelle-Ing-Dom]]
 Eine gerade oder gewinkelte 1x7 Stift- oder Buchsenleiste RM 2.54mm einlöten.
 
 
-== Ressources ==
-[[https://github.com/OpenKNX/OpenKNX/blob/main/accessories/NanoBCU/doc/NanoBCU_Schematic_V00.11.png|width=600px]]<br>
-[https://github.com/OpenKNX/OpenKNX/blob/main/accessories/NanoBCU/doc/NanoBCU_Schematic_V00.11.pdf Schematic V00.11]
+== Dokumentation ==
+* [https://github.com/OpenKNX/OpenKNX/blob/NanoBCU_V02.00/accessories/NanoBCU/doc/NanoBCU_V02.00.sch.pdf Schematic V02.00]
+* [https://github.com/OpenKNX/OpenKNX/blob/NanoBCU_V02.00/accessories/NanoBCU/doc/NanoBCU_V02.00.stp 3D-Modell V02.00]
+* [https://github.com/OpenKNX/OpenKNX/blob/NanoBCU_V02.00/accessories/NanoBCU/doc/NanoBCU_V02.00_wSilk.stp 3D-Modell mit Schrift V02.00]
+* [https://github.com/OpenKNX/OpenKNX/blob/NanoBCU_V02.00/accessories/NanoBCU/doc/NanoBCU_V02.00_Bestueckungsplan.pdf Bestueckungsplan V02.00]
 
-[[https://github.com/OpenKNX/OpenKNX/blob/main/accessories/NanoBCU/doc/Footprint_3D_Teaser.png|width=600px]]<br>
-[[OpenKNX-KiCad-Lib]] symbol and footprints for different mounting options
+* [https://github.com/OpenKNX/OpenKNX/tree/main/accessories/NanoBCU Docu-Repository]
 
-[https://github.com/OpenKNX/OpenKNX/tree/main/accessories/NanoBCU Repository with all documentation]
+== Software-Integration ==
+Es existieren diverse Bibliotheken mit denen eine NanoBCU genutzt werden kann.<br>
+Für ARM-Mikrocontroller empfehlen wir den [https://github.com/OpenKNX/knx OpenKNX stack].  <br>
+Aber auch für kleinere 8Bit Controller als auch für .Net und Java existieren fertige Lösungen.<br>
+Das UART-Protokol der NCN51xx ist weitgehend kompatibel zum TPUart daher kann eine NanoBCU in gewissen Grenzen als Ersatz für eine TPUart-basierende Lösung verwendet werden.
 
-== Software ==
-There are various possibilities to use the NanoBCU.  
-For embedded use we recommend the [https://github.com/thelsing/knx OpenKNX stack].  
-The protocol of the NCN5120 is compatible in almost every case to the TPUart, so it can replace the use of the Siemens BCU or other products featuring TPUart.
-
+== Hardware-Integration ==
+Die [[OpenKNX-KiCad-Lib]] enthält Footprints für diverse Montagemöglickeiten der NanoBCU.
 
 == Benutzung des SAVE Ausgangs ==
 
@@ -84,9 +86,8 @@ Details zu den möglichen Bestückvarianten sind im Schaltplan zu finden.
 
 [https://knx-user-forum.de/forum/projektforen/konnekting/1603350-nanobcu-ncn5120-weiterentwicklung-der-microbcu2 Vorstellungs- / Entwicklunsthread im KNX User Forum]
 
-[https://knx-user-forum.de/forum/projektforen/openknx/1748827-sammelbestellung-nanobcu-und-zubeh%C3%B6r KNX User Forum]
+[https://knx-user-forum.de/forum/projektforen/openknx/1748827-sammelbestellung-nanobcu-und-zubeh%C3%B6r Sammelbestellung KNX User Forum]
 
 == Bilder ==
-[[https://github.com/OpenKNX/OpenKNX/blob/main/accessories/NanoBCU/doc/Pictures/NanoBCU_V00_11_soldered_top.jpg]]
-
-[[https://github.com/OpenKNX/OpenKNX/blob/main/accessories/NanoBCU/doc/Pictures/NanoBCU_V00_11_soldered_bottom_superflat.jpg]]
+[[https://github.com/OpenKNX/OpenKNX/blob/NanoBCU_V02.00/accessories/NanoBCU/doc/Pictures/NanoBCU_V02.00_soldered_Top.jpg|width=500px]]
+[[https://github.com/OpenKNX/OpenKNX/blob/NanoBCU_V02.00/accessories/NanoBCU/doc/Pictures/NanoBCU_V02.00_soldered_Bot.jpg|width=500px]]
