@@ -179,7 +179,7 @@ Eine OpenKNX Applicationen besteht aus einer Produktdatenbank (knxprod) sowie ei
 
 |-
 | rowspan="2" | 0xA400
-| <b>IrModul</b>
+| <b>Infrarot Gateway</b>
 | Closed Beta
 | [https://github.com/OpenKNX/GW-UP1-IR GW-UP1-IR]
 | [[GW-UP1-IR]]
@@ -188,7 +188,7 @@ Eine OpenKNX Applicationen besteht aus einer Produktdatenbank (knxprod) sowie ei
 
 |-
 | rowspan="2" | 0xA401
-| <b>GW-REG1-Dali</b>
+| <b>Dali Gateway</b>
 | Beta
 | [https://github.com/OpenKNX/GW-REG1-Dali GW-REG1-Dali]
 | [[GW-REG1-Dali]]
