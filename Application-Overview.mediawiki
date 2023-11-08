@@ -191,7 +191,7 @@ Eine OpenKNX Applicationen besteht aus einer Produktdatenbank (knxprod) sowie ei
 | <b>Dali Gateway</b>
 | Beta
 | [https://github.com/OpenKNX/GW-REG1-Dali GW-REG1-Dali]
-| [[GW-REG1-Dali]]
+| [[REG1-Dali]]
 |-
 | colspan="4" |Dali Gateway mit einer Dali Linie
 
