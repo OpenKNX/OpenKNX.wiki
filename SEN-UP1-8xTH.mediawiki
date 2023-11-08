@@ -2,20 +2,24 @@
 
 {|
 |-
-| Das SEN-UP1-8xTH ist ein KNX-TP1 Unterputz-Sensormodul mit 8 herausgeführten I2C-Kanälen, 3.3V und GND. Technisch sind 16 ESD-geschützte GPIOs mit optionalen PullUps auf den externen Klemmen verfügbar. <br><br>
-Es ist Teil des [[OpenKNX-UP1]] Systems und für die Unterputz-Anwednung optimiert.<br><br>
+| <b>Device:</b><br>Das SEN-UP1-8xTH ist ein KNX-TP1 Unterputz-Sensormodul mit 8 herausgeführten I2C-Kanälen, 3.3V und GND. Technisch sind 16 ESD-geschützte GPIOs mit optionalen PullUps auf den externen Klemmen verfügbar. <br><br>
+Es ist Teil des [[OpenKNX-UP1]] Systems und für die Unterputz-Anwendung entwickelt.<br><br>
 
-Currently it supports SHT2x, SHT3x, BME280 and DS18B20 sensors. Support for almost any digital sensor types (one- or two wire) is possible and may be introduced by 3rd party into the open source firmware.<br>
-While not recommended for wires longer then 10-20cm, the inputs can also be used as potential free binary inputs.<br>
-The application will include also virtual buttons, so the module can also be used as a 16x button interface (or, for example as 12x button interface / 2x sensor interface).<br><br>
+<b>Application:</b><br>
+Die Das SEN-UP1-8xTH Applikation unterstützt 8 digitale Zweidrahtsensoren (I2C) für Temperatur, Luftfeuchtigkeit und Luftdruck. Jeder Kanal kann alternativ auch für zwei One-Wire Temperatursensoren oder zwei potentialfreie Binäreingänge genutzt werden.
+Unterstützte Sensoren: SHT2x, SHT3x, BME280, BME680 (ohne VOC), DS18B20 <br><br>
 
-| [[https://github.com/OpenKNX/SEN-UP1-8xTH/blob/main/doc/SEN-UP1-8xTH_V00.10_complete_kit_assembled.jpg|width=150px]] [[https://raw.githubusercontent.com/OpenKNX/SEN-UP1-8xTH/main/doc/Renderings/SEN-UP1-8xTH_V00.10-3D-BOT.png|width=150px]]
+| [[media/devices/SEN-UP1-8xTH.thumb.jpg|width=300px]]
+[[https://raw.githubusercontent.com/OpenKNX/SEN-UP1-8xTH/main/doc/Renderings/SEN-UP1-8xTH_V00.10-3D-BOT.png|width=300px]]
 |}
 
 
-== Sourcing ==
+== Verfügbarkeit ==
+* Das KiCAD Projekt der SEN-UP1-8xTH Applikation ist unter der freien [https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode.de CC-BY-NC-SA] verfügbar.
+* Die Applikation ist unter GPLv3 verfügbar
+* Das Gehäuse ist unter der freien [https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode.de CC-BY-NC-SA] verfügbar.
+* Der [[UP1-Controller2040]] sowie komplette SMD-bestückte Bausätze können erworben werden, siehe [[Bezugsquelle-Ing-Dom]]
 
-You can get kits [http://shop.sirsydom.de here] for a donation.<br>
 
 == Case ==
 
