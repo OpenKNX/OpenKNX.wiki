@@ -1,0 +1,134 @@
+== Beschreibung ==
+
+{|
+|-
+| Die NanoBCU ist eine sehr kleine BCU (Bus Coupling Unit) für den KNX-TP1 Gebäudeautomatisierungsbus.<br>Sie basiert auf den OnSemi NCN51xx KNX-Tranceiver-ICs. Die Größe der NanoBCU V2 beträgt lediglich 18x17x8 mm.<br><br>Mit der BCU können per UART Telegramme auf KNX-TP1 gesendet und empfangen werden. Weiterhin stellt sie die Spannungsversorgung der Geräts über den KNX-TP1 sicher.<br><br>Die Informationen hier gelten für die NanBCU V2, für die älteren V0 und V1 Versionen siehe [[NanoBCU-V1]]
+
+| [[https://github.com/OpenKNX/OpenKNX/blob/main/accessories/NanoBCU/doc/Pictures/NanoBCU_V00_10_soldered_top%20-%20Small.jpg|width=300px]]
+|}
+
+== Eigenschaften ==
+=== NanoBCU V02.00 ===
+* IC: NCN5130 (also NCN5121 und NCN5120)
+* Größe: 18 x 17 x 8 mm
+* Gewicht: ca. 4g
+* Spannung 1: 3.3V
+* Spannung 2 (optional): 5V (default), kann durch Tausch der Widerstands R4 geändert werden: 1.2V - 21V
+* Ripple: ca. 50-100mV (Abhängig von Spannung und Strom)
+* Max. Strom: 100mA @ 3.3V + 100mA @ 5V (2x 100mA nur mit NCN5130)
+* Max. Busstrom: 40mA/20mA (5130/ 512x)
+* UART: 19200bps 8E1 / **3.3V**
+=== NanoBCU V00.xx / V01.xx ===
+* IC: NCN5120
+* Größe: 18 x 18 x 9 mm (18 x 18 x 5 mm  see Superflat Variante)
+* Gewicht: ca. 4g
+* Spannung 1: 3.3V
+* Spannung 2 (optional): 5V (default), kann durch Tausch der Widerstände R4/R5 geändert werden: 1.2V - 21V
+* Ripple: ca. 50-100mV (Abhängig von Spannung und Strom)
+* Max. Strom: 80mA @ 3.3V
+* Max. Busstrom: 20mA
+* UART: 19200bps 8E1 / **3.3V**
+
+
+== Verfügbarkeit ==
+Der Schaltplan der NanoBCU ist unter der freien [https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode.de CC-BY-NC-SA] verfügbar.
+
+SMD-bestückte Bausätze können erworben werden, siehe [[Bezugsquelle-Ing-Dom]]
+
+== Bestückung ==
+=== V2.00 ===
+
+=== V00.xx / V01.xx ===
+
+NanoBCU comes as a kit where the big parts on the bottom side have to be soldered:
+* C4 - 100µF / 35V electrolytic capacitor. Polarization is important, refer to silkscreen or photo
+* L1 and L2 - 220µH inductors
+* R1 - 22R resistor 2512
+* J1 - 7x1 2.54 pin header (or whatever you need to connect to your host PCB)
+* D1 - SS16 reverse polarity protection diode. . Polarization is important, refer to silkscreen. The bar on the diode should match the bar on silkscreen.
+* D2 - SMAJ40CA TVS diode
+
+I recommend to solder the parts in this order: L2, L1, C4, R1, D1, D2, J1
+
+A video showing the soldering process of the bottom parts is at [https://www.youtube.com/watch?v=7OlGxEtVLzo Youtube]
+
+=== Superflat assembling option ===
+
+alternative parts can be assembled to get a superflat version of the NanoBCU with only 5mm total height:
+* C4 100µF / 35V tantalum cap: AVX TCN4107M035R0100E ([https://www.digikey.de/de/products/detail/kyocera-avx/TCN4107M035R0100E/10062721 Digikey])
+* L1 and L2: Bourns SRR4028-221Y ([https://www.digikey.de/de/products/detail/bourns-inc/SRR4028-221Y/2563554 Digikey])
+
+=== Change VCC2 ===
+
+To change VCC2, change R4 and R5 according the NCN5120 dataheet. When VCC2 is greater than 10V, C11 must be changed so that the voltage rating matches or exceeds VCC2 (e.g. when VCC2 = 12V, use a 16V MLCC)
+
+=== Enable High Bus current ===
+For bus current consumption up to 20mA, J3 must be closed (This is the default, closed by a 0R resistor).
+
+For bus current consumption of 10mA or less, J3 can be open.
+
+== Ressources ==
+[[https://github.com/OpenKNX/OpenKNX/blob/main/accessories/NanoBCU/doc/NanoBCU_Schematic_V00.11.png|width=600px]]<br>
+[https://github.com/OpenKNX/OpenKNX/blob/main/accessories/NanoBCU/doc/NanoBCU_Schematic_V00.11.pdf Schematic V00.11]
+
+[[https://github.com/OpenKNX/OpenKNX/blob/main/accessories/NanoBCU/doc/Footprint_3D_Teaser.png|width=600px]]<br>
+[[OpenKNX-KiCad-Lib]] symbol and footprints for different mounting options
+
+[https://github.com/OpenKNX/OpenKNX/tree/main/accessories/NanoBCU Repository with all documentation]
+
+== Software ==
+There are various possibilities to use the NanoBCU.  
+For embedded use we recommend the [https://github.com/thelsing/knx OpenKNX stack].  
+The protocol of the NCN5120 is compatible in almost every case to the TPUart, so it can replace the use of the Siemens BCU or other products featuring TPUart.
+
+
+== Developer Documentation ==
+
+=== Usage of the SAVE pin ===
+
+Details to the SAVE-Pin and the behaviour of the NCN5120 at bus voltage drop down can be found in the NCN5120 datasheet.<br><br>
+The SAVE pin can be used to detect a breakdown of the bus some ms before the 3.3V voltage will also break down - the capacitor on the BCU can buffer some milliseconds what gives you enough time to save some persistent data (like minimum / maximum sensor data, status of output, ...).<br><br>
+Typical you have about 50-200ms, but this depends on the power consumption of the module.<br><br>
+Tis is a measurent with a module consuming 8.5ma bus current (about 35mA @3.3V).<br>
+As you can see, there are about 150ms after the SAVE pin is drawn to ground until 3.3V also breaks down.<br>
+Also note, the SAVE pin may bounce.
+
+[[https://github.com/OpenKNX/OpenKNX/blob/main/accessories/NanoBCU/doc/SAVE_Pin_Timing.png]]<br>
+yellow: 3.3V output of the BCU, blue: SAVE pin
+
+=== Version history ===
+
+* V00.10 - first prototype series and first public beta series
+* V00.11 - changed C4 cap footprint for alternative use of a flat tantalum cap, reduced PCB thickness to 1.0mm
+
+=== Use with NCN5121/5130 ===
+
+The NanoBCU PCB also works with NCN5121 and NCN5130 with following adaptions:
+* R1 27R (was: 22R)
+* C2 220nF (was: 4.7nF)
+* R4 180k (was: 33k)
+* R5 56k (was: 180k)
+
+=== Accessories ===
+
+* [[BCU Breadboard Adapter]]
+* [[ItsyBitsy BCU Connector]]
+* [[PiPico BCU Connector]]
+
+=== Devices using NanoBCU ===
+
+* [[OpenKNX RasPi-HAT]]
+* [[OpenKNX UP1]] devices
+
+== Links ==
+
+[https://knx-user-forum.de/forum/projektforen/konnekting/1603350-nanobcu-ncn5120-weiterentwicklung-der-microbcu2 Vorstellungs- / Entwicklunsthread im KNX User Forum]
+
+[https://knx-user-forum.de/forum/projektforen/konnekting/1575881-sammelbestellung-microbcu2-knx-transceiver-für-ardunio-raspberry-co 1. Sammelbestellung im KNX User Forum]
+
+[https://www.google.de/url?sa=t&rct=j&q=&esrc=s&source=web&cd=&cad=rja&uact=8&ved=2ahUKEwjZ_46X2aftAhUxvlkKHbOJCF4QFjAAegQIBBAC&url=https%3A%2F%2Fwww.onsemi.com%2Fpub%2FCollateral%2FNCN5120-D.PDF&usg=AOvVaw0KUimWgup68HXisop9pYTW OnSemi NCN5120 Datasheet]
+
+== Pictures ==
+[[https://github.com/OpenKNX/OpenKNX/blob/main/accessories/NanoBCU/doc/Pictures/NanoBCU_V00_11_soldered_top.jpg]]
+
+[[https://github.com/OpenKNX/OpenKNX/blob/main/accessories/NanoBCU/doc/Pictures/NanoBCU_V00_11_soldered_bottom_superflat.jpg]]
