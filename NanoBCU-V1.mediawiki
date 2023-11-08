@@ -2,7 +2,7 @@
 
 {|
 |-
-| A very compact bus coupling unit for KNX building automation based on the NCN5120 knx transceiver. It serves as a power supply and UART access to KNX bus, only 18mmx18mm.
+| A very compact bus coupling unit for KNX building automation based on the NCN5120 knx transceiver. It serves as a power supply and UART access to KNX bus, only 18mmx18mm.<br><br>For infos about the newer NanoBCU V2 see [[NanoBCU]]
 | [[https://github.com/OpenKNX/OpenKNX/blob/main/accessories/NanoBCU/doc/Pictures/NanoBCU_V00_10_soldered_top%20-%20Small.jpg|width=200px]] [[https://github.com/OpenKNX/OpenKNX/blob/main/accessories/NanoBCU/doc/Pictures/NanoBCU_superflat_V00_11_soldered_bot.jpg|width=200px]]
 |}
 
