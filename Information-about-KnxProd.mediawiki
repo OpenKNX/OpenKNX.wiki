@@ -31,33 +31,35 @@ Hier ist eine Übersicht der OpenKNX Applikationen: [[Application-Overview]]
 |-
 ! Tag !! Attribut !! Wert !! Kommentar
 |-
-| ApplicationProgram || Name || <code>"OpenKNX: $ApplicationName"</code> || oder ohne "OpenKNX: " ?
+| ApplicationProgram || Name || Freitext || default <code>OpenKNX-<ApplicationName>-<Suffix></code>, oder z.B. <code>OpenKNX-Logic-Presence</code>
 |-
 | Hardware || Name || || ???
 |-
-| Hardware || SerialNumber || <code>$AppID</code> || ??? Änderung führt zum Verlust der Updatefähigkeit
+| Hardware || SerialNumber || <code>$AppID</code> ||
 |-
-| Hardware || Version|| <code>1</code>|| ???
+| Hardware || Version|| <code>1</code>||
 |-
-| Product || Text|| <code>"OpenKNX: <ApplicationName>"</code>|| wird im Katalog in der Spalte "Name" angezeigt
+| Product || Text|| <code>OpenKNX: <ApplicationName> (<Suffix>)</code>|| wird im Katalog in der Spalte "Name" angezeigt
 |-
-| Product || OrderNumber || ??? || wird im Katalog in der Spalte "Bestellnummer" angezeigt
+| Product || OrderNumber || Freitext || default: <code>$AppID</code>, oder z.B. Referenz aufs Device <code>SOM-UP</code>, ...
 |-
-| CatalogSection || Name || <code>"OpenKNX"</code> || Gliederung im Katalog
+| CatalogSection || Name || <code>OpenKNX</code> || Gliederung im Katalog
 |-
-| CatalogSection || Number || <code>"OpenKNX"</code> ||
+| CatalogSection || Number || <code>OpenKNX</code> || Gliederung im Katalog
 |-
-| CatalogItem || Name|| <code>"OpenKNX: <ApplicationName>"</code> ||
+| CatalogItem || Name|| <code>OpenKNX: <ApplicationName> (<Suffix>)</code> ||
 |-
-| CatalogItem || Number || <code>1</code> || ???
+| CatalogItem || Number || <code>1</code> ||
 |}
 
 <code>$ApplicationName</code> = Name der Application, z.B. "Logikmodul"
 
-<code>$AppID</code> = ID der Application in hexadezimaler Darstellung ohne 0x, z.B. "AF01"
+<code>$AppID</code> = ID der Application in hexadezimaler Darstellung ohne 0x, z.B. "AF01" (oder mit 0x ??)
 
 
-Hinweis: muss noch diskutiert werden. Draft !!
+<code>$Suffix</code> = z.B: Beta, Big, ...
+
+Ergebnis der Diskussion am 09.11.2023
 
 === Id Schema und Ersetzung (nur OpenKNXproducer) ===
 
