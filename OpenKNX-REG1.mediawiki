@@ -13,7 +13,7 @@ Ein REG1-Gerät besthet aus
 | [[https://github.com/OpenKNX/OpenKNX-REG1/blob/main/doc/Renderings/OpenKNX_REG1_Base_Teaser_CATIA.png|width=150px]] [[https://github.com/OpenKNX/OpenKNX-REG1/blob/main/doc/Renderings/OpenKNX_REG1_Base_and_App_Teaser_CATIA_open.png|width=150px]]
 |}
 
-== Components ==
+== Komponenten ==
 
 * [[REG1-Controller2040]]
 * [[REG1-IpController2040]]
@@ -21,6 +21,11 @@ Ein REG1-Gerät besthet aus
 * [[REG1-App-Universal]]
 * [[REG1-Case]]
 * [[REG1-App-Eth]]
+
+== Versionen ==
+
+* V0: Erste Entwicklungsserie
+* V1: Redesign mit verbessertem Gehäusekonzept und einfacherem Aufbau, Komponenten und Firmware inkompatibel zu V0
 
 == Devices ==
 
