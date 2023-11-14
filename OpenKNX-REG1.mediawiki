@@ -16,8 +16,11 @@ Ein REG1-Gerät besthet aus
 == Components ==
 
 * [[REG1-Controller2040]]
+* [[REG1-IpController2040]]
 * [[REG1-Front-Universal]]
 * [[REG1-App-Universal]]
+* [[REG1-Case]]
+* [[REG1-App-Eth]]
 
 == Devices ==
 
