@@ -10,10 +10,10 @@ Es ist ein KNX-TP1 Reiheneinbaugerät für 35mm Hutschiene. Mit herausgeführtem
 
 == Komponenten ==
 
-* [[REG1-Controller2040]] >= V00.90
+* [[REG1-Controller2040]] V1
 * [[NanoBCU]] >= V02.00
-* [[REG1-Front-Universal]] >= V00.90
-* [[REG1-Case]]
+* [[REG1-Front-Universal]] V1
+* [[REG1-Case]] V1
 
 == Applications ==
 
