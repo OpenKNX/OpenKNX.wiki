@@ -4,7 +4,7 @@ OpenSource KNX Hard- und Software für Maker, Hobbyisten und Smarthome-Fans
 
 ## [[Informationen für User|Information for Users]]
 
-User die nur fertige und vorkompilierte Firmware für ihre OpenKNX devices benutzen wollen, finden alle wichtigen Informationen [[hier|Information for Users]].
+User die nur fertige und vorkompilierte Firmware für ihre OpenKNX-Devices benutzen wollen, finden alle wichtigen Informationen [[hier|Information for Users]].
 
 Die User Infos sind grundsätzlich ein guter Startpunkt zum Einsteig in OpenKNX, auch als Entwickler.
 
