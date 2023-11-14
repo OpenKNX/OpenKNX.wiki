@@ -5,6 +5,7 @@
 | The REG1-Base is the basic device in the [[OpenKNX-REG1]] system<br><br>
 It is a 1 TE (17.5mm) device for 35mm DIN Rail.<br><br>
 It is meant for applications using no or very little I/O.
+<br><br>This is the legacy version V0. For infos about the newest version see [[REG1-Base]].
 | [[https://github.com/OpenKNX/OpenKNX-REG1/blob/main/doc/Renderings/OpenKNX_REG1_Base_Teaser_CATIA.png|width=150px]] [[https://github.com/OpenKNX/OpenKNX-REG1/blob/main/doc/Renderings/OpenKNX_REG1_Base_Teaser_CATIA_open.png|width=150px]]
 |}
 
