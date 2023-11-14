@@ -1,42 +1,35 @@
-== Description ==
+== Beschreibung ==
 
 {|
 |-
-| The REG1-Base is the basic device in the [[OpenKNX-REG1]] system<br><br>
-It is a 1 TE (17.5mm) device for 35mm DIN Rail.<br><br>
-It is meant for applications using no or very little I/O.
-| [[https://github.com/OpenKNX/OpenKNX-REG1/blob/main/doc/Renderings/OpenKNX_REG1_Base_Teaser_CATIA.png|width=150px]] [[https://github.com/OpenKNX/OpenKNX-REG1/blob/main/doc/Renderings/OpenKNX_REG1_Base_Teaser_CATIA_open.png|width=150px]]
+| Das REG1-Base ist das Grundgerät im [[OpenKNX-REG1]] System<br><br>
+Es ist ein KNX-TP1 Reiheneinbaugerät für 35mm Hutschiene. Mit herausgeführtem I2C/UART-Kanal, 3.3V und GND.<br><br>Ideale Basis für Applikationen mit keinem oder wenig IO-Bedarf.
+<br><br>Die Informationen hier gelten für das REG1-Base V1, für die ältere V0 Version siehe [[REG1-Base-V0]]
+| [[media/devices/REG1-Base-V1.thumb.jpg]]
 |}
 
-== Components ==
+== Komponenten ==
 
+* [[REG1-Controller2040]] >= V00.90
+* [[NanoBCU]] >= V02.00
+* [[REG1-Front-Universal]] >= V00.90
 * [[REG1-Case]]
-* [[REG1-Controller2040]]
-* [[NanoBCU]]
-* [[REG1-Front-Universal]]
 
 == Firmware-Applications ==
 
-* [https://github.com/OpenKNX/OpenKNX/wiki/Produktinfo-Logikmodul LogicModule] - 99 channel logic module
-* [https://github.com/OpenKNX/OpenKNX/wiki/Produktinfo-Pr%C3%A4senzmodul PresenceModule] - 40 channel virtual presence, 99 channel logic module
-
-== GPIO Info ==
-
-* KNX-Tx: GPIO0
-* KNX-Rx: GPIO1
-* Prog-LED: GPIO2
-* Prog-Button: GPIO7
-* KNX-Save: GPIO6
-* Front-Panel (REG1-Front-Universal: LED): GPIO3
-* Front-Panel (REG1-Front-Universal: Button): GPIO24
-* I/O: GPIO8 / GPIO9
+* [https://github.com/OpenKNX/OpenKNX/wiki/Produktinfo-Logikmodul LogicModule] (in work) - 99 channel logic module
+* [https://github.com/OpenKNX/OpenKNX/wiki/Produktinfo-Pr%C3%A4senzmodul PresenceModule] (in work) - 40 channel virtual presence, 99 channel logic module
 
 
-== Sourcing ==
+== Verfügbarkeit ==
 
-You will get complete kits with almost all parts already be soldered [http://spenden.openknx.de here] for a donation. Some soldering skills are still  neccessary.
+* Das KiCAD Projekt der REG1-Front-Universal ist unter der freien [https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode.de CC-BY-NC-SA] verfügbar.
+* Die Gehäusedaten sind unter der freien [https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode.de CC-BY-NC-SA] verfügbar.
+* Der [[UP1-Controller2040]], die [[Nano-BCU]] sowie komplette SMD-bestückte Bausätze können erworben werden, siehe [[Bezugsquelle-Ing-Dom]]
 
-== Assembly ==
+=== Stückliste ===
+
+== Aufbau ==
 
 You should have following parts:
 
