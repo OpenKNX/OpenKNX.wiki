@@ -1,11 +1,15 @@
-== Description ==
+== Beschreibung ==
 
 {|
 |-
-| The system REG1 is a framework and a class of devices sharing common components.<br><br>
-It is designed for usage on 35mm DIN Rails in switch cabinets and has a width of 1 TE (17.5mm).<br><br>
-The modular approach speeds up developement and gives the possibity to use assembled components.<br><br>
-A REG1 device consists of a controller PCB with MCU, Flash, KNX-Connector, USB-Connector, Debug-interface, BCU and 2 IOs. It can be expanded by an application PCB which holds additional functions and connectors (FETs, sensor ICs, terminals, relay). The PCBs are mounted in a custom 3D-printed case.
+| Das REG1-System ist ein Framework und eine Gruppe von OpenKNX-Devices die sich gemeinsame Komponenten teilen.<br><br>
+Es ist für die Verwendung auf 35mm Hutschiene im Schaltschrank designed und 1TE (17.5mm) breit.<br><br>
+Der modulare Ansatz beschleunigt die Entwicklung neuer REG1-Geräte und ermöglicht die Verwendung vorbestückter Teilkomponenten.<br><br>
+Ein REG1-Gerät besthet aus 
+* Controller-PCB mit MCU,USB-Connector, Debug-interface, sowie Busanschluss und ggf. IOs
+* Front-PCB mit Buttons und LEDs
+* optional mit Applikations-PCB für Zusatzfunktionen und Anschlüsse (Binäreingänge, Dimmer, Funkmodule, Busmodule).
+* Gehäuse
 | [[https://github.com/OpenKNX/OpenKNX-REG1/blob/main/doc/Renderings/OpenKNX_REG1_Base_Teaser_CATIA.png|width=150px]] [[https://github.com/OpenKNX/OpenKNX-REG1/blob/main/doc/Renderings/OpenKNX_REG1_Base_and_App_Teaser_CATIA_open.png|width=150px]]
 |}
 
@@ -17,19 +21,53 @@ A REG1 device consists of a controller PCB with MCU, Flash, KNX-Connector, USB-C
 
 == Devices ==
 
-* [[REG1-Base]] - a basic REG1 device for different Applications
+{| class="wikitable" style="margin:auto"
+|-
+! Bild !! Name !! Status !! System !! Applications !! Quelle
+|-
+| rowspan="2" | [[media/devices/REG1-Base-V1.thumb.jpg]]
+| [[REG1-Base]]
+| Public Beta
+| [[OpenKNX-REG1|REG1]]
+| [https://github.com/OpenKNX/OAM-LogicModule LogicModule] ‎<br />
+[https://github.com/OpenKNX/OAM-PresenceModule PresenceModule ]
+| [[Bezugsquelle-Ing-Dom|Ing-Dom]]
+|-
+| colspan="5" |KNX-TP1 Reiheneinbaugerät für 35mm Hutschiene. Mit herausgeführtem I2C/UART-Kanal, 3.3V und GND. Ideale Basis für Applikationen mit keinem oder wenig IO-Bedarf.
+|-
+| rowspan="2" | [[media/devices/REG1-Base-IP.thumb.jpg]]
+| [[REG1-Base-IP]]
+| Public Beta
+| [[OpenKNX-REG1|REG1]]
+| [https://github.com/OpenKNX/OAM-LogicModule LogicModule] *1 ‎<br />
+[https://github.com/OpenKNX/OAM-PresenceModule PresenceModule] *1
+| [[Bezugsquelle-Ing-Dom|Ing-Dom]]
+|-
+| colspan="5" |KNX-IP Reiheneinbaugerät für 35mm Hutschiene. Ideale Basis für Applikationen mit hohem Datenaufkommen und ohne IO-Bedarf. Auch für Anwendung abseits KNX anwendbar.
+|-
+| rowspan="2" | [[media/devices/REG1-Eth-V1.thumb.jpg]]
+| [[REG1-Eth]]
+| Public Beta
+| [[OpenKNX-REG1|REG1]]
+| IP-Router *1
+| [[Bezugsquelle-Ing-Dom|Ing-Dom]]
+|-
+| colspan="5" |KNX-TP Reiheneinbaugerät für 35mm Hutschiene und REG1-App-Eth Erweiterung mit 10/100Base-T Ethernet. Komplett busversorgt. Ideale Basis für Interoperabilität zwischen KNX und IP-Welt.
+|}
+
+
+ *1: geplant
 
 
 == Framework ==
 
-Things that help you develop an own REG1 device
+Komponenten für die Entwicklung eigener REG1-Geräte
 
-* [https://github.com/OpenKNX/OpenKNX-REG1/tree/main/hardware/EDA-Files/REG1-App-Universal REG1-App-Universal]: can be used as a copy&paste KiCAD template project to develop an own application PCB
-* [[OpenKNX-KiCad-Lib]]: a KiCAD symbol and footprint library with 3D-modells
-* [[REG1-Case]]: a 3D model of a 3D-printable case.
-* [[REG1-Module-Case]]: a 3D model of a 3D-printable case.
-* example sketch
+* [https://github.com/OpenKNX/OpenKNX-REG1/tree/main/hardware/EDA-Files/REG1-App-Universal REG1-App-Universal]: Kann als Template-Projekt für die Erstellung eigener Applikations-PCBs verwendet werden
+* [https://github.com/OpenKNX/OpenKNX-REG1/tree/main/hardware/EDA-Files/REG1-Front-Universal REG1-Front-Universal]: Kann als Template-Projekt für die Erstellung eigener Front-PCBs verwendet werden
+* [[OpenKNX-KiCad-Lib]]: eine KiCAD Symbol- und Footprint-Lib
+* [[REG1-Case]]: 3D-druckbares Gehäuse
 
 == Repository ==
 
-All ressources regarding common parts for the whole REG1 system can be found in the [https://github.com/OpenKNX/OpenKNX-REG1 OpenKNX-REG1 Repo]
+Alle Ressourcen für gemeinsame Komponenten im REG1-System finden sich im [https://github.com/OpenKNX/OpenKNX-REG1 OpenKNX-REG1 Repo]
