@@ -1,0 +1,90 @@
+== Description ==
+
+{|
+|-
+| The REG1-Base is the basic device in the [[OpenKNX-REG1]] system<br><br>
+It is a 1 TE (17.5mm) device for 35mm DIN Rail.<br><br>
+It is meant for applications using no or very little I/O.
+| [[https://github.com/OpenKNX/OpenKNX-REG1/blob/main/doc/Renderings/OpenKNX_REG1_Base_Teaser_CATIA.png|width=150px]] [[https://github.com/OpenKNX/OpenKNX-REG1/blob/main/doc/Renderings/OpenKNX_REG1_Base_Teaser_CATIA_open.png|width=150px]]
+|}
+
+== Components ==
+
+* [[REG1-Case]]
+* [[REG1-Controller2040]]
+* [[NanoBCU]]
+* [[REG1-Front-Universal]]
+
+== Firmware-Applications ==
+
+* [https://github.com/OpenKNX/OpenKNX/wiki/Produktinfo-Logikmodul LogicModule] - 99 channel logic module
+* [https://github.com/OpenKNX/OpenKNX/wiki/Produktinfo-Pr%C3%A4senzmodul PresenceModule] - 40 channel virtual presence, 99 channel logic module
+
+== GPIO Info ==
+
+* KNX-Tx: GPIO0
+* KNX-Rx: GPIO1
+* Prog-LED: GPIO2
+* Prog-Button: GPIO7
+* KNX-Save: GPIO6
+* Front-Panel (REG1-Front-Universal: LED): GPIO3
+* Front-Panel (REG1-Front-Universal: Button): GPIO24
+* I/O: GPIO8 / GPIO9
+
+
+== Sourcing ==
+
+You will get complete kits with almost all parts already be soldered [http://spenden.openknx.de here] for a donation. Some soldering skills are still  neccessary.
+
+== Assembly ==
+
+You should have following parts:
+
+[[https://github.com/OpenKNX/OpenKNX-REG1/blob/main/doc/Pictures/Assembly-REG1-Base/20221121_085129%20(Mittel).jpg|width=400px]]
+* solder 01x07 2.54mm angled pin header to the [[NanoBCU]] on to the NanoBCU as shown - cut the pins before soldering!
+
+[[https://github.com/OpenKNX/OpenKNX-REG1/blob/main/doc/Pictures/Assembly-REG1-Base/IMG_20221104_085111029%20(Mittel).jpg|width=400px]]
+[[https://github.com/OpenKNX/OpenKNX-REG1/blob/main/doc/Pictures/Assembly-REG1-Base/IMG_20221104_085452516%20(Mittel).jpg|width=400px]]
+
+* solder J105 - 02x04 2.00mm THT pin header for connecting the front panel
+
+[[https://github.com/OpenKNX/OpenKNX-REG1/blob/main/doc/Pictures/Assembly-REG1-Base/20221121_093125.jpg|width=400px]]
+
+* solder J100 - solder pins for the KNX connector and J200 - 01x04 3.5mm THT screw terminal for I/O
+cut the KNX pins as low as possible before soldering
+
+[[https://github.com/OpenKNX/OpenKNX-REG1/blob/main/doc/Pictures/Assembly-REG1-Base/20221121_093508%20(Mittel).jpg|width=400px]]
+
+* solder the NanoBCU to the Controller2040
+be carefull to solder it 90°!
+
+[[https://github.com/OpenKNX/OpenKNX-REG1/blob/main/doc/Pictures/Assembly-REG1-Base/20221121_113442%20(Mittel).jpg|width=400px]]
+[[https://github.com/OpenKNX/OpenKNX-REG1/blob/main/doc/Pictures/Assembly-REG1-Base/20221121_113550%20(Mittel).jpg|width=400px]]
+
+* configure the ribbon cable - press the IDC connectors with pliers or in a vice.
+
+[[https://github.com/OpenKNX/OpenKNX-REG1/blob/main/doc/Pictures/Assembly-REG1-Base/20221121_113302%20(Mittel).jpg|width=400px]]
+
+
+* solder J1 - 02x04 2.00mm SMD pin header to the REG1-Front-Universal and break away the frame
+
+[[https://github.com/OpenKNX/OpenKNX-REG1/blob/main/doc/Pictures/Assembly-REG1-Base/20221120_205541%20(Mittel).jpg|width=400px]]
+[[https://github.com/OpenKNX/OpenKNX-REG1/blob/main/doc/Pictures/Assembly-REG1-Base/20221120_210241%20(Mittel).jpg|width=400px]]
+[[https://github.com/OpenKNX/OpenKNX-REG1/blob/main/doc/Pictures/Assembly-REG1-Base/20221120_210323%20(Mittel).jpg|width=400px]]
+
+
+* connect Controller and Front with the ribbon cable
+
+[[https://github.com/OpenKNX/OpenKNX-REG1/blob/main/doc/Pictures/Assembly-REG1-Base/20221121_114226%20(Mittel).jpg|width=400px]]
+
+
+* mount it into the REG1-Case
+
+[[https://github.com/OpenKNX/OpenKNX-REG1/blob/main/doc/Pictures/Assembly-REG1-Base/20221121_114244%20(Mittel).jpg|width=400px]]
+[[https://github.com/OpenKNX/OpenKNX-REG1/blob/main/doc/Pictures/Assembly-REG1-Base/20221121_114305%20(Mittel).jpg|width=400px]]
+
+
+* put the cover on the case and tighten the 6 screws gently
+
+[[https://github.com/OpenKNX/OpenKNX-REG1/blob/main/doc/Pictures/Assembly-REG1-Base/20221121_132405%20(Mittel).jpg|width=400px]]
+* connect with a Micro-USB cable to your computer and load a firmware of your choice
