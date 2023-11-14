@@ -1,5 +1,5 @@
 # OpenKNX
-OpenSource KNX Hard- und Software für Maker, Hhobbyisten und Smarthome-Fans
+OpenSource KNX Hard- und Software für Maker, Hobbyisten und Smarthome-Fans
 
 
 ## [[Informationen für User|Information for Users]]
