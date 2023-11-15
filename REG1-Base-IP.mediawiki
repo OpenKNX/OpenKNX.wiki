@@ -23,7 +23,7 @@ Es ist ein KNX "IP only" Reiheneinbaugerät für 35mm Hutschiene. Mit herausgef�
 
 * Das KiCAD Projekt der REG1-Front-Universal ist unter der freien [https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode.de CC-BY-NC-SA] verfügbar.
 * Die Gehäusedaten sind unter der freien [https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode.de CC-BY-NC-SA] verfügbar.
-* Der [[UP1-IpController2040]] sowie komplette SMD-bestückte Bausätze können erworben werden, siehe [[Bezugsquelle-Ing-Dom]]
+* Der [[REG1-IpController2040]] sowie komplette SMD-bestückte Bausätze können erworben werden, siehe [[Bezugsquelle-Ing-Dom]]
 
 === Stückliste ===
 * 1x REG1-IpController2040 V1, SMD teilbestückt
