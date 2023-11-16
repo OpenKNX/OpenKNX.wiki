@@ -1,0 +1,86 @@
+== Beschreibung ==
+
+{|
+|-
+| KNX-TP Reiheneinbaugerät für 35mm Hutschiene und REG1-App-Eth Erweiterung mit 10/100Base-T Ethernet. Komplett busversorgt. Ideale Basis für Interoperabilität zwischen KNX und IP-Welt. <br><br>
+<br><br>
+| [[media/devices/REG1-Eth-V1.thumb.jpg]]
+|}
+
+== Komponenten ==
+
+* [[REG1-Controller2040]] V1
+* [[NanoBCU]] >= V02.00
+* [[REG1-Front-Universal]] V1
+* [[REG1-Case]] V1
+* [[REG1-App-Eth]] V1
+
+== Applications ==
+
+* [[IP-Router]]
+
+
+== Verfügbarkeit ==
+
+* Das KiCAD Projekt der REG1-Front-Universal ist unter der freien [https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode.de CC-BY-NC-SA] verfügbar.
+* Die Gehäusedaten sind unter der freien [https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode.de CC-BY-NC-SA] verfügbar.
+* Der [[REG1-Controller2040]], die [[Nano-BCU]] sowie komplette SMD-bestückte Bausätze können erworben werden, siehe [[Bezugsquelle-Ing-Dom]]
+
+=== Stückliste ===
+* 1x REG1-Controller2040 V1, SMD teilbestückt
+* 2x Wago 243-131 Lötstifte
+* 1x Busklemme rot/grau
+* 1x NanoBCU V2, 5130, 21V
+* 1x FPC-Kabel 10polig RM0.5 gegenüber
+* 1x REG1-Front-Universal V1
+* 1x REG1-App-Eth
+* 1x 1x10 Stiftleiste, gewinkelt, RM2.54
+* 1x Reg1_Case_Cover_wEth_noDebug_noIO_V01.00.stl
+* 1x Reg1_Case_Main_wEth_wSD_noIO_V01.00.stl
+* 1x REG1-Case-Front-Universal_V01.00.stl
+* 4x Schraube DIN7982 2.2x6.5
+
+== Aufbau ==
+
+
+[[https://github.com/OpenKNX/OpenKNX-REG1/blob/main/doc/Pictures/Assembly-REG1-Eth/REG1-Eth_kit.jpg|width=400px]]
+<br>Diese Teile werden benötigt
+
+[[https://github.com/OpenKNX/OpenKNX-REG1/blob/main/doc/Pictures/Assembly-REG1-Eth/REG1-Eth_Assembly01.jpg|width=400px]] 
+<br>J100 - WAGO243-131 Lötstifte wie abgebildet einlöten
+
+[[https://github.com/OpenKNX/OpenKNX-REG1/blob/main/doc/Pictures/Assembly-REG1-Eth/REG1-Eth_Assembly02.jpg|width=400px]] 
+[[https://github.com/OpenKNX/OpenKNX-REG1/blob/main/doc/Pictures/Assembly-REG1-Eth/REG1-Eth_Assembly03.jpg|width=400px]]
+<br>NanoBCU V2 wie abgebildet in den Slot einlegen. Damit die BCU im exakten 90° Winkel eingelötet wird, kann die Frontabdeckung benutzt werden.
+<br>Es wird empfohlen erst eine Verbindung zu löten und anschließend die Ausrichtung zu kontrollieren und ggf. nachzuarbeiten. Dann alle 14 Pads verlöten.
+
+[[https://github.com/OpenKNX/OpenKNX-REG1/blob/main/doc/Pictures/Assembly-REG1-Eth/REG1-Eth_Assembly04.jpg|width=400px]] 
+[[https://github.com/OpenKNX/OpenKNX-REG1/blob/main/doc/Pictures/Assembly-REG1-Eth/REG1-Eth_Assembly05.jpg|width=400px]]
+<br>RJ45-Buchse P1 und Stiftleiste J wie abgebildet einlöten.
+
+
+[[https://github.com/OpenKNX/OpenKNX-REG1/blob/main/doc/Pictures/Assembly-REG1-Eth/REG1-Eth_Assembly07.jpg|width=400px]] 
+[[https://github.com/OpenKNX/OpenKNX-REG1/blob/main/doc/Pictures/Assembly-REG1-Eth/REG1-Eth_Assembly08.jpg|width=400px]]
+<br>App und Controller wie abgebildet ins Gehäuse einlegen und ausrichten. 2 Pins vorsichtig verlöten. Dabei auf Abstand zum Gehäuse und minimale Lötzeit achten, damit sich das Gehäuse nicht verformt.
+
+[[https://github.com/OpenKNX/OpenKNX-REG1/blob/main/doc/Pictures/Assembly-REG1-Eth/REG1-Eth_Assembly09.jpg|width=400px]] 
+[[https://github.com/OpenKNX/OpenKNX-REG1/blob/main/doc/Pictures/Assembly-REG1-Eth/REG1-Eth_Assembly10.jpg|width=400px]]
+<br>App und Controller herausnehmen und alle Pins gut verlöten.
+
+[[https://github.com/OpenKNX/OpenKNX-REG1/blob/main/doc/Pictures/Assembly-REG1-Eth/REG1-Eth_Assembly06.jpg|width=400px]] 
+[[https://github.com/OpenKNX/OpenKNX-REG1/blob/main/doc/Pictures/Assembly-REG1-Eth/REG1-Eth_Assembly11.jpg|width=400px]]
+<br>Das FPC-Kabel wie abgebildet mit Front und Controller verbinden. Die Stecker müssen entriegelt und anschließend wieder verriegelt werden. 
+
+
+
+
+
+[[https://github.com/OpenKNX/OpenKNX-REG1/blob/main/doc/Pictures/Assembly-REG1-Eth/REG1-Eth_Assembly12.jpg|width=400px]] 
+<br>Front und Controller wie abgebildet in das Gehäuse einlegen, anschließend die Frontabdeckung einsetzen.
+
+[[https://github.com/OpenKNX/OpenKNX-REG1/blob/main/doc/Pictures/Assembly-REG1-Eth/REG1-Eth_Assembly13.jpg|width=400px]] 
+<br>Den Gehäusedeckel schließen und die Schrauben mit mit Gefühl anziehen.
+
+Anschließend kann per USB eine kompatible Applikation geladen werden. KNX und USB dürfen nicht gleichzeitig ohne Isolator angeschlossen werden.
+
+
