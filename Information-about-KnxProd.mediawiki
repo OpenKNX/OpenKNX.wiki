@@ -64,22 +64,22 @@ Ergebnis der Diskussion am 09.11.2023
 
 === Id Schema und Ersetzung (nur OpenKNXproducer) ===
 
-To prevent collisions of IDs in the event of the merging and multiplication of modules and channels there is a schema for the differnt IDs used.
+Um Kollisionen von IDs beim Zusammenführen von Modulen und beim Vervielfachen von Kanälen zu vermeiden verwenden wir ein bestimmten Nummernschema.
 
-* t or %T%: The module id in the specific device-fw
-* ccc or %CCC%: channel number, with leading zeros. "000" is reserved for module-specific usage
-* nnn: number, with leading zeros
-* rr: reference number, with leading zeros
+* %T%: Der ModuleType der spezifischen Firmware (Logikmodul hat immer den ModuleType = 1), wird vom OpenKNXproducer ersetzt.
+* %CCC%: Kanalnummer (mit führenden Nullen). Kanal 0 ("000") wird für kanalunabhängige Definitionen verwendet. Wird vom OpenKNXproducer ersetzt.
+* nnn: Nummer des Objektes, wird vom Benutzer vergeben.
+* rr: Nummer einer RefId, wird vom Benutzer vergeben.
 
 
-* Parameter Id: tcccnnn
-* ParameterRef Id: tcccnnn_R-tcccnnnrr
-* ComObject Id: tcccnnn
-* ComObjectRef Id: tcccnnn_R-tcccnnnrr
+* Parameter Id: %T%%CCC%nnn
+* ParameterRef Id: %T%%CCC%nnn_R-%T%%CCC%nnnrr
+* ComObject Id: %T%%CCC%nnn
+* ComObjectRef Id: %T%%CCC%nnn_R-%T%%CCC%nnnrr
 
 == Information ==
 
-=== project versions ===
+=== Projektversionen ===
 
 * xmlns="http://knx.org/xml/project/11" für ETS4
 * xmlns="http://knx.org/xml/project/13" für ETS5.5
@@ -103,10 +103,10 @@ usw. Die machen HighNibble.LowNibble in dezimal...
 
 === Loadprocedures ===
 
-There are 3 possibilities how a Loadprocedure is created:
-* DefaultProcedure: Loadprocedure from knx_master is used
-* ProductProcedure: Loadprocedure in KnxProd is availible
-* MergeProcedure: combination of procedures from knx_master and KnxProd
+Es gibt 3 Mögliche Ladeprozeduren:
+* DefaultProcedure: Die Loadprocedure vom knx_master wird benutzt
+* ProductProcedure: Die Loadprocedure aus der KnxProd wird benutzt
+* MergeProcedure: Eine Kombination aus den oberen beiden wird benutzt.
 
 
 MergeProcedure in knx_master:
@@ -153,7 +153,7 @@ That is the result:
 
 === OrderNumber ===
 
-welcher wert in der xml entspricht der Bestellnummer im Katalog der ETS ?
+Welcher Wert in der xml entspricht der Bestellnummer im Katalog der ETS ?
 
 Product-Ordernumber. Die ist aber auch ein Teil der Product-Id.
 Deswegen: Sonderzeichen und Minus "-" und Unterstrich "_" müssen in der Product-Id excaped werden, durch Punkt ".", gefolgt vom ASCII-Wert des Zeichen in Hex.
@@ -162,11 +162,11 @@ OrderNumber="15-15", in der Product-Id muss dann "....15.2D15..." stehen.
 
 == Tools ==
 
-There are some tools for creating/modifying knxprods.  
-You can find them <a href="https://github.com/OpenKNX/OpenKNX/wiki/Information-for-Developers#knx-product-database-knxprod">here</a>.  
+Es gibt Tools, um knxprod-Dateien zu Editieren oder zu Erstellen.  
+Man findet sie <a href="https://github.com/OpenKNX/OpenKNX/wiki/Information-for-Developers#knx-product-database-knxprod">hier</a>.  
 
 == Misc ==
 
-* Sometimes it can help to delete the complete ETS product store: C:\ProgramData\KNX\ETS5\ProductStore
+* Manchmal kann es helfen, den kompletten ETS Product Store zu löschen: C:\ProgramData\KNX\ETS5\ProductStore
 
-* In ETS Settings, advanced logging can be activated. The Log is under C:\Users\<username>\AppData\Local\KNX\ETS5\Log
+* In der ETS-Einstellungen kann man erweitertes Logging aktivieren. Das Log befindet sich dann unter C:\Users\<username>\AppData\Local\KNX\ETS5\Log
