@@ -7,7 +7,7 @@ Hier gibt es Informationen über den Inhalt und die Struktur von knxprod xml Pro
 
 Bitte lesen: [[How to create an OpenKNX device]]
 
-we agreed to use 0xA000 to 0xAFFF:
+Wir haben uns auf die Nutzung des Bereiches 0xA000 to 0xAFFF geeinigt:
 <table>
 <tr><th>AppId HEX</th><th>AppId DEC</th><th>Manufacturer</th></tr>
 <tr><td>0xA000 to 0xA0FF</td><td>40960 to 41215</td><td><a href="https://github.com/mumpf">mumpf</a></td></tr>
@@ -16,6 +16,7 @@ we agreed to use 0xA000 to 0xAFFF:
 <tr><td>0xA300 to 0xA3FF</td><td>41728 to 41983</td><td><a href="https://github.com/traxanos">traxanos</a></td></tr>
 <tr><td>0xA400 to 0xA4FF</td><td>41984 to 42239</td><td><a href="https://github.com/thewhobox">thewhobox</a></td></tr>
 <tr><td>0xA500 to 0xA5FF</td><td>42240 to 42495</td><td>damic</td></tr>
+<tr><td>0xA600 to 0xA60F</td><td>42496 to 42512</td><td>ab-tools</td></tr>
 <tr><td>0xAC00 to 0xACFF</td><td>44032 to 44287</td><td><a href="https://github.com/cornelius-koepp">cornelius-koepp</a></td></tr>
 <tr><td>0xAE00 to 0xAE28</td><td>44544 to 44584</td><td><a href="https://github.com/ginkel">ginkel</a></td></tr>
 <tr><td>0xAE29 to 0xAE69</td><td>44585 to 44649</td><td><a href="https://github.com/mgeramb">mgeramb</a></td></tr>
