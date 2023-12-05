@@ -1,38 +1,13 @@
 == Scope ==
-Find here information about KnxProd and how to create your own
+Hier gibt es Informationen über den Inhalt und die Struktur von knxprod xml Produktdatenbanken.
 
-== OpenKNX conventions ==
+== OpenKNX Festlegungen ==
 
-=== Id schema and replacement in OpenKNXproducer ===
+=== Application-ID (AppID) ===
 
-To prevent collisions of IDs in the event of the merging and multiplication of modules and channels there is a schema for the differnt IDs used.
+Bitte lesen: [[How to create an OpenKNX device]]
 
-* t or %T%: The module id in the specific device-fw
-* ccc or %CCC%: channel number, with leading zeros. "000" is reserved for module-specific usage
-* nnn: number, with leading zeros
-* rr: reference number, with leading zeros
-
-
-* Parameter Id: tcccnnn
-* ParameterRef Id: tcccnnn_R-tcccnnnrr
-* ComObject Id: tcccnnn
-* ComObjectRef Id: tcccnnn_R-tcccnnnrr
-
-== Information ==
-
-=== project versions ===
-
-* xmlns="http://knx.org/xml/project/11" für ETS4
-* xmlns="http://knx.org/xml/project/13" für ETS5.5
-* xmlns="http://knx.org/xml/project/14" für ETS5.6
-* xmlns="http://knx.org/xml/project/20" für ETS5.7
-* xmlns="http://knx.org/xml/project/21" für ETS6.0
-
-=== ApplicationNumber ===
-
-Please read [[How to create an OpenKNX device]]
-
-we agreed to use 0xA000 to 0xAFFF:
+Wir haben uns auf die Nutzung des Bereiches 0xA000 to 0xAFFF geeinigt:
 <table>
 <tr><th>AppId HEX</th><th>AppId DEC</th><th>Manufacturer</th></tr>
 <tr><td>0xA000 to 0xA0FF</td><td>40960 to 41215</td><td><a href="https://github.com/mumpf">mumpf</a></td></tr>
@@ -41,6 +16,7 @@ we agreed to use 0xA000 to 0xAFFF:
 <tr><td>0xA300 to 0xA3FF</td><td>41728 to 41983</td><td><a href="https://github.com/traxanos">traxanos</a></td></tr>
 <tr><td>0xA400 to 0xA4FF</td><td>41984 to 42239</td><td><a href="https://github.com/thewhobox">thewhobox</a></td></tr>
 <tr><td>0xA500 to 0xA5FF</td><td>42240 to 42495</td><td>damic</td></tr>
+<tr><td>0xA600 to 0xA60F</td><td>42496 to 42512</td><td>ab-tools</td></tr>
 <tr><td>0xAC00 to 0xACFF</td><td>44032 to 44287</td><td><a href="https://github.com/cornelius-koepp">cornelius-koepp</a></td></tr>
 <tr><td>0xAE00 to 0xAE28</td><td>44544 to 44584</td><td><a href="https://github.com/ginkel">ginkel</a></td></tr>
 <tr><td>0xAE29 to 0xAE69</td><td>44585 to 44649</td><td><a href="https://github.com/mgeramb">mgeramb</a></td></tr>
@@ -48,9 +24,71 @@ we agreed to use 0xA000 to 0xAFFF:
 <tr><td>0xAF00 to 0xAFFF</td><td>44800 to 45055</td><td>No public usage</td></tr>
 </table>
 
-Following ApplicationNumbers are already in use:
+Hier ist eine Übersicht der OpenKNX Applikationen: [[Application-Overview]]
 
-[[Application-Overview]]
+=== Werte ===
+
+{| class="wikitable" style="margin:auto"
+|-
+! Tag !! Attribut !! Wert !! Kommentar
+|-
+| ApplicationProgram || Name || Freitext || default <code>OpenKNX-<ApplicationName>-<Suffix></code>, oder z.B. <code>OpenKNX-Logic-Presence</code>
+|-
+| Hardware || Name || || ???
+|-
+| Hardware || SerialNumber || <code>$AppID</code> ||
+|-
+| Hardware || Version|| <code>1</code>||
+|-
+| Product || Text|| <code>OpenKNX: <ApplicationName> (<Suffix>)</code>|| wird im Katalog in der Spalte "Name" angezeigt
+|-
+| Product || OrderNumber || Freitext || default: <code>$AppID</code>, oder z.B. Referenz aufs Device <code>SOM-UP</code>, ...
+|-
+| CatalogSection || Name || <code>OpenKNX</code> || Gliederung im Katalog
+|-
+| CatalogSection || Number || <code>OpenKNX</code> || Gliederung im Katalog
+|-
+| CatalogItem || Name|| <code>OpenKNX: <ApplicationName> (<Suffix>)</code> ||
+|-
+| CatalogItem || Number || <code>1</code> ||
+|}
+
+<code>$ApplicationName</code> = Name der Application, z.B. "Logikmodul"
+
+<code>$AppID</code> = ID der Application in hexadezimaler Darstellung ohne 0x, z.B. "AF01" (oder mit 0x ??)
+
+
+<code>$Suffix</code> = z.B: Beta, Big, ...
+
+Ergebnis der Diskussion am 09.11.2023
+
+=== Id Schema und Ersetzung (nur OpenKNXproducer) ===
+
+Um Kollisionen von IDs beim Zusammenführen von Modulen und beim Vervielfachen von Kanälen zu vermeiden verwenden wir ein bestimmten Nummernschema.
+
+* %T%: Der ModuleType der spezifischen Firmware (Logikmodul hat immer den ModuleType = 1), wird vom OpenKNXproducer ersetzt.
+* %CCC%: Kanalnummer (mit führenden Nullen). Kanal 0 ("000") wird für kanalunabhängige Definitionen verwendet. Wird vom OpenKNXproducer ersetzt.
+* nnn: Nummer des Objektes, wird vom Benutzer vergeben.
+* rr: Nummer einer RefId, wird vom Benutzer vergeben.
+
+
+* Parameter Id: %T%%CCC%nnn
+* ParameterRef Id: %T%%CCC%nnn_R-%T%%CCC%nnnrr
+* ComObject Id: %T%%CCC%nnn
+* ComObjectRef Id: %T%%CCC%nnn_R-%T%%CCC%nnnrr
+
+== Information ==
+
+=== Projektversionen ===
+
+* xmlns="http://knx.org/xml/project/11" für ETS4
+* xmlns="http://knx.org/xml/project/13" für ETS5.5
+* xmlns="http://knx.org/xml/project/14" für ETS5.6
+* xmlns="http://knx.org/xml/project/20" für ETS5.7
+* xmlns="http://knx.org/xml/project/21" für ETS6.0
+* xmlns="http://knx.org/xml/project/22" für ETS6.1
+
+
 
 === ApplicationVersion ===
 ApplicationVersion (im XML -> angezeigt in der ETS):
@@ -65,10 +103,10 @@ usw. Die machen HighNibble.LowNibble in dezimal...
 
 === Loadprocedures ===
 
-There are 3 possibilities how a Loadprocedure is created:
-* DefaultProcedure: Loadprocedure from knx_master is used
-* ProductProcedure: Loadprocedure in KnxProd is availible
-* MergeProcedure: combination of procedures from knx_master and KnxProd
+Es gibt 3 Mögliche Ladeprozeduren:
+* DefaultProcedure: Die Loadprocedure vom knx_master wird benutzt
+* ProductProcedure: Die Loadprocedure aus der KnxProd wird benutzt
+* MergeProcedure: Eine Kombination aus den oberen beiden wird benutzt.
 
 
 MergeProcedure in knx_master:
@@ -115,7 +153,7 @@ That is the result:
 
 === OrderNumber ===
 
-welcher wert in der xml entspricht der Bestellnummer im Katalog der ETS ?
+Welcher Wert in der xml entspricht der Bestellnummer im Katalog der ETS ?
 
 Product-Ordernumber. Die ist aber auch ein Teil der Product-Id.
 Deswegen: Sonderzeichen und Minus "-" und Unterstrich "_" müssen in der Product-Id excaped werden, durch Punkt ".", gefolgt vom ASCII-Wert des Zeichen in Hex.
@@ -124,11 +162,11 @@ OrderNumber="15-15", in der Product-Id muss dann "....15.2D15..." stehen.
 
 == Tools ==
 
-There are some tools for creating/modifying knxprods.  
-You can find them <a href="https://github.com/OpenKNX/OpenKNX/wiki/Information-for-Developers#knx-product-database-knxprod">here</a>.  
+Es gibt Tools, um knxprod-Dateien zu Editieren oder zu Erstellen.  
+Man findet sie <a href="https://github.com/OpenKNX/OpenKNX/wiki/Information-for-Developers#knx-product-database-knxprod">hier</a>.  
 
 == Misc ==
 
-* Sometimes it can help to delete the complete ETS product store: C:\ProgramData\KNX\ETS5\ProductStore
+* Manchmal kann es helfen, den kompletten ETS Product Store zu löschen: C:\ProgramData\KNX\ETS5\ProductStore
 
-* In ETS Settings, advanced logging can be activated. The Log is under C:\Users\<username>\AppData\Local\KNX\ETS5\Log
+* In der ETS-Einstellungen kann man erweitertes Logging aktivieren. Das Log befindet sich dann unter C:\Users\<username>\AppData\Local\KNX\ETS5\Log

@@ -9,3 +9,7 @@ Die fortschreitende Miniaturisierung der Elektronik ermöglicht aber heutzutage 
 Der Verkauf solcher Elektronik ist jedoch mit einem nicht unerheblichen bürokratischen Aufwand und auch Kosten verbunden. Von daher ist das Model quelloffene Hardware und gleichzeitiger Verkauf nicht tragfähig.
 
 Aus diesem Grund gibt es Entwickler nicht-quelloffener, OpenKNX "kompatibler" Hardware.
+
+[[Bezugsquelle Ing-Dom]]
+
+[https://www.smart-mf.de/ Bezugsquelle Smart-MF]

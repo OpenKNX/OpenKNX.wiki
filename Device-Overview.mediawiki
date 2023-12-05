@@ -1,35 +1,60 @@
-## Devices
+== OpenKNX Device ==
+Ein OpenKNX Device ist eine komplette Hardware die eine OpenKNX Application ausführen kann.
 
-* [[REG1-Base]]
-* [[REG1-Module]]
-* [[SEN-UP1-8xTH]]
-* SOM-UP
+== Übersicht ==
+(ohne Anspruch auf Vollständigkeit)
 
-## Beta / in Developement
-
-* [[LED-UP1-6x24V]]
-* [[TAS-UP1-Touch_BE]]
-
-*** UNDER CONSTRUCTION ***
+=== Unterputz (UP) ===
 
 {| class="wikitable" style="margin:auto"
-|+ OpenKNX Devices
 |-
-! Bild !! Name !! Beschreibung !! BUILDFLAG !! Status !! System !! Quelle
+! Bild !! Name !! Status !! System !! Applications !! Quelle
 |-
-| [[https://github.com/OpenKNX/SEN-UP1-8xTH/blob/main/doc/SEN-UP1-8xTH_V00.10_complete_kit_assembled.jpg|width=150px]]
-| SEN-UP1-8xTH
-| KNX-TP1 Unterputz-Sensormodul mit 8 herausgeführten I2C-Kanälen, 3.3V und GND. Technisch sind 16 ESD-geschützte GPIOs mit optionalen PullUps auf den externen Klemmen verfügbar.
-| -
+| rowspan="2" | [[media/devices/SEN-UP1-8xTH.thumb.jpg]]
+| [[SEN-UP1-8xTH]]
 | Public Beta
 | [[OpenKNX-UP1|UP1]]
-| Ing-Dom
+| [[SEN-UP1-8xTH]]
+| [[Bezugsquelle-Ing-Dom|Ing-Dom]]
 |-
-| [[https://github.com/OpenKNX/SEN-UP1-8xTH/blob/main/doc/SEN-UP1-8xTH_V00.10_complete_kit_assembled.jpg|width=150px]]
-| REG1-Base
-| KNX-TP1 Reiheneinbaugerät für 35mm Hutschiene. Mit herausgeführtem I2C/UART-Kanal, 3.3V und GND. Ideale Basis für Applikationen mit keinem oder wenig IO-Bedarf.
-| OKNXHW_REG1_BASE OKNXHW_REG1_BASE_V1 
+| colspan="5" |KNX-TP1 Unterputz-Sensormodul mit 8 herausgeführten I2C-Kanälen, 3.3V und GND. Technisch sind 16 ESD-geschützte GPIOs mit optionalen PullUps auf den externen Klemmen verfügbar.
+|}
+
+=== Reiheneinbaugerät (REG) ===
+
+{| class="wikitable" style="margin:auto"
+|-
+! Bild !! Name !! Status !! System !! Applications !! Quelle
+|-
+| rowspan="2" | [[media/devices/REG1-Base-V1.thumb.jpg]]
+| [[REG1-Base]]
 | Public Beta
 | [[OpenKNX-REG1|REG1]]
-| Ing-Dom
+| [https://github.com/OpenKNX/OAM-LogicModule LogicModule] ‎<br />
+[https://github.com/OpenKNX/OAM-PresenceModule PresenceModule ]
+| [[Bezugsquelle-Ing-Dom|Ing-Dom]]
+|-
+| colspan="5" |KNX-TP1 Reiheneinbaugerät für 35mm Hutschiene. Mit herausgeführtem I2C/UART-Kanal, 3.3V und GND. Ideale Basis für Applikationen mit keinem oder wenig IO-Bedarf.
+|-
+| rowspan="2" | [[media/devices/REG1-Base-IP.thumb.jpg]]
+| [[REG1-Base-IP]]
+| Public Beta
+| [[OpenKNX-REG1|REG1]]
+| [https://github.com/OpenKNX/OAM-LogicModule LogicModule] *1 ‎<br />
+[https://github.com/OpenKNX/OAM-PresenceModule PresenceModule] *1
+| [[Bezugsquelle-Ing-Dom|Ing-Dom]]
+|-
+| colspan="5" |KNX-IP Reiheneinbaugerät für 35mm Hutschiene. Ideale Basis für Applikationen mit hohem Datenaufkommen und ohne IO-Bedarf. Auch für Anwendung abseits KNX anwendbar.
+|-
+| rowspan="2" | [[media/devices/REG1-Eth-V1.thumb.jpg]]
+| [[REG1-Eth]]
+| Public Beta
+| [[OpenKNX-REG1|REG1]]
+| IP-Router *1
+| [[Bezugsquelle-Ing-Dom|Ing-Dom]]
+|-
+| colspan="5" |KNX-TP Reiheneinbaugerät für 35mm Hutschiene und REG1-App-Eth Erweiterung mit 10/100Base-T Ethernet. Komplett busversorgt. Ideale Basis für Interoperabilität zwischen KNX und IP-Welt.
 |}
+
+
+ *1: geplant

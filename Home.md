@@ -1,12 +1,12 @@
 # OpenKNX
-OpenSource KNX software and hardware for maker, hobbyist and home automation enthusiasts
+OpenSource KNX Hard- und Software für Maker, Hobbyisten und Smarthome-Fans
 
 
-## [[Information for Users]]
+## [[Informationen für User|Information for Users]]
 
-Users that only want to use existing (and precompiled) firmware for their OpenKNX devices will find all neccessary information here.
+User die nur fertige und vorkompilierte Firmware für ihre OpenKNX-Devices benutzen wollen, finden alle wichtigen Informationen [[hier|Information for Users]].
 
-The information provided [here](https://github.com/OpenKNX/OpenKNX/wiki/Information-for-Users) is also a good starting point for everyone that wants to beginn with OpenKNX.
+Die User Infos sind grundsätzlich ein guter Startpunkt zum Einsteig in OpenKNX, auch als Entwickler.
 
 
 ## [[Information for Developers]]

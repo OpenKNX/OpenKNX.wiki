@@ -22,6 +22,7 @@ Clone your first OpenKNX repo and restore a build system with our powershell scr
 Build and upload your first firmware with the builtin PlatformIO tasks.
  - [[In Circuit Debugging]]  
 Some helpful information if you want to debug your device.
+ - [[Hinweise zum Arduino-Pico Core]]  
  - [[Versionierung von Modulen (OFM)]]  
 Get information about our versioning tools.
 
