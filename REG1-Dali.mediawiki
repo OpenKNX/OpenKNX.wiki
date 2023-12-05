@@ -26,7 +26,7 @@ Die DALI-Funktion wird über die REG1-App-Dali realisiert.
 * Das KiCAD Projekt der REG1-Front-Universal ist unter der freien [https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode.de CC-BY-NC-SA] verfügbar.
 * Das KiCAD Projekt der REG1-App-Dali ist unter der freien [https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode.de CC-BY-NC-SA] verfügbar.
 * Die Gehäusedaten sind unter der freien [https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode.de CC-BY-NC-SA] verfügbar.
-* Der [[REG1-Controller2040]], die [[Nano-BCU]] sowie komplette SMD-bestückte Bausätze können erworben werden, siehe [[Bezugsquelle-Ing-Dom]]
+* Der [[REG1-Controller2040]], die [[NanoBCU]] sowie komplette SMD-bestückte Bausätze können erworben werden, siehe [[Bezugsquelle-Ing-Dom]]
 
 === Stückliste ===
 * 1x REG1-Controller2040 V1, SMD teilbestückt
