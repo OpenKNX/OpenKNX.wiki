@@ -12,7 +12,7 @@ Die DALI-Funktion wird über die REG1-App-Dali realisiert.
 
 * [[REG1-Controller2040]] V1
 * [[NanoBCU]] >= V02.00
-* REG1-App-Dali (https://github.com/OpenKNX/GW-REG1-Dali/tree/master/Hardware_REG1_App)
+* REG1-App-Dali (https://github.com/OpenKNX/GW-REG1-Dali/tree/master/Hardware/REG1-App-Dali)
 * [[REG1-Front-Universal]] V1
 * [[REG1-Case]] V1
 
@@ -43,7 +43,7 @@ Die DALI-Funktion wird über die REG1-App-Dali realisiert.
 * 1x Anschlussklemme 1x4 RM3.5 KF2EDGR-3.5-4P
 * 1x steckbare Schraubklemme 1x4 RM3.5 KF2EDGK-3.5-4P
 
-== Aufbau (tbd) ==
+== Aufbau (muss noch angepasst werden, zeigt den Aufbau der Grundvariante) ==
 
 
 [[https://github.com/OpenKNX/OpenKNX-REG1/blob/main/doc/Pictures/Assembly-Reg1-Base-V1/REG1-Base-V1_kit.jpg|width=400px]]
