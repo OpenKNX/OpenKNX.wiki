@@ -159,6 +159,12 @@ Product-Ordernumber. Die ist aber auch ein Teil der Product-Id.
 Deswegen: Sonderzeichen und Minus "-" und Unterstrich "_" müssen in der Product-Id excaped werden, durch Punkt ".", gefolgt vom ASCII-Wert des Zeichen in Hex.
 OrderNumber="15-15", in der Product-Id muss dann "....15.2D15..." stehen.
 
+== Icons - Baggages ==
+
+Wir nutzen: https://pictogrammers.com/library/mdi/
+
+aber sobald du was findest, gehst du auf der seite auf custom download -> 16x16 und lädst runter. dannach entferne ich aus dem namen das -custom. also abc-custom.png -> abc.png und lege die in bagagges des commons
+
 
 == Tools ==
 
