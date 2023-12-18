@@ -98,7 +98,7 @@ Eine OpenKNX Applicationen besteht aus einer Produktdatenbank (knxprod) sowie ei
 
 |-
 | rowspan="2" | 0xA11E
-| <b>OAM-IP-Router</b> [[IP-Router|Info]]
+| <b>OAM-IP-Router</b> [[OAM-IP-Router|Info]]
 | Closed Beta
 | [https://github.com/OpenKNX/OAM-IP-Router OAM-IP-Router]
 | [[REG1-Eth]]
