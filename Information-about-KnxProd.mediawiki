@@ -161,10 +161,10 @@ OrderNumber="15-15", in der Product-Id muss dann "....15.2D15..." stehen.
 
 == Icons - Baggages ==
 
-Wir nutzen: https://pictogrammers.com/library/mdi/
+Damit die UI weitestgehend ähnlich aussieht nutzen wir standardmäßig das MDI Iconset (https://pictogrammers.com/library/mdi/).
+Diese werden zur Verwendung unter dem original Namen in Common abgelegt. Es wurden aber nicht pauschal alle Icons heruntergeladen.
 
-aber sobald du was findest, gehst du auf der seite auf custom download -> 16x16 und lädst runter. dannach entferne ich aus dem namen das -custom. also abc-custom.png -> abc.png und lege die in bagagges des commons
-
+Sollte dir ein Icons fehlen, kannst auf der o.g. Webseite nach weiteren Icons suchen. Bitte lade das Icons direkt als 16x16 über den Advanced PNG Export herunter. Im Anschluss entferne bitte den Suffix "-custom" aus dem Dateinamen und lege ihn im Common ab. Möchtest du das Icons erstmal nur Testen, so kann diese natürlich auch erstmal nur im Module-Bagagges abgelegt werden.
 
 == Tools ==
 
