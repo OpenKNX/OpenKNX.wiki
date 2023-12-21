@@ -1,7 +1,8 @@
 Tested on Windows 10, Windows 11 should work, too!
 
-# Installation steps
+# Installation Steps
 
+## Windows Configuration
 Set your Windows to "Developer Mode" [as described here](https://consumer.huawei.com/en/support/content/en-us15594140/)
 
 <kbd>![Developer mode](https://user-images.githubusercontent.com/14316138/224475367-bf24628f-eca6-48a6-9e12-7cd1860a9ae1.png)</kbd>
@@ -14,7 +15,7 @@ Enable also the execution of PowerShell-Scripts (the last entry on the same sett
  
 <kbd>![PowerShell](https://user-images.githubusercontent.com/14316138/224475331-ef281a62-44fe-42a3-9d44-cbce93e19d2a.png)</kbd>
 
-
+## GIT with Symbolic Link Support
 Download and install git from [https://git-scm.com/downloads](https://git-scm.com/downloads) with symbolic link support. This is one of the last advanced settings in the whole sequence of settings and the only one that has to be changed from the default:
 
 <kbd>![Git-Settings](https://user-images.githubusercontent.com/14316138/192711629-a89ecbe9-4158-441d-81b8-ef08c4b24b85.png)</kbd>
@@ -31,19 +32,17 @@ The actual status can be verified using the following command:
 
     git config --global core.symlinks
 
+## OpenKNX-Tools
 Download and install the newest release of OpenKNX-Tools from [https://github.com/OpenKNX/OpenKNXproducer/releases](https://github.com/OpenKNX/OpenKNXproducer/releases) according to installation instructions described in OpenKNX-Wiki [https://github.com/OpenKNX/OpenKNX/wiki/Installation-of-OpenKNX-tools](https://github.com/OpenKNX/OpenKNX/wiki/Installation-of-OpenKNX-tools)
 
+## Visual Studio Code & PlatformIO
 Download and install visual studio code from [https://code.visualstudio.com/download](https://code.visualstudio.com/download) (User installer, 64 bit)
 
-Start visual studio code
-
-Go to extensions (Ctrl-Shift-X)
-
-Enter "platformio" in search field
-
-Install "PlatformIO IDE" extension
-
-Wait until installation is finished, do the necessary reload window afterwards (may take some time)
+1. Start visual studio code
+2. Go to extensions (Ctrl-Shift-X)
+3. Enter "platformio" in search field
+4. Install "PlatformIO IDE" extension
+5. Wait until installation is finished, do the necessary reload window afterwards (may take some time)
 
 Now you have all parts installed to checkout and build an OpenKNX PIO project.
 
