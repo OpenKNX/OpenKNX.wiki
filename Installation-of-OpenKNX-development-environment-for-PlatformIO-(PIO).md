@@ -49,7 +49,7 @@ Now you have all parts installed to checkout and build an OpenKNX PIO project.
 
 # Verify installation
 
-You can do this with any OpenKNX module followint the instructions in [Getting-(cloning)-an-OpenKNX-Project-from-Github](/OpenKNX/OpenKNX/wiki/Getting-(cloning)-an-OpenKNX-Project-from-Github). We suggest to take [OAM-LogicModule](/OpenKNX/OAM-LogicModule).
+You can do this with any OpenKNX module following the instructions in [Getting-(cloning)-an-OpenKNX-Project-from-Github](/OpenKNX/OpenKNX/wiki/Getting-(cloning)-an-OpenKNX-Project-from-Github). We suggest to take [OAM-LogicModule](/OpenKNX/OAM-LogicModule).
 
 If you executed all cloning instructions and the build was successfull, everything is fine and you are done.
 
