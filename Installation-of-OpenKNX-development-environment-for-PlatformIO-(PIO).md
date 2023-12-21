@@ -6,7 +6,9 @@ Set your Windows to "Developer Mode" [as described here](https://consumer.huawei
 
 <kbd>![Developer mode](https://user-images.githubusercontent.com/14316138/224475367-bf24628f-eca6-48a6-9e12-7cd1860a9ae1.png)</kbd>
 
-> **Information:** Developer Mode allows you to work with symbolic links in Windows without administrator privileges. OpenKNX PIO projects use symbolic links and developer mode makes it easy to work with. If you don't want or are not allowed to use developer mode, you can still compile OpenKNX PIO projects, but then you have to ensure, that all github clone operations are executed from a Windows Command Prompt (cmd) with administrator privileges. Other shells (like git bash) will not work with symlinks without developer mode.
+> **Information:** Developer Mode allows you to work with symbolic links in Windows without administrator privileges. OpenKNX PIO projects use symbolic links and developer mode makes it easy to work with.
+> 
+> **Alternatives:** If you don't want or are not allowed to use developer mode, you can still compile OpenKNX PIO projects, but then you have to ensure, that all github clone operations are executed from a Windows Command Prompt (cmd) with administrator privileges, or the [group policy *Create symbolic links*](https://learn.microsoft.com/en-us/windows/security/threat-protection/security-policy-settings/create-symbolic-links) is enabled for the user-account. Other shells (like git bash) will not work with symlinks without developer mode.
 
 Enable also the execution of PowerShell-Scripts (the last entry on the same settings page as developer mode). This enables all scripts you need for a successfull setup.
  
