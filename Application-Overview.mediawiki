@@ -163,7 +163,7 @@ Eine OpenKNX Applicationen besteht aus einer Produktdatenbank (knxprod) sowie ei
 ! colspan="5" | 0xA3 [https://github.com/traxanos traxanos]
 
 |-
-| rowspan="2" | 0xA302
+| rowspan="2" | 0xA302<br/>0xA303
 | <b>VirtualButtonModul</b>
 | 
 | [https://github.com/OpenKNX/OAM-VirtualButton OAM-VirtualButton]
