@@ -164,12 +164,22 @@ Eine OpenKNX Applicationen besteht aus einer Produktdatenbank (knxprod) sowie ei
 
 |-
 | rowspan="2" | 0xA302<br/>0xA303
-| <b>VirtualButtonModul</b>
+| <b>Virtueller Taster</b>
 | 
 | [https://github.com/OpenKNX/OAM-VirtualButton OAM-VirtualButton]
 | Diverse 
 |-
 | colspan="4" | Ein Tastermodul, dass verschiedene Tasterfunktionen virtuell abbilden kann.
+
+|-
+| rowspan="2" | 0xA304<br/>0xA305
+| <b>Zählermodul (in Planung)</b>
+| 
+| [https://github.com/OpenKNX/OAM-Meter OAM-Meter]
+| Diverse 
+|-
+| colspan="4" | Impulsezähler, Tarfizähler, Betriesbstundezählrt, Zwischenzähler...
+
 
 <!-- ############################## thewhobox 0xA4 ############################## -->
 |-
