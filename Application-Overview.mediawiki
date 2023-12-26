@@ -165,7 +165,7 @@ Eine OpenKNX Applicationen besteht aus einer Produktdatenbank (knxprod) sowie ei
 |-
 | rowspan="2" | 0xA302<br/>0xA303
 | <b>Virtueller Taster</b>
-| 
+| Stable (OFM)
 | [https://github.com/OpenKNX/OAM-VirtualButton OAM-VirtualButton]
 | Diverse 
 |-
@@ -173,8 +173,8 @@ Eine OpenKNX Applicationen besteht aus einer Produktdatenbank (knxprod) sowie ei
 
 |-
 | rowspan="2" | 0xA304<br/>0xA305
-| <b>Zählermodul (in Planung)</b>
-| 
+| <b>Zählermodul</b>
+| In Planung
 | [https://github.com/OpenKNX/OAM-Meter OAM-Meter]
 | Diverse 
 |-
