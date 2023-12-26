@@ -167,9 +167,9 @@ Eine OpenKNX Applicationen besteht aus einer Produktdatenbank (knxprod) sowie ei
 | <b>VirtualButtonModul</b>
 | 
 | [https://github.com/OpenKNX/OAM-VirtualButton OAM-VirtualButton]
-| [[REG1-Eth]]
+| Diverse 
 |-
-| colspan="4" |hier Beschreibung einfügen
+| colspan="4" | Ein Tastermodul, dass verschiedene Tasterfunktionen virtuell abbilden kann.
 
 <!-- ############################## thewhobox 0xA4 ############################## -->
 |-
