@@ -160,7 +160,7 @@ Eine OpenKNX Applicationen besteht aus einer Produktdatenbank (knxprod) sowie ei
 |-
 ! colspan="5" | 
 |-
-! colspan="5" | 0xA3 traxanos  
+! colspan="5" | 0xA3 [https://github.com/traxanos traxanos]
 
 |-
 | rowspan="2" | 0xA302
