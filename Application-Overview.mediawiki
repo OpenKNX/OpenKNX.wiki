@@ -139,7 +139,7 @@ Eine OpenKNX Applicationen besteht aus einer Produktdatenbank (knxprod) sowie ei
 | colspan="4" |hier Beschreibung einfügen
 
 |-
-| rowspan="2" | 0xA228
+| rowspan="2" | 0xA228<br/>0xA229
 | <b>SoundModule</b>
 | ???
 | [https://github.com/OpenKNX/SOM-UP SOM-UP]
