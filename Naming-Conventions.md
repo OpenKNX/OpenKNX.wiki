@@ -24,7 +24,7 @@ all devices should be named reagrding this rules
 
 * REGn - Reiheneinbaugerät für Hutschiene 35mm, n = Anzahl TE
 * UP - Unterputzgerät für den Einbau in Schalterdosen
-* UP1 - OenKNX-UP1 System
+* UP1 - OpenKNX-UP1 System
 
 ### Naming of a complete device
 
