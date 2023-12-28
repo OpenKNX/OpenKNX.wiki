@@ -17,18 +17,20 @@ This list is not yet complete! Please contribute, at least with your own modules
 {| class="wikitable" style="margin:auto"
 |+ OpenKNX Modules Overview
 |-
-! Type !! Name !! Description !! RP2040 !! SAMD21 !! Prefix !! State !! Maintainer
+! Type !! Name !! Description !! RP2040 !! SAMD21 !! ESP32 !! Prefix !! State !! Maintainer
 |-
-| OGM || [https://github.com/OpenKNX/OGM-Common Common] || Basis für jede OpenKNX Application || X || X || N/A || Prod. || 
+| OGM || [https://github.com/OpenKNX/OGM-Common Common] || Basis für jede OpenKNX Application || X || X || X || N/A || Prod. || 
 |-
-| OFM || [https://github.com/OpenKNX/OFM-LogicModule LogicModule] || KNX Logik Verarbeitung ||  X || X || LOG || Prod. || [https://github.com/mumpf mumpf]
+| OFM || [https://github.com/OpenKNX/OFM-LogicModule LogicModule] || KNX Logik Verarbeitung ||  X || X || X 1) || LOG || Prod. || [https://github.com/mumpf mumpf]
 |-
-| OFM || [https://github.com/OpenKNX/OFM-THPSensorModule THPSensorModule] || Digitale Temperatur, Luftfeuchte und Drucksensoren || X || - || THP || Beta || [https://github.com/Ing-Dom Ing-Dom]
+| OFM || [https://github.com/OpenKNX/OFM-THPSensorModule THPSensorModule] || Digitale Temperatur, Luftfeuchte und Drucksensoren || X || - || ? || THP || Beta || [https://github.com/Ing-Dom Ing-Dom]
 |-
 | OFM || [https://github.com/OpenKNX/OFM-FileTransferModule FileTransferModule] || Überträgt Dateien oder Updates über KNX (TP oder IP) || X || - || - || Beta || [https://github.com/thewhobox thewhobox] 
 |-
-| OFM || [https://github.com/OpenKNX/OFM-PresenceModule PresenceModule] || (virtuelle) Präsenzmelder || X || X || PM || Prod. || [https://github.com/mumpf mumpf]
+| OFM || [https://github.com/OpenKNX/OFM-PresenceModule PresenceModule] || (virtuelle) Präsenzmelder || X || X || X 1) !!PM || Prod. || [https://github.com/mumpf mumpf]
 |-
-| OFM || [https://github.com/OpenKNX/OFM-VirtualButton VirtualButton] || (virtuelle) Taster || X || ? || BTN || Prod. || [https://github.com/traxanos traxanos]
+| OFM || [https://github.com/OpenKNX/OFM-VirtualButton VirtualButton] || (virtuelle) Taster || X || ? || ? || BTN || Prod. || [https://github.com/traxanos traxanos]
 |-
 |}
+
+1) Keine offizielle Release verfügbar (eigenes Build ist notwendig), aber das Modul wurde bereits mit ESP32 getestet.
