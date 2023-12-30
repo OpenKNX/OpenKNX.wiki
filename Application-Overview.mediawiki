@@ -172,7 +172,7 @@ Eine OpenKNX Applicationen besteht aus einer Produktdatenbank (knxprod) sowie ei
 | colspan="4" | Ein Tastermodul, dass verschiedene Tasterfunktionen virtuell abbilden kann.
 
 |-
-| rowspan="2" | 0xA304<br/>0xA305
+| rowspan="2" | 0xA304<br/>0xA305<br/>0xA306<br/>0xA307
 | <b>Zählermodul</b>
 | In Planung
 | [https://github.com/OpenKNX/OAM-Meter OAM-Meter]
