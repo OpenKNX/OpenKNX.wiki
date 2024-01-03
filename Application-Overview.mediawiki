@@ -228,12 +228,22 @@ Eine OpenKNX Applicationen besteht aus einer Produktdatenbank (knxprod) sowie ei
 
 |-
 | rowspan="2" | 0xAE2A
-| <b>SmartHomeBridge</b>
+| <b>SmartHomeBridgeModule</b>
 | 
 | [https://github.com/OpenKNX/OAM-SmartHomeBridge OAM-SmartHomeBridge]
 | 
 |-
 | colspan="4" |KNX Geräte in Apple HomeKit und mit Alexa (Philips Hue Emulation) verwenden
+
+
+|-
+| rowspan="2" | 0xAE2C
+| <b>SonosModule</b>
+| 
+| [https://github.com/OpenKNX/OAM-Sonos OAM-Sonos]
+| 
+|-
+| colspan="4" |Sonos Steuerung über KNX
 
 
 |}
