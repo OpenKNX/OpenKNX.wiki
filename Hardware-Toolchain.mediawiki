@@ -1,0 +1,19 @@
+ WIP work in progress 
+
+== Verwendete Tools: ==
+
+* KiCAD 7.0.x
+* FreeCAD 0.21.x mit Addon KiCAD StepUp v10.20.x (optional, nur für 3D-Konstruktion benötigt)
+
+
+== KiCad Setup ==
+* KiCAD mit Installer installieren
+* [[OpenKNX-KiCad-Lib]] einbinden
+* OpenKNX [https://github.com/OpenKNX/EasyEDALib EasyEDALib] einbinden (nur für OpenKNX Mitglieder)
+
+
+== FreeCAD Setup ==
+* Install FreeCad
+* Install "KicadStepUp Workbench" and "dxf-library" over AddOn Manager
+* Switch to KiCadStepUp Workbench (Drop-Down Box Top Left near Main Menu)
+* Adjust FreeCad Settings: Import-Export => Step and DXF, 3d model paths, kicadStepUpGui according to the [CheatSheet](https://raw.githubusercontent.com/easyw/kicadStepUpMod/master/demo/kicadStepUp-cheat-sheet.pdf) (defaults do NOT work!)
