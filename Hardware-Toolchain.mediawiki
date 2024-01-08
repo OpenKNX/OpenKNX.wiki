@@ -16,4 +16,4 @@
 * Install FreeCad
 * Install "KicadStepUp Workbench" and "dxf-library" over AddOn Manager
 * Switch to KiCadStepUp Workbench (Drop-Down Box Top Left near Main Menu)
-* Adjust FreeCad Settings: Import-Export => Step and DXF, 3d model paths, kicadStepUpGui according to the [CheatSheet](https://raw.githubusercontent.com/easyw/kicadStepUpMod/master/demo/kicadStepUp-cheat-sheet.pdf) (defaults do NOT work!)
+* Adjust FreeCad Settings: Import-Export => Step and DXF, 3d model paths, kicadStepUpGui according to the [https://raw.githubusercontent.com/easyw/kicadStepUpMod/master/demo/kicadStepUp-cheat-sheet.pdf CheatSheet] (defaults do NOT work!)
