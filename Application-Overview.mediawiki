@@ -261,6 +261,8 @@ Hinweise zur Pflege dieser Liste:
 |-
 ! PropertyId !! Name !! Description
 <!-- ############################## ObjectIndex 0x00 (0) ############################## -->
+|-
+! colspan="5" |ObjectIndex 0x00 (0)
 
 |-
 | 242
@@ -273,6 +275,8 @@ Hinweise zur Pflege dieser Liste:
 ! colspan="3" |
 
 <!-- ############################## ObjectIndex 0x9F (159) ############################## -->
+|-
+! colspan="5" |ObjectIndex 0x9F (159)
 
 |-
 | 0
@@ -343,6 +347,8 @@ Hinweise zur Pflege dieser Liste:
 ! colspan="3" |
 
 <!-- ############################## ObjectIndex 0xA0 (160) ############################## -->
+|-
+! colspan="5" |ObjectIndex 0xA0 (160)
 
 
 |-
@@ -355,6 +361,8 @@ Hinweise zur Pflege dieser Liste:
 ! colspan="3" |
 
 <!-- ############################## ObjectIndex 0xA4 (164) ############################## -->
+|-
+! colspan="5" |ObjectIndex 0xA4 (164)
 
 |-
 | 2
