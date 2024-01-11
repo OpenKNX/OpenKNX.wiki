@@ -25,6 +25,8 @@ Some helpful information if you want to debug your device.
  - [[Hinweise zum Arduino-Pico Core]]  
  - [[Versionierung von Modulen (OFM)]]  
 Get information about our versioning tools.
+ - [[FunctionProperties]]
+Liste von OpenKNX FunctionProperty IDs und Beschreibung
 
 ### KNX Product Database (knxprod)
 
