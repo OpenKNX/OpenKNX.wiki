@@ -257,6 +257,11 @@ Hinweise zur Pflege dieser Liste:
 
 
 === FunctionProperties ===
+Für die Verwendung von FunctionProperties haben wir uns geeinigt, dass wir alle Module auf den ObjectIndex=0x9F gelegt werden.  
+Die PropertyId gibt dann ein Modul an.  
+Das erste byte der Daten kann dann als Kommando ausgewertet werden.  
+Ausgenommen davon sind das FileTransferModule, sowie das Dali-GW.  
+
 {| class="wikitable" style="margin:auto"
 |-
 ! PropertyId !! Name !! Description
