@@ -40,5 +40,5 @@ Auf andere Branches haben alle Developers Schreibrechte, Members müssen über P
 * Einladung in die github-Org und Aufname ins Team "Members"
 
 === Developers ===
-* Members, die über einen längeren Zeitraum aktiv sind und Beiträge leisten können bei Bedarf ins Developers Team aufgenommen werden.
+* Members, die über einen längeren Zeitraum aktiv sind, Beiträge leisten und an Meetings teilnehmen können bei Bedarf ins Developers Team aufgenommen werden.
 * Abstimmung über die Aufnahme im coreteam
