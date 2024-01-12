@@ -88,44 +88,12 @@ Ausgenommen davon sind das FileTransferModule, sowie das Dali-GW.
 |-
 | 0
 | GW-UP1-IR
-| Kommandos für das IR-Modul
-
-
-|-
-! colspan="3" |
-
-<!-- ############################## ObjectIndex 0xA4 (164) ############################## -->
-|-
-! colspan="5" |ObjectIndex 0xA4 (164)
+| Kommandos für das Infrarot-Gateway
 
 |-
-| 2
-| handleType
-| Lese EVG DeviceType
+| 1
+| GW-REG1-Dali
+| Kommandos für das Dali-Gateway
 
-|-
-| 3
-| handleScan
-| Scanne den Dali Bus
-
-|-
-| 4
-| handleAssign
-| Gebe einem EVG eine Kurzadresse
-
-|-
-| 5
-| handleAddress
-| Gebe unadressierten EVGs automatisch eine Kurzadresse
-
-|-
-| 10
-| handleEvgWrite
-| Schreibe Einstellungen in das EVG
-
-|-
-| 11
-| handleEvgRead
-| Lese Einstellungen aus dem EVG
 
 |}
