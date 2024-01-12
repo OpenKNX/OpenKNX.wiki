@@ -28,3 +28,17 @@ Mitglied des github-Teams [https://github.com/orgs/OpenKNX/teams/developers Deve
 Jedes Repo sollte einen oder mehrere Besitzer haben (Zuweisung der Rolle Admin in den Repo-Settings).
 Die Besitzer können weitere Maintainer hinzufügen, die Schreibrechte auf die Protected-Branches haben
 Auf andere Branches haben alle Developers Schreibrechte, Members müssen über PRs aus privaten Forks beitragen
+
+
+
+== Aufnahme ==
+
+=== Members ===
+* Abstimmung über die Aufnahme im coreteam
+* Kandidat liefert Vorname / Name / Email (Adresse ?) ,  und github-Account
+* Einladung zu slack
+* Einladung in die github-Org und Aufname ins Team "Members"
+
+=== Developers ===
+* Members, die über einen längeren Zeitraum aktiv sind und Beiträge leisten können bei Bedarf ins Developers Team aufgenommen werden.
+* Abstimmung über die Aufnahme im coreteam
