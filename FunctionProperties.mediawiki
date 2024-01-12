@@ -95,5 +95,10 @@ Ausgenommen davon sind das FileTransferModule, sowie das Dali-GW.
 | GW-REG1-Dali
 | Kommandos für das Dali-Gateway
 
+|-
+| 2
+| OFM-Meter
+| Kommandos für das Metermodul
+
 
 |}
