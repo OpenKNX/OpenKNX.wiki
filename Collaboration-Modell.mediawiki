@@ -1,0 +1,30 @@
+== Scope ==
+Hier wird Beschrieben wie wir als OpenKNX-Gemeinschaft zusammenarbeiten, welche Gruppen es gibt, welche Berechtigungen vergeben werden, wie Entscheidungen getroffen werden.
+
+Weiterhin auch, wie diese Konzepte technisch umgesetzt werden.
+
+
+=== Globale Benutzergruppen / Berechtigungsstufe OpenKNX github organization / slack ===
+
+
+* Public: sieht unsere Public Repos, pull / clone / Issues
+
+* Member:
+Mitglied der [https://github.com/OpenKNX OpenKNX-Github Organization], Mitglied im [https://app.slack.com Slack-Channel]
+=> Lesezugriff auf alle Repos und public channels im Slack
+
+* Developer
+Mitglied des github-Teams [https://github.com/orgs/OpenKNX/teams/developers Developers]
+=> Push-Berechtigung für alle Repos (nur non-protected branches)
+
+* coreteam
+
+
+* Admins
+
+=== Repo Berechtigungen ===
+
+
+Jedes Repo sollte einen oder mehrere Besitzer haben (Zuweisung der Rolle Admin in den Repo-Settings).
+Die Besitzer können weitere Maintainer hinzufügen, die Schreibrechte auf die Protected-Branches haben
+Auf andere Branches haben alle Developers Schreibrechte, Members müssen über PRs aus privaten Forks beitragen
