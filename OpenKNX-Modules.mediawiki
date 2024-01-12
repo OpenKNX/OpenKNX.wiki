@@ -25,7 +25,7 @@ This list is not yet complete! Please contribute, at least with your own modules
 |-
 | OFM || [https://github.com/OpenKNX/OFM-THPSensorModule THPSensorModule] || Digitale Temperatur, Luftfeuchte und Drucksensoren || X || - || ? || THP || Beta || [https://github.com/Ing-Dom Ing-Dom]
 |-
-| OFM || [https://github.com/OpenKNX/OFM-FileTransferModule FileTransferModule] || Überträgt Dateien oder Updates über KNX (TP oder IP) || X || - || - || Beta || [https://github.com/thewhobox thewhobox] 
+| OFM || [https://github.com/OpenKNX/OFM-FileTransferModule FileTransferModule] || Überträgt Dateien oder Updates über KNX (TP oder IP) || X || - || - || N/A || Beta || [https://github.com/thewhobox thewhobox] 
 |-
 | OFM || [https://github.com/OpenKNX/OFM-PresenceModule PresenceModule] || (virtuelle) Präsenzmelder || X || X || X 1) !!PM || Prod. || [https://github.com/mumpf mumpf]
 |-
@@ -34,3 +34,9 @@ This list is not yet complete! Please contribute, at least with your own modules
 |}
 
 1) Keine offizielle Release verfügbar (eigenes Build ist notwendig), aber das Modul wurde bereits mit ESP32 getestet.
+
+=== FunctionProperties ===
+
+Infos über [[FunctionProperties]].
+
+Und welches Modul welche PropertyId verwendet.

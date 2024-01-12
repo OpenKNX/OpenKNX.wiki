@@ -7,19 +7,7 @@ Ausgenommen davon sind das FileTransferModule, sowie das Dali-GW.
 {| class="wikitable" style="margin:auto"
 |-
 ! PropertyId !! Name !! Description
-<!-- ############################## ObjectIndex 0x00 (0) ############################## -->
-|-
-! colspan="5" |ObjectIndex 0x00 (0)
 
-|-
-| 242
-| Infrared
-| Kommandos für das IR-Modul (wird umgezogen)
-
-
-
-|-
-! colspan="3" |
 
 <!-- ############################## ObjectIndex 0x9F (159) ############################## -->
 |-
@@ -97,11 +85,10 @@ Ausgenommen davon sind das FileTransferModule, sowie das Dali-GW.
 |-
 ! colspan="5" |ObjectIndex 0xA0 (160)
 
-
 |-
-| X
-| blabla
-| Hier kommen dann andere Module hin
+| 0
+| GW-UP1-IR
+| Kommandos für das IR-Modul
 
 
 |-
