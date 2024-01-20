@@ -1,10 +1,9 @@
 ## Quick Start Guide
 
-1. Select and get/build some compatible OpenKNX device, see [[Device Overview]]
-2. Download the software release package linked on the specific hardware wiki page
+1. Suche dir ein passenden OpenKNX Gerät aus: [[Device Overview]] und baue es auf
+2. Wähle eine passende OpenKNX Application aus und lade ein ReleasePackage herunter
 3. [[Installation of OpenKNX tools]]
-4. Read the Readme-Release.txt inside the software release package and execute the steps
-5. Have fun ;)
+4. Lies die Readme-Release.txt innerhalb des ReleasePackages und befolge die Anweisungen dort
 
 ## Reference
 
