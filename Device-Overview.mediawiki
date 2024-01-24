@@ -40,7 +40,7 @@ Ein OpenKNX Device ist eine komplette Hardware die eine OpenKNX Application ausf
 | [[REG1-Base-IP]]
 | Public Beta
 | [[OpenKNX-REG1|REG1]]
-| [https://github.com/OpenKNX/OAM-LogicModule LogicModule] ‎<br />
+| [https://github.com/OpenKNX/OAM-LogicModule LogicModule] ‎ *1<br />
 [https://github.com/OpenKNX/OAM-PresenceModule PresenceModule] *1
 | [[Bezugsquelle-Ing-Dom|Ing-Dom]]
 |-
