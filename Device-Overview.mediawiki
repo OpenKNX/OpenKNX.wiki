@@ -31,7 +31,7 @@ Ein OpenKNX Device ist eine komplette Hardware die eine OpenKNX Application ausf
 | Public Beta
 | [[OpenKNX-REG1|REG1]]
 | [https://github.com/OpenKNX/OAM-LogicModule LogicModule] ‎<br />
-[https://github.com/OpenKNX/OAM-PresenceModule PresenceModule ]
+[https://github.com/OpenKNX/OAM-PresenceModule PresenceModule ] *1
 | [[Bezugsquelle-Ing-Dom|Ing-Dom]]
 |-
 | colspan="5" |KNX-TP1 Reiheneinbaugerät für 35mm Hutschiene. Mit herausgeführtem I2C/UART-Kanal, 3.3V und GND. Ideale Basis für Applikationen mit keinem oder wenig IO-Bedarf.
@@ -41,7 +41,7 @@ Ein OpenKNX Device ist eine komplette Hardware die eine OpenKNX Application ausf
 | Public Beta
 | [[OpenKNX-REG1|REG1]]
 | [https://github.com/OpenKNX/OAM-LogicModule LogicModule] ‎<br />
-[https://github.com/OpenKNX/OAM-PresenceModule PresenceModule]
+[https://github.com/OpenKNX/OAM-PresenceModule PresenceModule] *1
 | [[Bezugsquelle-Ing-Dom|Ing-Dom]]
 |-
 | colspan="5" |KNX-IP Reiheneinbaugerät für 35mm Hutschiene. Ideale Basis für Applikationen mit hohem Datenaufkommen und ohne IO-Bedarf. Auch für Anwendung abseits KNX anwendbar.
@@ -59,7 +59,7 @@ Ein OpenKNX Device ist eine komplette Hardware die eine OpenKNX Application ausf
 | [[REG1-Dali]]
 | Closed Beta
 | [[OpenKNX-REG1|REG1]]
-| [https://github.com/OpenKNX/GW-REG1-Dali GW-REG1-Dali] *1
+| [https://github.com/OpenKNX/GW-REG1-Dali GW-REG1-Dali]
 | [[Bezugsquelle-Ing-Dom|Ing-Dom]]
 |-
 | colspan="5" |KNX-TP Reiheneinbaugerät für 35mm Hutschiene und REG1-App-Dali Erweiterung für den Einsatz als KNX / Dali Gateway.
