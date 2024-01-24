@@ -50,7 +50,7 @@ Ein OpenKNX Device ist eine komplette Hardware die eine OpenKNX Application ausf
 | [[REG1-Eth]]
 | Public Beta
 | [[OpenKNX-REG1|REG1]]
-| [https://github.com/OpenKNX/OAM-IP-Router IP-Router] *1
+| [https://github.com/OpenKNX/OAM-IP-Router IP-Router]
 | [[Bezugsquelle-Ing-Dom|Ing-Dom]]
 |-
 | colspan="5" |KNX-TP Reiheneinbaugerät für 35mm Hutschiene und REG1-App-Eth Erweiterung mit 10/100Base-T Ethernet. Komplett busversorgt. Ideale Basis für Interoperabilität zwischen KNX und IP-Welt.
