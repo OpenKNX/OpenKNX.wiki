@@ -4,7 +4,7 @@
 |-
 | Das REG1-Base-IP ist das IP-Grundgerät im [[OpenKNX-REG1]] System<br><br>
 Es ist ein KNX "IP only" Reiheneinbaugerät für 35mm Hutschiene. Mit herausgeführtem I2C/UART-Kanal, 3.3V und GND.<br><br>Ideale Basis für Applikationen mit hohem Datenaufkommen.<br><br>
-Die Versorgung erfolgt mit 9-24V DC SELV. Der unverdrosselte Ausgang einer KNX SPannungsversorgung darf NICHT verwendet werden !
+Die Versorgung erfolgt mit 9-24V DC SELV. Der unverdrosselte Ausgang einer KNX Spannungsversorgung darf NICHT verwendet werden !
 | [[media/devices/REG1-Base-IP.thumb.jpg]]
 |}
 
