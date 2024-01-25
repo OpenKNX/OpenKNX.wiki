@@ -25,17 +25,6 @@ Eine OpenKNX Applicationen besteht aus einer Produktdatenbank (knxprod) sowie ei
 <br>Mit geeigneter Hardware [https://www.smart-mf.de/ Real Presence] wird ein Präsenzmelder realisiert, der auch unbewegte Personen erkennt.
 <br>Die Applikation gibt es in 2 Versionen: 0xA000 (Präsenzmodul) für SAMD-Hardware und 0xA002 (Präsenzmodul groß) für RP2040-Hardware. Neue Geräte sollten mit Präsenzmodul (groß) genutzt werden.
 <br><br>Empfohlene Devices (als VPM): [[REG1-Base]], [https://www.smart-mf.de/ VPM]
-
-|-
-| rowspan="2" | 0xA002
-| <b>Präsenzmelder (groß)</b>
-| 
-| [https://github.com/OpenKNX/OAM-PresenceModule OAM-PresenceModule]
-| [https://www.smart-mf.de/ Real Presence]
-|-
-| colspan="4" | hier Beschreibung einfügen
-<br><br>Empfohlene Devices (virtueller Präsenzmelder): [[REG1-Base]], [https://www.smart-mf.de/ VPM]
-
 |-
 | rowspan="2" | 0xA0??
 | <b>Sensormodul</b>
