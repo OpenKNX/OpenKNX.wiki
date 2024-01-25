@@ -44,13 +44,14 @@ Eine OpenKNX Applicationen besteht aus einer Produktdatenbank (knxprod) sowie ei
 | colspan="4" | hier Beschreibung einfügen
 
 |-
-| rowspan="2" | 0xA030
+| rowspan="2" | 0xA030<br>0xA032
 | <b>Logikmodul</b>
 | 
 | [https://github.com/OpenKNX/OAM-LogicModule OAM-LogicModule]
 | Diverse
 |-
-| colspan="4" | hier Beschreibung einfügen
+| colspan="4" | Das Logikmodul implementiert viele Logikfunktionen, siehe [[Produktinfo-Logikmodul]]. Es ist als Modul in vielen OpenKNX-Applikationen enthalten. Es kann aber auch als Standalone-Gerät auf eigener Hardware laufen.
+<br>Das Logikmodul hat 2 verschiedene Applikationen: 0xA030 für TP-Hardware und 0xA032 für IP-Hardware.
 <br><br>Empfohlene Devices: [[REG1-Base]], [https://www.smart-mf.de/ Logikmodul]
 
 |-
