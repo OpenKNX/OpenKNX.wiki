@@ -5,7 +5,7 @@
 | Das REG1-System ist ein Framework und eine Gruppe von OpenKNX-Devices die sich gemeinsame Komponenten teilen.<br><br>
 Es ist für die Verwendung auf 35mm Hutschiene im Schaltschrank designed und 1TE (17.5mm) breit.<br><br>
 Der modulare Ansatz beschleunigt die Entwicklung neuer REG1-Geräte und ermöglicht die Verwendung vorbestückter Teilkomponenten.<br><br>
-Ein REG1-Gerät besthet aus 
+Ein REG1-Gerät besteht aus 
 * Controller-PCB mit MCU,USB-Connector, Debug-interface, sowie Busanschluss und ggf. IOs
 * Front-PCB mit Buttons und LEDs
 * optional mit Applikations-PCB für Zusatzfunktionen und Anschlüsse (Binäreingänge, Dimmer, Funkmodule, Busmodule).
