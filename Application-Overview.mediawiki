@@ -21,7 +21,7 @@ Eine OpenKNX Applicationen besteht aus einer Produktdatenbank (knxprod) sowie ei
 | [https://github.com/OpenKNX/OAM-PresenceModule OAM-PresenceModule]
 | [https://www.smart-mf.de/ Real Presence]
 |-
-| colspan="4" | hier Beschreibung einfügen
+| colspan="4" | Eine Präsenzmelder-Applikation, die klassische Präsenzanwendungen erlaubt und die auch zur Erweiterungen von bestehender PM-Hardware geeignet ist (als Virtueller Präsenzmelder - VPM), siehe [[Produktinfo-Präsenzmodul]] 
 <br><br>Empfohlene Devices (virtueller Präsenzmelder): [[REG1-Base]], [https://www.smart-mf.de/ VPM]
 
 |-
