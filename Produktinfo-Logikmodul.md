@@ -119,7 +119,7 @@ Zeitschaltuhren
 
 ## Applikationsbeschreibung
 
-Die aktuelle Applikationsbeschreibung ist hier zu finden: [Applikationsbeschreibung-Logik](../../OAM-LogicModule/blob/main/doc/Applikationsbeschreibung-Logik.md)
+Die aktuelle Applikationsbeschreibung ist hier zu finden: [Applikationsbeschreibung-Logik](https://github.com/OpenKNX/OFM-LogicModule/blob/v1/doc/Applikationsbeschreibung-Logik.md)
  
 ## Hardware
 
@@ -156,11 +156,11 @@ Die folgende Liste erhebt keinen Anspruch auf Vollständigkeit:
 
 ## Varianten
 
-Das Logikmodul ist in der Version 1.5.3 verfügbar.
+Das Logikmodul ist in der Version 3.1.3 verfügbar.
 
 ## Releases
 
-Das Logikmodul ist als [LogicModule-Release-1.5.3](../../OAM-LogicModule/releases/tag/1.5.3-release) freigegeben. 
+Das Logikmodul ist als [LogicModule-Release-3.1.3](../../OAM-LogicModule/releases/tag/3.1.3-release) freigegeben. 
 
 > Empfehlung: Falls das Logikmodul standalone auf einer RP2040-Hardware installiert werden soll, sollte man [gleich zum VPM greifen](Präsenzmodul-‐-Produktinfo). Man erhält exakt die selbe Logik mit gleich vielen Logikkanälen, bekommt aber noch weitere 40 Präsenzkanäle dazu. Falls man die nicht nutzt, ist das kein Nachteil, aber falls man mal was in der Richtung machen will, hat man VPM-Kanäle verfügbar.
 
@@ -168,21 +168,6 @@ Das Logikmodul ist als [LogicModule-Release-1.5.3](../../OAM-LogicModule/release
 
 ## Änderungshistorie
 
-Eine detaillierte Änderungshistorie findet ihr immer am Anfang der [Applikationsbeschreibung-Logik](../../OAM-LogicModule/blob/main/doc/Applikationsbeschreibung-Logik.md#änderungshistorie).
-
-Im Folgenden werden nur größere Änderungen aufgeführt:
-
-### Firmware 1.5.3, Applikation 1.5
-
-* FIX: Der Delta-Input-Converter hat beim Start keinen ReadRequest auf einem Eingang gesendet, wenn auf dem anderen Eingang ein Wert empfangen wurde.
-* NEU: TOR hat jetzt einen Tri-State-Eingang zum öffnen vom Tor: Das Tor ist beim Neustart weder offen noch geschlossen und agiert somit beim ersten Telegramm erwartungskonform
-* NEU: TOR ist bei Neustart am Ausgang undefiniert und wird mit dem ersten öffnen/schließen erst initialisiert.
-* NEU: Mathematische Funktion "Glättung" von Werten eingeführt
-* Dieses Release profitiert primär von den Stabilitätsverbesserungen des KNX-Stack
-
-### Firmware 1.4.2, Applikation 1.4
-
-Die letzte zuvor offiziell freigegebene Firmware und ETS-Applikation
-
+Eine detaillierte Änderungshistorie findet ihr immer am Anfang der [Applikationsbeschreibung-Logik](https://github.com/OpenKNX/OFM-LogicModule/blob/v1/doc/Applikationsbeschreibung-Logik.md#änderungshistorie).
 
 
