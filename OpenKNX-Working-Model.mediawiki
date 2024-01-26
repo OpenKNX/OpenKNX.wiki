@@ -1,0 +1,49 @@
+== Scope ==
+
+Hier werden Festlegungen zur Zusammenarbeit im OpenKNX Projekt dokumentiert
+
+Hinweis: aktuell in Abstimmung
+
+== Repositories == 
+* über neue Repositories in der OpenKNX github Organisation entscheidet das Coreteam
+
+=== Festlegungen für alle Repos ===
+Hinweis: Abweichungen für besondere Repos sind grundsätzlich möglich
+
+* das Members-Team bekommt Read-Berechtigung
+* das Developers-Team bekommt Write-Berechtigung
+* der (oder die) Owner des Repos wird als Admin berechtigt (beinhaltet Maintain-Rechte)
+* die "Hauptbranches" werden per branch-protection geschützt (Push/Merge nur durch Maintainer)
+* der Owner kann weitere Maintainer festlegen
+
+=== KNX stack ===
+
+'''draft''' 
+* wir legen mind. 2 Maintainer fest.
+* Jeder PR wird von einem der beiden gemerged (wenn ein neuer pr kommt assigned sich einer diesen. Ein Maintainer merged keine eigenen PRs.)
+* jeder PR bleibt für Zeit x offen, in der Zeit hat jeder die Möglichkeit ein Review zu machen (x: tbd) => Ankündigung im slack damit es alle sehen
+* der Maintainer entscheidet ob er einfach nach Zeit x ohne Review merged oder ob er zur Beurteilung noch Review von Person x braucht.
+* der PR-Ersteller macht einen speziellen "squashed" branch als Quelle für den PR (Name -merge oder -squash oder ...)
+
+== Mitglieder ==
+* über die Aufnahme neuer Mitglieder ins OpenKNX-Projekt entscheidet das coreteam (technisch: Aufnahme als Mitglied der OpenKNX github Organisation , Aufnahme ins Members Team, Slack-Zugang)
+
+=== Teams ===
+==== Coreteam ====
+* [https://github.com/orgs/OpenKNX/teams/coreteam]
+* das Coreteam besteht aus Mitgliedern die sich über lange Zeit für das Projekt engagieren und die Werte des Projekts vertreten
+* das Coreteam ist im Wesentlichen ein Entscheidungsgremium
+* die Mitgliedschaft im coreteam ist mit keinen besonderen (technischen) Berechtigungen verbunden
+* über die Mitglieder des Coreteams entscheidet das Coreteam selbst
+
+==== Developers ====
+* Mitglied in [https://github.com/orgs/OpenKNX/teams/developers]
+* Entwickler mit einer gewissen Erfahrung und Aktivität im OpenKNX Projekt
+* Grundsätzliche Push-Berechtigung in allen Repos (Ausnahmen pro Repo möglich, in der Regel nicht auf protected branches)
+* Über die Mitglieder des Developers Teams entscheidet das coreteam
+
+==== Members ====
+* Mitglied in [https://github.com/orgs/OpenKNX/teams/members]
+* Grundsätzliche Lese-Berechtigung in allen Repos, auch private (Ausnahmen pro Repo möglich)
+* Zugang zum [https://openknx.slack.com Slack Channel]
+* Über die Mitglieder des Members Teams entscheidet das Coreteam
