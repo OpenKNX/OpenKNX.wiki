@@ -10,6 +10,8 @@ Pleas make sure you also read [[Information for Users]].
 If you want to create a new repo please use our naming conventions.
  - [[Repository structure]]  
 This is how we organize our repos.
+ - [[OpenKNX Working Model]]  
+Regeln zur Zusammenarbeit im OpenKNX Projekt
 
 ### Software Developement
 
