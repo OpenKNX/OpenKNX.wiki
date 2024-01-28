@@ -50,7 +50,7 @@ Die DALI-Funktion wird über die REG1-App-Dali realisiert.
 <br>Diese Teile werden benötigt
 
 [[https://github.com/OpenKNX/OpenKNX-REG1/blob/main/doc/Pictures/Assembly-Reg1-Base-V1/REG1-Base-V1_Assembly01.jpg|width=400px]]
-<br>J100 - WAGO243-131 Lötstifte und J200 - Anschlkussklemme 1x4 RM3,5 wie abgebildet einlöten
+<br>J100 - WAGO243-131 Lötstifte und J200 - Anschlussklemme 1x4 RM3,5 wie abgebildet einlöten
 
 [[https://github.com/OpenKNX/OpenKNX-REG1/blob/main/doc/Pictures/Assembly-Reg1-Base-V1/REG1-Base-V1_Assembly02.jpg|width=400px]] [[https://github.com/OpenKNX/OpenKNX-REG1/blob/main/doc/Pictures/Assembly-Reg1-Base-V1/REG1-Base-V1_Assembly03.jpg|width=400px]]
 <br>NanoBCU V2 wie abgebildet in den Slot einlegen. Damit die BCU im exakten 90° Winkel eingelötet wird, kann die Frontabdeckung benutzt werden.
