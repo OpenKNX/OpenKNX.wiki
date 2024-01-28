@@ -18,7 +18,7 @@ Die DALI-Funktion wird über die REG1-App-Dali realisiert.
 
 == Applications ==
 
-* https://github.com/OpenKNX/GW-REG1-Dali/tree/master/Firmware
+* https://github.com/OpenKNX/GW-REG1-Dali
 
 
 == Verfügbarkeit ==
@@ -43,28 +43,40 @@ Die DALI-Funktion wird über die REG1-App-Dali realisiert.
 * 1x Anschlussklemme 1x4 RM3.5 KF2EDGR-3.5-4P
 * 1x steckbare Schraubklemme 1x4 RM3.5 KF2EDGK-3.5-4P
 
-== Aufbau (muss noch angepasst werden, zeigt den Aufbau der Grundvariante) ==
+== Aufbau ==
 
 
-[[https://github.com/OpenKNX/OpenKNX-REG1/blob/main/doc/Pictures/Assembly-Reg1-Base-V1/REG1-Base-V1_kit.jpg|width=400px]]
+[[https://github.com/OpenKNX/OpenKNX-REG1/blob/main/doc/Pictures/Assembly-REG1-Dali/REG1-Dali_kit.jpg|width=400px]]
 <br>Diese Teile werden benötigt
 
-[[https://github.com/OpenKNX/OpenKNX-REG1/blob/main/doc/Pictures/Assembly-Reg1-Base-V1/REG1-Base-V1_Assembly01.jpg|width=400px]]
-<br>J100 - WAGO243-131 Lötstifte und J200 - Anschlussklemme 1x4 RM3,5 wie abgebildet einlöten
+[[https://github.com/OpenKNX/OpenKNX-REG1/blob/main/doc/Pictures/Assembly-REG1-Dali/REG1-Dali_Assembly01.jpg|width=400px]]
+<br>J100 - WAGO243-131 Lötstifte wie abgebildet einlöten
 
-[[https://github.com/OpenKNX/OpenKNX-REG1/blob/main/doc/Pictures/Assembly-Reg1-Base-V1/REG1-Base-V1_Assembly02.jpg|width=400px]] [[https://github.com/OpenKNX/OpenKNX-REG1/blob/main/doc/Pictures/Assembly-Reg1-Base-V1/REG1-Base-V1_Assembly03.jpg|width=400px]]
-<br>NanoBCU V2 wie abgebildet in den Slot einlegen. Damit die BCU im exakten 90° Winkel eingelötet wird, kann die Frontabdeckung benutzt werden.
-
-[[https://github.com/OpenKNX/OpenKNX-REG1/blob/main/doc/Pictures/Assembly-Reg1-Base-V1/REG1-Base-V1_Assembly04.jpg|width=400px]]
+[[https://github.com/OpenKNX/OpenKNX-REG1/blob/main/doc/Pictures/Assembly-REG1-Dali/REG1-Dali_Assembly02.jpg|width=400px]]
+<br>NanoBCU V2 wie abgebildet in den Slot einlegen. Eine Lötmatte mit Vertiefungen ist hilfreich bei der exakten 90° Ausrichtung.
 <br>Es wird empfohlen erst eine Verbindung zu löten und anschließend die Ausrichtung zu kontrollieren und ggf. nachzuarbeiten. Dann alle 14 Pads verlöten.
 
-[[https://github.com/OpenKNX/OpenKNX-REG1/blob/main/doc/Pictures/Assembly-Reg1-Base-V1/REG1-Base-V1_Assembly05.jpg|width=400px]] [[https://github.com/OpenKNX/OpenKNX-REG1/blob/main/doc/Pictures/Assembly-Reg1-Base-V1/REG1-Base-V1_Assembly06.jpg|width=400px]]
+[[https://github.com/OpenKNX/OpenKNX-REG1/blob/main/doc/Pictures/Assembly-REG1-Dali/REG1-Dali_Assembly03.jpg|width=400px]]
+[[https://github.com/OpenKNX/OpenKNX-REG1/blob/main/doc/Pictures/Assembly-REG1-Dali/REG1-Dali_Assembly04.jpg|width=400px]]
+<br>Anschlussklemme 1x4 RM3,5 und 1x10 Stiftleiste wie abgebildet einlöten.
+
+[[https://github.com/OpenKNX/OpenKNX-REG1/blob/main/doc/Pictures/Assembly-REG1-Dali/REG1-Dali_Assembly05.jpg|width=400px]]
+<br>App und Controller wie abgebildet ins Gehäuse einlegen und ausrichten. 2 Pins vorsichtig verlöten. Dabei auf Abstand zum Gehäuse und minimale Lötzeit achten, damit sich das Gehäuse nicht verformt.
+
+[[https://github.com/OpenKNX/OpenKNX-REG1/blob/main/doc/Pictures/Assembly-REG1-Dali/REG1-Dali_Assembly06.jpg|width=400px]]
+<br>App und Controller herausnehmen und alle Pins gut verlöten.
+
+
+[[https://github.com/OpenKNX/OpenKNX-REG1/blob/main/doc/Pictures/Assembly-REG1-Eth/REG1-Eth_Assembly06.jpg|width=400px]] 
+[[https://github.com/OpenKNX/OpenKNX-REG1/blob/main/doc/Pictures/Assembly-REG1-Dali/REG1-Dali_Assembly07.jpg|width=400px]]
 <br>Das FPC-Kabel wie abgebildet mit Front und Controller verbinden. Die Stecker müssen entriegelt und anschließend wieder verriegelt werden. 
 
-[[https://github.com/OpenKNX/OpenKNX-REG1/blob/main/doc/Pictures/Assembly-Reg1-Base-V1/REG1-Base-V1_Assembly07.jpg|width=400px]] [[https://github.com/OpenKNX/OpenKNX-REG1/blob/main/doc/Pictures/Assembly-Reg1-Base-V1/REG1-Base-V1_Assembly08.jpg|width=400px]]
+[[https://github.com/OpenKNX/OpenKNX-REG1/blob/main/doc/Pictures/Assembly-REG1-Dali/REG1-Dali_Assembly08.jpg|width=400px]]
+[[https://github.com/OpenKNX/OpenKNX-REG1/blob/main/doc/Pictures/Assembly-REG1-Dali/REG1-Dali_Assembly09.jpg|width=400px]]
 <br>Front und Controller wie abgebildet in das Gehäuse einlegen, anschließend die Frontabdeckung einsetzen.
 
-[[https://github.com/OpenKNX/OpenKNX-REG1/blob/main/doc/Pictures/Assembly-Reg1-Base-V1/REG1-Base-V1_Assembly09.jpg|width=400px]]
+[[https://github.com/OpenKNX/OpenKNX-REG1/blob/main/doc/Pictures/Assembly-REG1-Dali/REG1-Dali_Assembly10.jpg|width=400px]]
 <br>Den Gehäusedeckel schließen und die Schrauben mit mit Gefühl anziehen.
 
-Anschließend kann per USB eine kompatible Applikation geladen werden. KNX und USB dürfen nicht gleichzeitig ohne Isolator angeschlossen werden.
+[[media/devices/REG1-Dali.jpg|width=400px]]
+<br>Anschließend kann per USB eine kompatible Applikation geladen werden. KNX und USB dürfen nicht gleichzeitig ohne Isolator angeschlossen werden.
