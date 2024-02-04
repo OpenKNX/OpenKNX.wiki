@@ -160,7 +160,7 @@ Das Logikmodul ist in der Version 3.1.3 verfügbar.
 
 ## Releases
 
-Das Logikmodul ist als [LogicModule-Release-3.1.3](../../OAM-LogicModule/releases/tag/3.1.3-release) freigegeben. 
+Das Logikmodul ist als [LogicModule-Release-3.1.4](../../OAM-LogicModule/releases) freigegeben. 
 
 Die untenstehende Empfehlung bitte erstmal ignorieren oder noch etwas warten, eine 3.1-Version vom VPM ist noch nicht fertig. Die bisher verfügbare VPM-Version beinhaltet noch das Logikmodul 1.5.x. 
 
