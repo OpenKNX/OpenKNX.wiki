@@ -94,7 +94,7 @@ Verfügbare Formeln
 * Maximum
 * 2-Bit zu Int 
 * Glättung von Werten
-* Es ist möglich bentzterdefinierte Formeln in die Firmware einbauen
+* Es ist möglich benutzerdefinierte Formeln in die Firmware einbauen
 
 Sonderfunktionen
 
