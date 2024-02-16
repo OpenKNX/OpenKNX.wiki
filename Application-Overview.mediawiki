@@ -26,6 +26,15 @@ Eine OpenKNX Applicationen besteht aus einer Produktdatenbank (knxprod) sowie ei
 <br>Die Applikation gibt es in 2 Versionen: 0xA000 (Präsenzmodul) für SAMD-Hardware und 0xA002 (Präsenzmodul groß) für RP2040-Hardware. Neue Geräte sollten mit Präsenzmodul (groß) genutzt werden.
 <br><br>Empfohlene Devices (als VPM): [[REG1-Base]], [https://www.smart-mf.de/ VPM]
 |-
+| rowspan="2" | 0xA005
+| <b>Dummy</b>
+| 
+| [https://github.com/OpenKNX/OAM-Dummy OAM-Dummy]
+| 
+|-
+| colspan="4" | Das ist die OpenKNX Dummy Applikation. Sie wird benötigt, wenn man virtuelle Geräte oder Server in seiner Topologie nutzen möchte und Filtertabellen korrekt berechnet werden sollen.
+
+|-
 | rowspan="2" | 0xA0??
 | <b>Sensormodul</b>
 | 
