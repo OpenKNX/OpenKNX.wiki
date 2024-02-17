@@ -61,30 +61,27 @@ enthalten.
 Der Inhalt der Datei ist:
 
     #include "versions.h"
-
-    //////////////////////////////////////////////////////////////
+    
     // Change the following 3 lines and adopt to your module names
-    ////////////////////////////////////////////////////////////// 
-    #define ModuleVersion_ModuleName <PutYourModuleName>
-    #define ModuleVersion_knxprod_h VALUE(XXX_ModuleVersion)
-    #define ModuleVersion_versions_h MODULE_<PutYourModuleName>_ETS
-
+    #define ModuleVersion_ModuleName "SampleModule"
+    #define ModuleVersion_knxprod_h SAM_ModuleVersion
+    #define ModuleVersion_version_h MODULE_SampleModule_ETS
+    
     // ATTENTION: This file is evaluated during build, by OpenKNXproducer and some build scripts.
     // No changes needed behind this point
-
     #define VALUE_TO_STRING(x) #x
     #define VALUE(x) VALUE_TO_STRING(x)
-
+    
     #if ModuleVersion_knxprod_h != ModuleVersion_version_h
-        #pragma message "\n\n\nYou need to >>> INCREASE YOUR <<< ETS ApplicationVersion and manually synchronize op:verify of " ModuleVersion_ModuleName " to " VALUE(ModuleVersion_version_h) "\n\n(see https://github.com/OpenKNX/OpenKNX/wiki/Versionierung-von-Modulen-(OFM)#fehler-vom-compiler )\n\n\n"
+        #pragma message "\n\n\nYou need to >>> INCREASE YOUR <<< ETS ApplicationVersion and manually synchronize op:verify of "             ModuleVersion_ModuleName " to " VALUE(ModuleVersion_version_h) "\n\n(see https://github.com/OpenKNX/OpenKNX/wiki/Versionierung-von-Modulen-(OFM)#fehler-vom-compiler )\n\n\n"
         #pragma GCC error "\n\nETS Application Version problem (see next message)\n\n"
     #endif
 
 Die ersten drei #define-Anweisungen sind für das jeweilige Modul anzupassen. Dabei sind
 
-1. Name des Moduls, wird nur für die Fehlermeldung verwendet, falls Versionen nicht übereinstimmen.
-2. Version des Moduls aus der knxprod.h-Datei, diese Version wird vom OpenKNXproducer generiert und besteht immer aus dem Modulpräfix, gefolgt von "ModuleVersion".
-3. Version des Moduls aus der versions.h-Datei. Diese wird vom Prepare-Step während Firmware-Build-Prozesses generiert und enthält die Version, die in der library.json angegeben worden ist, konvertiert in den Nummernbereich der ETS. Der Name besteht immer aus "MODULE", gefolgt von Namen des Moduls, gefolgt von "ETS".
+1. Name des Moduls, wird nur für die Fehlermeldung verwendet, falls Versionen nicht übereinstimmen, hier SampleModule
+2. Version des Moduls aus der knxprod.h-Datei, diese Version wird vom OpenKNXproducer generiert und besteht immer aus dem Modulpräfix, gefolgt von "ModuleVersion", hier SAM_ModuleVersion
+3. Version des Moduls aus der versions.h-Datei. Diese wird vom Prepare-Step während Firmware-Build-Prozesses generiert und enthält die Version, die in der library.json angegeben worden ist, konvertiert in den Nummernbereich der ETS. Der Name besteht immer aus "MODULE", gefolgt von Namen des Moduls, gefolgt von "ETS", hier MODULE_SampleModule_ETS
 
 Das Coding nach "ATTENTION" sorgt nur für eine halbwegs menschenwürdige Fehlermeldung beim Build und einem Build-Abbruch und muss nicht angepasst werden. 
 
