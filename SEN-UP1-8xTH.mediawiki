@@ -31,7 +31,7 @@ With FDM print they normally not needed.
 
 == Software ==
 
-* [https://github.com/OpenKNX/SEN-UP1-8xTH/releases/tag/0.1.0-release Firmware V0.1.0]
+* [https://github.com/OpenKNX/SEN-UP1-8xTH/releases/latest Latest FW / ETS Release]
 
 == User Documentation ==
 
