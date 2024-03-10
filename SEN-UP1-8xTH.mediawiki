@@ -33,10 +33,25 @@ With FDM print they normally not needed.
 
 * [https://github.com/OpenKNX/SEN-UP1-8xTH/releases/latest Latest FW / ETS Release]
 
-== User Documentation ==
+== User Dokumentation ==
 
-=== Assembly ===
+=== Aufbau ===
 
+tbd
+
+=== Sensoren anschließen ===
+
+Die Kanalzuordnung ist wie folgt:
+
+[[https://github.com/OpenKNX/SEN-UP1-8xTH/blob/main/doc/SEN-UP1-8xTH_V00.10_channel_numbering.jpg|width=500px]]
+
+Grundsätzlich benötigt I2C immer Pullups im Bereich 1k - 10k auf der Daten- und der Taktleitung. Für diese ggf. notwendigen Pullups sind Einbauplätze für 0805 SMD-Chip-Widerstände vorgesehen.
+
+* Anschluss von I2C-Sensoren (SHT, BME): Auf handelsüblichen Breakout-Boards für digitale Sensoren sind aber idR die benötigten Pullups bereits bestückt.
+
+* Anschluss von DS18B20 (OneWire) Sensoren: Pro Kanal können 2 Sensoren angeschlossen werden. Die DATA-Leitung des Sensors ist mit SCL / 1 oder SCA / 2 zu verbinden. Hier ist idR ein 4.7k Widerstand nötig.
+
+* Anschluss von Tastern/Schaltern: Pro Kanal können 2 Kontakte angeschlossen werden. SCL / 1 bzw. SCA / 2 ist über den Kontakt mit GND zu verbinden.
 
 
 === Firmware ===
