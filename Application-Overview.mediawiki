@@ -231,7 +231,7 @@ Eine OpenKNX Applicationen besteht aus einer Produktdatenbank (knxprod) sowie ei
 
 |-
 | rowspan="2" | 0xAE2A
-| <b>SmartHomeBridgeModule</b>
+| <b>SmartHomeBridge</b>
 | 
 | [https://github.com/OpenKNX/OAM-SmartHomeBridge OAM-SmartHomeBridge]
 | 
@@ -248,6 +248,15 @@ Eine OpenKNX Applicationen besteht aus einer Produktdatenbank (knxprod) sowie ei
 |-
 | colspan="4" |Sonos Steuerung über KNX
 
+
+|-
+| rowspan="2" | 0xAE2E
+| <b>InternetServices</b>
+| 
+| [https://github.com/OpenKNX/OAM-InternetServices OAM-InternetServices]
+| 
+|-
+| colspan="4" |Internet Services: Wheater
 
 |}
 
