@@ -9,17 +9,17 @@ OpenKNX uses PowerShell-Scripts for installation of tools, creation of knxprod f
 ![PowerShell](https://user-images.githubusercontent.com/14316138/224476082-d14187fd-a33b-41d4-82ce-b70789facac8.png)
 
 Another way is to open a Windows PowerShell with administrator rights. You can check the actual setting with the command 
-"Get-ExecutionPolicy"
+"Get-ExecutionPolicy -List"
 
-To allow the execution of the PowerShell-Scripts it should show "RemoteSigned" (set by the Update & Security Settings). 
+To allow the execution of the PowerShell-Scripts it should show "Unrestricted" or "Bypass" for the CurrentUser. 
 
-If the actual setting is "Restricted" you should execute the following command in the Windows PowerShell with administrator rights:
-"Set-ExecutionPolicy Unrestricted"
+If the actual setting for CurrentUser is "Restricted" or "RemoteSigned" you should execute the following command in the Windows PowerShell with administrator rights:
+"Set-ExecutionPolicy -Scope CurrentUser Bypass"
 
 and you may check the setting afterwards again with:
-"Get-ExecutionPolicy"
+"Get-ExecutionPolicy -List"
 
-The settings "RemoteSigned", "Unrestricted" or "Bypass" will allow to run the needed PowerShell-Scripts.
+The settings "Unrestricted" or "Bypass" will allow to run all of the needed PowerShell-Scripts.
 
 ## Download package
 
