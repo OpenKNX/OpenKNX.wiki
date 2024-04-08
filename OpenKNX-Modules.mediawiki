@@ -31,6 +31,8 @@ This list is not yet complete! Please contribute, at least with your own modules
 |-
 | OFM || [https://github.com/OpenKNX/OFM-VirtualButton VirtualButton] || (virtuelle) Taster || X || ? || ? || BTN || Prod. || [https://github.com/traxanos traxanos]
 |-
+| OFM || [https://github.com/mgeramb/OFM-InternetWheaterModule InternetWheaterModule] || Ruft Wetterdaten aus dem Internet ab, benötigt Ethernet oder WLAN HW || X || ? || X || IW || Alpha || [https://github.com/mgeramb/ mgeramb]
+|-
 |}
 
 1) Keine offizielle Release verfügbar (eigenes Build ist notwendig), aber das Modul wurde bereits mit ESP32 getestet.
