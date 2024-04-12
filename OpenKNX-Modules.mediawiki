@@ -21,7 +21,7 @@ This list is not yet complete! Please contribute, at least with your own modules
 |-
 | OGM || [https://github.com/OpenKNX/OGM-Common Common] || Basis für jede OpenKNX Application || X || X || X || BASE || Prod. || 
 |-
-| OGM || [https://github.com/OpenKNX/OGM-Network Network] || Basis für jede OpenKNX Application mit Ethernet HW || X || ? || X || NET || Beta || 
+| OFM || [https://github.com/OpenKNX/OFM-Network Network] || Basis für jede OpenKNX Application mit Ethernet HW || X || ? || X || NET || Beta || 
 |-
 | OFM || [https://github.com/OpenKNX/OFM-LogicModule LogicModule] || KNX Logik Verarbeitung ||  X || X || X 1) || LOG || Prod. || [https://github.com/mumpf mumpf]
 |-
@@ -45,6 +45,9 @@ This list is not yet complete! Please contribute, at least with your own modules
 |-
 | OFM || . || . || X || - || - || PDG || Alpha || [https://github.com/cornelius-koepp/ cornelius-koepp] 
 |-
+| OFM || [https://github.com/OpenKNX/OFM-SensorModule SensorModule] || (I2C-) Sensormodul || ? || ? || ? || SENS || Prod. || [https://github.com/mumpf mumpf]
+|-
+| OFM || [https://github.com/OpenKNX/OFM-BinaryInput BinaryInput] || Binäreingänge || ? || ? || ? || BI || Prod. || [https://github.com/traxanos traxanos ]
 |}
 
 1) Keine offizielle Release verfügbar (eigenes Build ist notwendig), aber das Modul wurde bereits mit ESP32 getestet.
