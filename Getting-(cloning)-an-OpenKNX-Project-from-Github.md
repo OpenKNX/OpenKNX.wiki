@@ -7,7 +7,7 @@ and configures them to the "last released" version or to developer state.
 
 In case you haven't setup your development environment, first follow the steps in [Installation of OpenKNX development environment](https://github.com/OpenKNX/OpenKNX/wiki/Installation-of-OpenKNX-development-environment-for-PlatformIO-(PIO))
  
-## Cloning
+# Cloning
 
 Open PowerShell
 
@@ -30,6 +30,28 @@ Create a directory OpenKNX and go to this directory
 Clone your target OpenKNX PIO project, in this example it is our LogicModule:
 
     git clone https://github.com/OpenKNX/OAM-LogicModule.git
+
+## Restore mit der neuesten Skript-Version
+
+### Den aktuellen Arbeitsstand bauen
+
+Wechsle in Verzeichnis restore und führe `Restore-Dependencies-Branch.ps1` aus
+
+    cd OAM-LogicModule/restore
+    ./Restore-Dependencies-Branch.ps1
+
+### Eine exakte Version bauen
+
+Checke ein bestimmtes label aus
+
+    git checkout 3.1.4-release
+
+Wechsle in Verzeichnis restore und führe `Restore-Dependencies.ps1` aus
+
+    cd OAM-LogicModule/restore
+    ./Restore-Dependencies.ps1
+
+## Restore mit älteren Skript-Versionen
 
 Go to the restore directory of cloned Project and execute `Restore-Project.ps1` 
 
