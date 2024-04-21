@@ -240,7 +240,7 @@ Eine OpenKNX Applicationen besteht aus einer Produktdatenbank (knxprod) sowie ei
 
 
 |-
-| rowspan="2" | 0xAE2C (Dev:0xAE2B)
+| rowspan="2" | 0xAE2C (Dev: 0xAE2B)
 | <b>SonosModule</b>
 | 
 | [https://github.com/OpenKNX/OAM-Sonos OAM-Sonos]
@@ -250,7 +250,7 @@ Eine OpenKNX Applicationen besteht aus einer Produktdatenbank (knxprod) sowie ei
 
 
 |-
-| rowspan="2" | 0xAE2E (Dev:0xAE2D)
+| rowspan="2" | 0xAE2E (Dev: 0xAE2D)
 | <b>InternetServices</b>
 | 
 | [https://github.com/OpenKNX/OAM-InternetServices OAM-InternetServices]
@@ -259,8 +259,8 @@ Eine OpenKNX Applicationen besteht aus einer Produktdatenbank (knxprod) sowie ei
 | colspan="4" |Internet Services: Wheater
 
 |-
-| rowspan="2" | 0xAE3A (Dev:0xAE2F)
-| <b>InternetServices</b>
+| rowspan="2" | 0xAE3A (Dev: 0xAE2F)
+| <b>InternetServices (WLAN) </b>
 | 
 | [https://github.com/OpenKNX/OAM-InternetServices OAM-InternetServices]
 | 
