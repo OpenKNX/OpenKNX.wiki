@@ -254,7 +254,7 @@ Eine OpenKNX Applicationen besteht aus einer Produktdatenbank (knxprod) sowie ei
 | <b>InternetServices</b>
 | 
 | [https://github.com/OpenKNX/OAM-InternetServices OAM-InternetServices]
-| 
+| [[REG1-Eth]]
 |-
 | colspan="4" |Internet Services: Wheater
 
@@ -263,7 +263,7 @@ Eine OpenKNX Applicationen besteht aus einer Produktdatenbank (knxprod) sowie ei
 | <b>InternetServices (WLAN) </b>
 | 
 | [https://github.com/OpenKNX/OAM-InternetServices OAM-InternetServices]
-| 
+| ESP32 Boards 
 |-
 | colspan="4" |Internet Services: Wheater
 
