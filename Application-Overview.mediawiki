@@ -259,7 +259,7 @@ Eine OpenKNX Applicationen besteht aus einer Produktdatenbank (knxprod) sowie ei
 | colspan="4" |Internet Services: Wheater
 
 |-
-| rowspan="2" | 0xAE3A (Dev: 0xAE2F)
+| rowspan="2" | 0xAE30 (Dev: 0xAE2F)
 | <b>InternetServices (WLAN) </b>
 | 
 | [https://github.com/OpenKNX/OAM-InternetServices OAM-InternetServices]
