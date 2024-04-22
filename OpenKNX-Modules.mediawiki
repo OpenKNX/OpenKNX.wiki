@@ -35,7 +35,7 @@ This list is not yet complete! Please contribute, at least with your own modules
 |-
 | OFM || [https://github.com/OpenKNX/OFM-Meter Meter] || Zählermodul || X || ? || ? || MTR || DEV. || [https://github.com/traxanos traxanos]
 |-
-| OFM || [https://github.com/mgeramb/OFM-InternetWheaterModule InternetWheaterModule] || Ruft Wetterdaten aus dem Internet ab, benötigt Ethernet oder WLAN HW || X || ? || X || IW || Alpha || [https://github.com/mgeramb/ mgeramb]
+| OFM || [https://github.com/OpenKNX/OFM-InternetWheaterModule InternetWheaterModule] || Ruft Wetterdaten aus dem Internet ab, benötigt Ethernet oder WLAN HW || X || ? || X || IW || Beta || [https://github.com/mgeramb/ mgeramb]
 |-
 | OFM || . || . || X || X || X || UCT || Alpha || [https://github.com/cornelius-koepp/ cornelius-koepp] 
 |-
