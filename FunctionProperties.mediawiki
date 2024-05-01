@@ -100,5 +100,10 @@ Ausgenommen davon sind das FileTransferModule, sowie das Dali-GW.
 | OFM-Meter
 | Kommandos für das Metermodul
 
+|-
+| 3
+| OAM-Fingerprint
+| Kommandos für das Fingerprint
+
 
 |}
