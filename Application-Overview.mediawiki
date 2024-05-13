@@ -208,6 +208,23 @@ Eine OpenKNX Applicationen besteht aus einer Produktdatenbank (knxprod) sowie ei
 |-
 | colspan="4" |Dali Gateway mit einer Dali Linie
 
+
+<!-- ############################## ab-tools 0xA6 ############################## -->
+|-
+! colspan="5" | 
+|-
+! colspan="5" | 0xA6 [https://github.com/ab-tools ab-tools]
+
+|-
+| rowspan="2" | 0xA400
+| <b>Fingerprint</b>
+| Beta
+| [https://github.com/OpenKNX/OAM-Fingerprint]
+| [[OAM-Fingerprint]]
+|-
+| colspan="4" |Fingerprint.
+
+
 <!-- ############################## cornelius-koepp 0xAC ############################## -->
 |-
 ! colspan="5" | 
