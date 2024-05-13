@@ -216,7 +216,7 @@ Eine OpenKNX Applicationen besteht aus einer Produktdatenbank (knxprod) sowie ei
 ! colspan="5" | 0xA6 [https://github.com/ab-tools ab-tools]
 
 |-
-| rowspan="2" | 0xA400
+| rowspan="2" | 0xA600
 | <b>Fingerprint</b>
 | Beta
 | [https://github.com/OpenKNX/OAM-Fingerprint]
