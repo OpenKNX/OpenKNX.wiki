@@ -66,16 +66,16 @@ Ergebnis der Diskussion am 09.11.2023
 
 Um Kollisionen von IDs beim Zusammenführen von Modulen und beim Vervielfachen von Kanälen zu vermeiden verwenden wir ein bestimmten Nummernschema.
 
-* %T%: Der ModuleType der spezifischen Firmware (Logikmodul hat immer den ModuleType = 1), wird vom OpenKNXproducer ersetzt.
-* %CCC%: Kanalnummer (mit führenden Nullen). Kanal 0 ("000") wird für kanalunabhängige Definitionen verwendet. Wird vom OpenKNXproducer ersetzt.
+* %TT%: Der ModuleType der spezifischen Firmware (Logikmodul hat immer den ModuleType = 1), wird vom OpenKNXproducer ersetzt.
+* %CC%: Kanalnummer (mit führenden Nullen). Kanal 0 ("00") wird für kanalunabhängige Definitionen verwendet. Wird vom OpenKNXproducer ersetzt.
 * nnn: Nummer des Objektes, wird vom Benutzer vergeben.
 * rr: Nummer einer RefId, wird vom Benutzer vergeben.
 
 
-* Parameter Id: %T%%CCC%nnn
-* ParameterRef Id: %T%%CCC%nnn_R-%T%%CCC%nnnrr
-* ComObject Id: %T%%CCC%nnn
-* ComObjectRef Id: %T%%CCC%nnn_R-%T%%CCC%nnnrr
+* Parameter Id: %TT%%CC%nnn
+* ParameterRef Id: %TT%%CC%nnn_R-%TT%%CC%nnnrr
+* ComObject Id: %TT%%CC%nnn
+* ComObjectRef Id: %T%%CCC%nnn_R-%TT%%CC%nnnrr
 
 == Information ==
 
