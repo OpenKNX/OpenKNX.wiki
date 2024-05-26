@@ -66,16 +66,30 @@ Ergebnis der Diskussion am 09.11.2023
 
 Um Kollisionen von IDs beim Zusammenführen von Modulen und beim Vervielfachen von Kanälen zu vermeiden verwenden wir ein bestimmten Nummernschema.
 
-* %TT%: Der ModuleType der spezifischen Firmware (Logikmodul hat immer den ModuleType = 1), wird vom OpenKNXproducer ersetzt.
-* %CC%: Kanalnummer (mit führenden Nullen). Kanal 0 ("00") wird für kanalunabhängige Definitionen verwendet. Wird vom OpenKNXproducer ersetzt.
-* nnn: Nummer des Objektes, wird vom Benutzer vergeben.
-* rr: Nummer einer RefId, wird vom Benutzer vergeben.
+* %TT%: Der ModuleType der spezifischen Firmware (Logikmodul muss immer den gleichen ModuleType wie Common haben, Standardmäßig wird 10 verwendet), wird vom OpenKNXproducer ersetzt. Mit %TT% können 90 Module in einer Applikation verwendet werden.
+* %CC%: Kanalnummer (mit führenden Nullen). Kanal 0 ("00") wird für kanalunabhängige Definitionen verwendet. Wird vom OpenKNXproducer ersetzt. Mit %CC% können 99 Kanäle in einem Modul verwendet werden.
+* nnn: Nummer des Objektes, wird vom Benutzer vergeben. Mit nnn können 999 Parameter bzw. Kommunikationsobjekte für einen Kanal verwendet werden.
+* rr: Nummer einer RefId, wird vom Benutzer vergeben. Mit rr können bis zu 99 RefId pro Parameter bzw. Kommunikationsobjekt definiere werden.
 
+Beispiele:
 
 * Parameter Id: %TT%%CC%nnn
 * ParameterRef Id: %TT%%CC%nnn_R-%TT%%CC%nnnrr
 * ComObject Id: %TT%%CC%nnn
 * ComObjectRef Id: %TT%%CC%nnn_R-%TT%%CC%nnnrr
+
+Der OpenKNXproducer unterstützt noch weitere Nummerierungsschemata, das obige Schema ist nur das Präferierte. Folgende Schemata sind noch verfügbar:
+
+* %T%%CCC%nnnrr: %T% - 9 Module, %CCC% - 999 Kanäle, nnn - 999 Params/Kommunikaitonsobjekte, rr - 99 RefIds
+* %T%%CCCC%nnrr: %T% - 9 Module, %CCCC% - 9999 Kanäle, nn - 99 Params/Kommunikationsobjekte, rr - 99 RefIds
+
+Diese beiden Schemata sollten nur verwendet werden, wenn wirklich so viele Kanäle gebraucht werden. Die ETS wird bei so vielen Kanälen extrem langsam, hier kann also leicht die Grenze des Machbaren erreicht werden.
+
+Pro Modul muss das Nummerierungsschema einheitlich sein, verschiedene Module können unterschiedliche Schemata haben.
+
+Werden in einer Applikation Modultypen %T% und %TT% gemischt, nimmt ein einstelliger Modultyp %T% jeweils den Platz von 10 zweisteligen Modulen ein, ein Modultyp 2 kann wie die Module 20-29 betrachtet werden. Auf diese Weise können also die Modultypen 2 und 34 kombiniert werden, aber nicht 2 und 23.
+
+Der OpenKNXproducer überprüft verschiedene Kombinationen von Modultypen und lässt nur erlaubte zu. 
 
 == Information ==
 
