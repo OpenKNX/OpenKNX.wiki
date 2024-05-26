@@ -85,8 +85,8 @@ Der OpenKNXproducer unterstützt noch weitere Nummerierungsschemata, das obige S
 
 Diese beiden Schemata sollten nur verwendet werden, wenn wirklich so viele Kanäle gebraucht werden. Die ETS wird bei so vielen Kanälen extrem langsam, hier kann also leicht die Grenze des Machbaren erreicht werden.
 
-Pro Modul muss das Nummerierungsschema einheitlich sein, verschiedene Module können unterschiedliche Schemata haben.
 
+Pro Modul muss das Nummerierungsschema einheitlich sein, verschiedene Module können unterschiedliche Schemata haben.
 Werden in einer Applikation Modultypen %T% und %TT% gemischt, nimmt ein einstelliger Modultyp %T% jeweils den Platz von 10 zweisteligen Modulen ein, ein Modultyp 2 kann wie die Module 20-29 betrachtet werden. Auf diese Weise können also die Modultypen 2 und 34 kombiniert werden, aber nicht 2 und 23.
 
 Der OpenKNXproducer überprüft verschiedene Kombinationen von Modultypen und lässt nur erlaubte zu. 
