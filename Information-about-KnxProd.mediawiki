@@ -75,7 +75,7 @@ Um Kollisionen von IDs beim Zusammenführen von Modulen und beim Vervielfachen v
 * Parameter Id: %TT%%CC%nnn
 * ParameterRef Id: %TT%%CC%nnn_R-%TT%%CC%nnnrr
 * ComObject Id: %TT%%CC%nnn
-* ComObjectRef Id: %T%%CCC%nnn_R-%TT%%CC%nnnrr
+* ComObjectRef Id: %TT%%CCC%nnn_R-%TT%%CC%nnnrr
 
 == Information ==
 
