@@ -39,7 +39,7 @@ Das Verzeichnis mit allen entpackten Dateien beinhaltet dieses PowerShell-Skript
 
     Install-OpenKNX-Tools.ps1
 
-Dieses kann mit einem rechten Mausklick und dann im Kontextmenü `Mit PowerShell ausführen` ausgeführt werden. Dadurch werden alle erforderliche Tools installiert.
+Dieses kann mit einem rechten Mausklick und dann im Kontextmenü `Ausführen mit PowerShell` ausgeführt werden. Dadurch werden alle erforderliche Tools installiert.
 
 ## Update
 
