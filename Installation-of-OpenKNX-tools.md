@@ -7,6 +7,7 @@ OpenKNX liefert Firmware-Pakete aus, welche über einfache Skripte gebaut und ho
 OpenKNX benutzt PowerShell-Skripte für die Installation der Tools, die Erzeugung von `knxprod`-Dateien und den Upload der Firmware-Pakete  zu der Hardware. Dafür sollte die Ausführung von PowerShell-Skripten in Windows aktiviert sein.
 
 Der einfachste Weg dafür geht in Windows 7/8 über Start-Menü -> Einstellungen -> Update & Sicherheit -> für Entwickler (der letzte Eintrag auf der Seite):
+
 ![PowerShell](https://user-images.githubusercontent.com/14316138/224476082-d14187fd-a33b-41d4-82ce-b70789facac8.png)
 
 In Windows 10/11 kann man in der der Einstellungen-App nach "PowerShell" suchen, was einen recht schnell zur selben Option bringt.
