@@ -1,53 +1,56 @@
-## Background
+## Hintergrund
 
-OpenKNX will deliver firmware packages, which can be build and uploaded via simple scripts. These scripts will be supported by OpenKNX tools, which have to be installed once. Sometime an Update might be necessary. This Page describes the installation and update procedure.
+OpenKNX liefert Firmware-Pakete aus, welche über einfache Skripte gebaut und hochgeladen werden können. Diese Skripte werden durch die OpenKNX-Tools unterstützt, die lediglich einmalig installiert werden müssen. Manchmal ist ein Update erforderlich. Diese Seite beschreibt den Installations- und Updateprozess.
 
-## Preconditions
+## Voraussetzung
 
-OpenKNX uses PowerShell-Scripts for installation of tools, creation of knxprod files and uploading firmware packages to your hardware. Therefore execution of PowerShell-Scripts should be enabled on your system. The easiest way is to do it from Start menu -> Settings -> Update & Security -> for Developers (there its the last entry on the page):
-
+OpenKNX benutzt PowerShell-Skripte für die Installation der Tools, die Erzeugung von `knxprod`-Dateien und den Upload der Firmware-Pakete  zu der Hardware. Dafür sollte die Ausführung von PowerShell-Skripten in Windows aktiviert sein. Der einfachste Weg ist dies über Start-Menü -> Einstellungen -> Update & Sicherheit -> für Entwickler (der letzte Eintrag auf der Seite):
 ![PowerShell](https://user-images.githubusercontent.com/14316138/224476082-d14187fd-a33b-41d4-82ce-b70789facac8.png)
 
-Another way is to open a Windows PowerShell with administrator rights. You can check the actual setting with the command 
-"Get-ExecutionPolicy -List"
+Ein anderer Weg ist Windows PowerShell mit Administratorrechten zu öffnen. Die aktuelle Einstellung kann mit folgendem Befehl überprüft werden:
 
-To allow the execution of the PowerShell-Scripts it should show "Unrestricted" or "Bypass" for the CurrentUser. 
+    Get-ExecutionPolicy -List
 
-If the actual setting for CurrentUser is "Restricted" or "RemoteSigned" you should execute the following command in the Windows PowerShell with administrator rights:
-"Set-ExecutionPolicy -Scope CurrentUser Bypass"
+Wenn die Ausführung von PowerShell-Skripten für `CurrentUser` zugelassen ist, sollte hier `Unrestricted` oder `Bypass` angezeigt werden.
 
-and you may check the setting afterwards again with:
-"Get-ExecutionPolicy -List"
+Falls die aktuellen Einstellungen für `CurrentUser` als `Restricted` oder `RemoteSigned` angezeigt werden, sollte der folgende Befehl in Windows PowerShell mit Administratorrechten ausgeführt werden:
 
-The settings "Unrestricted" or "Bypass" will allow to run all of the needed PowerShell-Scripts.
+    Set-ExecutionPolicy -Scope CurrentUser Bypass
 
-## Download package
+Danach können die Einstellungen wieder überprüft werden:
 
-Download the newest OpenKNX tools package from [https://github.com/OpenKNX/OpenKNXproducer/releases](https://github.com/OpenKNX/OpenKNXproducer/releases). Because this zip package contains executable files and a PowerShell script, modern Browsers warn the user, that this download might be dangerours. See the "Explanation" section to understand what the package contains and what is installed.
+    Get-ExecutionPolicy -List
 
-## Unzip contents
+Die Einstellung `Unrestricted` oder `Bypass` erlaubt die Ausführung der erforderlichen PowerShell-Skripte.
 
-Unzip the downloaded file to any directory.
+## Download OpenKNX-Tools
+
+Die neuesten OpenKNX-Tools können von [https://github.com/OpenKNX/OpenKNXproducer/releases](https://github.com/OpenKNX/OpenKNXproducer/releases) heruntergeladen werden. Da diese ZIP-Datei ausführbare Programme und PowerShell-Skripte beinhaltet, warnen aktuelle Browser den Nutzer, dass der Download gefährlich sein könnte. Im Bereich "Erklärungen" finden sich weitere Informationen, was die ZIP-Datei beinhaltet und was installiert wird.
+
+## Inhalt entpacken
+
+Den Inhalt der ZIP-Datei bitte in ein beliebiges Verzeichnis entpacken.
 
 ## Installation
 
-Open the directory with all unzipped files. This directory contains a PowerShell script 
-`Install-OpenKNX-Tools.ps1` 
-Right-Click on this script and execute it with "Execute with PowerShell". The necessary Tools will be installed.
+Das Verzeichnis mit allen entpackten Dateien beinhaltet dieses PowerShell-Skript:
+
+    Install-OpenKNX-Tools.ps1
+
+Dieses kann mit einem rechten Mausklick und im Kontextmenü `Execute with PowerShell` ausgeführt werden. Dadurch werden alle erforderliche Tools installiert.
 
 ## Update
 
-An Update of OpenKNX tools is exactly the same as the initial install, foolow the above steps.
+Ein Update der OpenKNX-Tools erfolgt genauso wie die initiale Installation - einfach den obigen Schritten folgen.
 
-## Explanation
+## Erklärungen
 
-The PowerShell script copies all executables contained in tools directory to the users bin directory. If no bin exists, it will be created. Finally a success message is presented.
+Das PowerShell-Skript kopiert alle ausführbaren Dateien in das `bin`-Benutzerverzeichnis. Existiert dieses `bin`-Verzeichnis noch nicht, wird es angelegt. Danach wird eine Erfolgsmeldung ausgegeben.
 
-The executables in tools are:
-* OpenKNXproducer.exe - a tool to create a knxprod-File, which can be imported in ETS. The source is available [here](https://github.com/OpenKNX/OpenKNXproducer).
-* bossac.exe - a tool to upload firmware to an SAMD microcontroller. The source is available [here](https://github.com/shumatech/BOSSA)
+Die abgelegten ausführbaren Dateien sind:
+* `OpenKNXproducer.exe`: Ein Tool zum Erstellen einer `knxprod`-Datei, die in die ETS importiert werden kann. Der Quelltext ist [hier](https://github.com/OpenKNX/OpenKNXproducer) verfügbar.
+* `bossac.exe`: Ein Tool zum Firmware-Upload auf einen SAMD-Mikrocontroller. Der Quelltext ist [hier](https://github.com/shumatech/BOSSA) verfügbar.
 
-## Remarks
+## Bemerkungen
 
-OpenKNXproducer.exe needs a working ETS-Installation on the same PC installed at the standard location of ETS. ETS 5.6 is minimum, ETS 5.7.x and ETS 6 are supported. A Demo-License is sufficient. It does not work with a clean install of ETS. At least one (empty) Project must have been created with this installed ETS.
- 
+`OpenKNXproducer.exe` benötigt eine funktionierende ETS-Installation, die auf demselben PC im Standard-Ordner der ETS installiert ist. ETS 5.6 ist das Minimum, ETS 5.7.x und ETS 6.x werden unterstützt. Eine Demo-Lizenz ist ausreichend. Es funktioniert nicht mit einer komplett leeren ETS-Installation. Mindestens ein (leeres) Projekt muss zuvor mit dieser ETS-Installation erstellt worden sein. 
