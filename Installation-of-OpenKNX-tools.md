@@ -4,7 +4,7 @@ OpenKNX liefert Firmware-Pakete aus, welche über einfache Skripte gebaut und ho
 
 ## Voraussetzung
 
-OpenKNX benutzt PowerShell-Skripte für die Installation der Tools, die Erzeugung von `knxprod`-Dateien und den Upload der Firmware-Pakete  zu der Hardware. Dafür sollte die Ausführung von PowerShell-Skripten in Windows aktiviert sein. Der einfachste Weg ist dies über Start-Menü -> Einstellungen -> Update & Sicherheit -> für Entwickler (der letzte Eintrag auf der Seite):
+OpenKNX benutzt PowerShell-Skripte für die Installation der Tools, die Erzeugung von `knxprod`-Dateien und den Upload der Firmware-Pakete  zu der Hardware. Dafür sollte die Ausführung von PowerShell-Skripten in Windows aktiviert sein. Der einfachste Weg dafür geht über Start-Menü -> Einstellungen -> Update & Sicherheit -> für Entwickler (der letzte Eintrag auf der Seite):
 ![PowerShell](https://user-images.githubusercontent.com/14316138/224476082-d14187fd-a33b-41d4-82ce-b70789facac8.png)
 
 Ein anderer Weg ist Windows PowerShell mit Administratorrechten zu öffnen. Die aktuelle Einstellung kann mit folgendem Befehl überprüft werden:
@@ -25,7 +25,9 @@ Die Einstellung `Unrestricted` oder `Bypass` erlaubt die Ausführung der erforde
 
 ## Download OpenKNX-Tools
 
-Die neuesten OpenKNX-Tools können von [https://github.com/OpenKNX/OpenKNXproducer/releases](https://github.com/OpenKNX/OpenKNXproducer/releases) heruntergeladen werden. Da diese ZIP-Datei ausführbare Programme und PowerShell-Skripte beinhaltet, warnen aktuelle Browser den Nutzer, dass der Download gefährlich sein könnte. Im Bereich "Erklärungen" finden sich weitere Informationen, was die ZIP-Datei beinhaltet und was installiert wird.
+Die neuesten OpenKNX-Tools können von [https://github.com/OpenKNX/OpenKNXproducer/releases](https://github.com/OpenKNX/OpenKNXproducer/releases) heruntergeladen werden.
+
+Da diese ZIP-Datei ausführbare Programme und PowerShell-Skripte beinhaltet, warnen aktuelle Browser den Nutzer, dass der Download gefährlich sein könnte. Im Bereich "Erklärungen" finden sich weitere Informationen, was die ZIP-Datei beinhaltet und was installiert wird.
 
 ## Inhalt entpacken
 
@@ -37,7 +39,7 @@ Das Verzeichnis mit allen entpackten Dateien beinhaltet dieses PowerShell-Skript
 
     Install-OpenKNX-Tools.ps1
 
-Dieses kann mit einem rechten Mausklick und im Kontextmenü `Execute with PowerShell` ausgeführt werden. Dadurch werden alle erforderliche Tools installiert.
+Dieses kann mit einem rechten Mausklick und dann im Kontextmenü `Mit PowerShell ausführen` ausgeführt werden. Dadurch werden alle erforderliche Tools installiert.
 
 ## Update
 
@@ -53,4 +55,6 @@ Die abgelegten ausführbaren Dateien sind:
 
 ## Bemerkungen
 
-`OpenKNXproducer.exe` benötigt eine funktionierende ETS-Installation, die auf demselben PC im Standard-Ordner der ETS installiert ist. ETS 5.6 ist das Minimum, ETS 5.7.x und ETS 6.x werden unterstützt. Eine Demo-Lizenz ist ausreichend. Es funktioniert nicht mit einer komplett leeren ETS-Installation. Mindestens ein (leeres) Projekt muss zuvor mit dieser ETS-Installation erstellt worden sein. 
+`OpenKNXproducer.exe` benötigt eine funktionierende ETS-Installation, die auf demselben PC im Standard-Ordner der ETS installiert ist. ETS 5.6 ist das Minimum, ETS 5.7.x und ETS 6.x werden unterstützt. Eine Demo-Lizenz ist ausreichend.
+
+Es funktioniert nicht mit einer komplett leeren ETS-Installation. Mindestens ein (leeres) Projekt muss zuvor mit dieser ETS-Installation erstellt worden sein. 
