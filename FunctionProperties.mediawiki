@@ -105,5 +105,10 @@ Ausgenommen davon sind das FileTransferModule, sowie das Dali-GW.
 | OAM-Fingerprint
 | Kommandos für das Fingerprint
 
+|-
+| 4
+| OFM-LogicModule
+| Kommandos für das Logikmodul
+
 
 |}
