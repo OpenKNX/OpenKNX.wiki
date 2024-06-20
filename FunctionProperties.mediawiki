@@ -110,5 +110,10 @@ Ausgenommen davon sind das FileTransferModule, sowie das Dali-GW.
 | OFM-LogicModule
 | Kommandos für das Logikmodul
 
+|-
+| 5
+| OFM-Network
+| Kommandos für das Netzwerkmodul
+
 
 |}
