@@ -96,11 +96,20 @@ Verfügbare Formeln
 * Glättung von Werten
 * Es ist möglich benutzerdefinierte Formeln in die Firmware einbauen
 
+Benutzerformeln
+
+* Es können bis zu 30 komplexe Formeln in der ETS eingegeben werden
+* Die Formeln können sich gegenseitig aufrufen
+* Pro Formel sind 99 Zeichen möglich
+* Jede Formel kann 3 Argumente haben
+* Formeln können noch in der ETS getestet werden
+
 Sonderfunktionen
 
 * Die Funktion "Gerät zurücksetzen" (sonst nur über die ETS machbar)
 * Akustische Signalisierung über einen Buzzer
 * Optische Signalisierung mittels einer RGB-LED
+* Endlosschleifenerkennung: Wiederholte Aufrufe der Logik selbst führen nicht zu "Hängern"
 
 Zeitschaltuhren
 
@@ -151,18 +160,21 @@ Die folgende Liste erhebt keinen Anspruch auf Vollständigkeit:
 * OAM-ModubusGateway - Modbus RTU Gateway
 * BEM-GardenControl - Bewässerungsautomat
 * OAM-VirtualButton - Tastsensor
+* OAM-Fingerprint - Fingerprint
+* OAM-SwitchActuator - Schaltaktor
+* SOM-UP - Soundmodul / Türklingel
 * OAM-SmartHomeBridge - HomeKit- and Philips-Hue-Bridge
 * OAM-Dummy - Beispielprojekt für Neuentwicklungen
 
 ## Varianten
 
-Das Logikmodul ist in der Version 3.1.3 verfügbar.
+Das Logikmodul ist in der Version 3.3 verfügbar.
 
 ## Releases
 
-Das Logikmodul ist als [LogicModule-Release-3.1.4](../../OAM-LogicModule/releases) freigegeben. 
+Das Logikmodul ist als [LogicModule-Release-3.3](../../OAM-LogicModule/releases) freigegeben. 
 
-Die untenstehende Empfehlung bitte erstmal ignorieren oder noch etwas warten, eine 3.1-Version vom VPM ist noch nicht fertig. Die bisher verfügbare VPM-Version beinhaltet noch das Logikmodul 1.5.x. 
+Die untenstehende Empfehlung bitte erstmal ignorieren oder noch etwas warten, eine 3.x-Version vom VPM ist noch nicht fertig. Die bisher verfügbare VPM-Version beinhaltet noch das Logikmodul 1.5.x. 
 
 > Empfehlung: Falls das Logikmodul standalone auf einer RP2040-Hardware installiert werden soll, sollte man [gleich zum VPM greifen](Präsenzmodul-‐-Produktinfo). Man erhält exakt die selbe Logik mit gleich vielen Logikkanälen, bekommt aber noch weitere 40 Präsenzkanäle dazu. Falls man die nicht nutzt, ist das kein Nachteil, aber falls man mal was in der Richtung machen will, hat man VPM-Kanäle verfügbar.
 
