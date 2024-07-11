@@ -76,7 +76,7 @@ Ein OpenKNX Device ist eine komplette Hardware die eine OpenKNX Application ausf
 | Public Beta
 | RP2040 HW-Version 4.1
 | ---
-| [Smart-MF]
+| [[Bezugsquelle-Smart-MF|Smart-MF (Masifi)]]
 |-
 | colspan="5" |Mit dem Sensormodul ist es möglich die Temperatur, Luftfeuchte, Luftdruck, VOC & CO2 in einem Raum zu bestimmen. Dank der Zwischenplatine kann das System auch noch mit weiteren Features erweitert werden. Dazu zählt z.B. ein Buzzer als Audio-Signal, oder ein ToF-Sensor zum Messen von Abständen, oder Füllständen. 
 Dazu gibt es noch die Möglichkeit, bis zu 4 Binäreingänge (potentialfrei) für Taster und Fensterkontakten anzuschließen. 
