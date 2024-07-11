@@ -65,5 +65,22 @@ Ein OpenKNX Device ist eine komplette Hardware die eine OpenKNX Application ausf
 | colspan="5" |KNX-TP Reiheneinbaugerät für 35mm Hutschiene und REG1-App-Dali Erweiterung für den Einsatz als KNX / Dali Gateway.
 |}
 
+=== SMART-MF Geräte ===
+
+{| class="wikitable" style="margin:auto"
+|-
+! Bild !! Name !! Status !! System !! Applications !! Quelle
+|-
+| rowspan="2" | ![Device_SensorMod_Innen_quadratisch](https://github.com/OpenKNX/OpenKNX/assets/98848489/9757f019-8745-4e9a-943f-7ad8c2bbcc2d)
+| KNX-Sensormodul
+| Public Beta
+| RP2040 HW-Version 4.1
+| ---
+| [Smart-MF]
+|-
+| colspan="5" |Mit dem Sensormodul ist es möglich die Temperatur, Luftfeuchte, Luftdruck, VOC & CO2 in einem Raum zu bestimmen. Dank der Zwischenplatine kann das System auch noch mit weiteren Features erweitert werden. Dazu zählt z.B. ein Buzzer als Audio-Signal, oder ein ToF-Sensor zum Messen von Abständen, oder Füllständen. 
+Dazu gibt es noch die Möglichkeit, bis zu 4 Binäreingänge (potentialfrei) für Taster und Fensterkontakten anzuschließen. 
+|}
+
 
  *1: geplant
