@@ -41,7 +41,7 @@ This list is not yet complete! Please contribute, at least with your own modules
 |-
 | OFM || [https://github.com/OpenKNX/OFM-ShutterControllerModule ShutterControllerModule] || Jalousiensteuerung || X || ? || X || SHC || Alpha || [https://github.com/mgeramb/ mgeramb]
 |-
-| OFM || . || . || X || X || X || UCT || Alpha || [https://github.com/cornelius-koepp/ cornelius-koepp] 
+| OFM || [https://github.com/OpenKNX/OFM-ConfigTransfer ConfigTransfer] || Universeller Konfigurationstransfer für OpenKNX-Module || X || X || X || UCT || Prod. || [https://github.com/cornelius-koepp/ cornelius-koepp] 
 |-
 | OFM || . || . || X || ? || ? || DFA || Alpha || [https://github.com/cornelius-koepp/ cornelius-koepp] 
 |-
