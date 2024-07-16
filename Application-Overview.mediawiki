@@ -219,7 +219,7 @@ Eine OpenKNX Applicationen besteht aus einer Produktdatenbank (knxprod) sowie ei
 | rowspan="2" | 0xA600
 | <b>Fingerprint</b>
 | Beta
-| [https://github.com/OpenKNX/OAM-Fingerprint]
+| [https://github.com/OpenKNX/OAM-Fingerprint OAM-Fingerprint]
 | [[OAM-Fingerprint]]
 |-
 | colspan="4" |Fingerprint.
@@ -228,7 +228,7 @@ Eine OpenKNX Applicationen besteht aus einer Produktdatenbank (knxprod) sowie ei
 | rowspan="2" | 0xA602
 | <b>Switch Actuator</b>
 | Beta
-| [https://github.com/OpenKNX/OAM-SwitchActuator]
+| [https://github.com/OpenKNX/OAM-SwitchActuator OAM-SwitchActuator]
 | [[OAM-SwitchActuator]]
 |-
 | colspan="4" |Schaltaktor.
