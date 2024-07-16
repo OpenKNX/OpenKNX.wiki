@@ -229,7 +229,7 @@ Eine OpenKNX Applicationen besteht aus einer Produktdatenbank (knxprod) sowie ei
 | <b>Switch Actuator</b>
 | Beta
 | [https://github.com/OpenKNX/OAM-SwitchActuator OAM-SwitchActuator]
-| [[OAM-SwitchActuator]]
+| [https://www.ab-smarthouse.com/produkt/openknx-schaltaktor-8-fach/?v=fa868488740a]
 |-
 | colspan="4" |Schaltaktor.
 
