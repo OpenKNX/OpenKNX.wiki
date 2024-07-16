@@ -220,7 +220,7 @@ Eine OpenKNX Applicationen besteht aus einer Produktdatenbank (knxprod) sowie ei
 | <b>Fingerprint</b>
 | Beta
 | [https://github.com/OpenKNX/OAM-Fingerprint OAM-Fingerprint]
-| [[OAM-Fingerprint]]
+| [https://www.ab-smarthouse.com/produkt/openknx-fingerprint-leser/?v=fa868488740a Fingerprint-Leser]
 |-
 | colspan="4" |Fingerprint.
 
