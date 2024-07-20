@@ -31,7 +31,7 @@ Ein OpenKNX Device ist eine komplette Hardware die eine OpenKNX Application ausf
 | Public Beta
 | [[OpenKNX-REG1|REG1]]
 | [https://github.com/OpenKNX/OAM-LogicModule LogicModule] (>= 3.1.3) ‎<br />
-[https://github.com/OpenKNX/OAM-PresenceModule PresenceModule ] *1
+[https://github.com/OpenKNX/OAM-PresenceModule PresenceModule ] (>= 3.1.0)
 | [[Bezugsquelle-Ing-Dom|Ing-Dom]]
 |-
 | colspan="5" |KNX-TP1 Reiheneinbaugerät für 35mm Hutschiene. Mit herausgeführtem I2C/UART-Kanal, 3.3V und GND. Ideale Basis für Applikationen mit keinem oder wenig IO-Bedarf.
