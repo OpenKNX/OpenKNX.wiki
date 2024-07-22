@@ -8,7 +8,7 @@ Vor allem bei Applikaitonen, die viele Parameter oder KO-GA-Zuweisungen haben, i
 
 Die folgende Anleitung beschreibt exemplarisch, wie bei einem Update für eine Applikaiton vorzugehen ist. Diese Beschreibung nutzt zwar exemplarisch eine OpenKNX-Applikation, das Verfahren ist aber grundsätzlich für jede ETS-Applikation anwendbar. Einzeige Voraussetzung ist, dass der Hersteller der Applikation die Updatemöglichkeit der ETS unterstützt.
 
-> Anmerkung: Ein Update der ETS-Applikation hat nichts mit der zugrundeliegenden Firmware zu tun. Diese muss immer noch per USB (oder zukünftig auch über den KNX-Bus) aktualisiert werden. In seltenen Fällen (und nur, wenn es im Release explizit erwähnt ist) kann eine Applikation ohne die zugehörige Firmware aktualisiert werden. Wenn Firmware und ETS-Applikation nicht zusammenpassen, kann das Gerät nicht über die ETS programmiert werden!
+> **Anmerkung**: Ein Update der ETS-Applikation hat nichts mit der zugrundeliegenden Firmware zu tun. Diese muss immer noch per USB (oder zukünftig auch über den KNX-Bus) aktualisiert werden. In seltenen Fällen (und nur, wenn es im Release explizit erwähnt ist) kann eine Applikation ohne die zugehörige Firmware aktualisiert werden. Wenn Firmware und ETS-Applikation nicht zusammenpassen, kann das Gerät nicht über die ETS programmiert werden!
 
 ## Voraussetzungen
 
