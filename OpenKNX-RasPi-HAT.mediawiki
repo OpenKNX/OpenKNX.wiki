@@ -16,7 +16,7 @@ The HAT is designed for usage within a DIN RAIL case. Unfortunately the USB port
 
 * Das KiCAD Projekt ist unter der freien [https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode.de CC-BY-NC-SA] verfügbar.
 * Die Gehäusedaten sind unter der freien [https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode.de CC-BY-NC-SA] verfügbar.
-* Platinen, teilbestückte Platinen, die [[Nano-BCU]] sowie komplette SMD-bestückte Bausätze können erworben werden, siehe [[Bezugsquelle-Ing-Dom]]
+* Platinen, teilbestückte Platinen, die [[NanoBCU]] sowie komplette SMD-bestückte Bausätze können erworben werden, siehe [[Bezugsquelle-Ing-Dom]]
 
 
 == User Documentation ==
@@ -33,12 +33,6 @@ The HAT is designed for usage within a DIN RAIL case. Unfortunately the USB port
 | 
 [[https://github.com/OpenKNX/OpenKNX-RasPi-HAT/blob/master/doc/Renderings/UART_select_jumper.png]]
 |}
-
-
-
-
-
-
 
 
 === Ressources ===
