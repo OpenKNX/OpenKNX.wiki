@@ -39,7 +39,7 @@ https://github.com/OpenKNX/OAM-PresenceModule/blob/main/doc/Applikationbeschreib
 
 == Verfügbarkeit ==
 
-* Das KiCAD-Projekt incl. Gerberdaten sowie STL Dateien für das Gehäuse sind im[https://github.com/OpenKNX/OpenKNX/tree/main/accessories/PiPico_BCU_Connector Repository] unter der freien [https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode.de CC-BY-NC-SA] verfügbar.
+* Das KiCAD-Projekt incl. Gerberdaten sowie STL Dateien für das Gehäuse sind im [https://github.com/OpenKNX/OpenKNX/tree/main/accessories/PiPico_BCU_Connector Repository] unter der freien [https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode.de CC-BY-NC-SA] verfügbar.
 * Platinen, sowie die [[NanoBCU]] können auch erworben werden, siehe [[Bezugsquelle-Ing-Dom]]
 
 
