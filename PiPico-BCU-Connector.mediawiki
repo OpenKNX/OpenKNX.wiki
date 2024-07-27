@@ -37,9 +37,10 @@ There is a precompiled firmware available:
 https://github.com/OpenKNX/OAM-PresenceModule/blob/main/doc/Applikationbeschreibung-Praesenz.md here] and the German support forum [https://knx-user-forum.de/forum/projektforen/openknx/1808556-openknx-virtualpresence-release-vpm here]. 
 
 
-== Sourcing  ==
+== Verfügbarkeit ==
 
-You can get PCBs [http://shop.sirsydom.de here] for a donation.
+* Das KiCAD-Projekt incl. Gerberdaten sowie STL Dateien für das Gehäuse sind im[https://github.com/OpenKNX/OpenKNX/tree/main/accessories/PiPico_BCU_Connector Repository] unter der freien [https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode.de CC-BY-NC-SA] verfügbar.
+* Platinen, sowie die [[NanoBCU]] können auch erworben werden, siehe [[Bezugsquelle-Ing-Dom]]
 
 
 == Assembly ==
@@ -59,7 +60,7 @@ Buttons and program-LED can be placed on front- (*1) or back-side (*2).
 
 == Case ==
 
-There is a 3D-printable case availible that can be printed by yourself or may be availible [http://shop.sirsydom.de here].
+There is a 3D-printable case availible
 
 {| class="wikitable"
 |+ Compatibility
