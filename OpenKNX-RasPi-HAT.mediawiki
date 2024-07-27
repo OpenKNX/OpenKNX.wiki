@@ -12,15 +12,11 @@ The HAT is designed for usage within a DIN RAIL case. Unfortunately the USB port
 |}
 
 
+== Verfügbarkeit ==
 
-== Sourcing ==
-
-You can get PCBs and partially (SMD parts) assembled kits [http://shop.sirsydom.de here] for a donation.<br>
-For the parts I made a [https://www.reichelt.de/my/1814014 BOM at Reichelt] for your convenience.<br>
-Parts not availibe at reichelt: 47uH power inductor, min. 3A (e.g. FXL1360-470-M) - I recommend choosing the assembled kit if the DC-DC converter will be used.<br>
-Reichelt BOM without parts for the DC-DC converter: [https://www.reichelt.de/my/1828602]<br>
-I added 2 different Connectors for the RPi-Headers - one stacking header, one normal female header. Remove the one you don't need.<br><br>
-The 35mm DIN rail case on the photos is availible at [https://www.rasppishop.de/Hutschienen-Gehaeuse-fuer-Rabperry-Pi- rasppishop]
+* Das KiCAD Projekt ist unter der freien [https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode.de CC-BY-NC-SA] verfügbar.
+* Die Gehäusedaten sind unter der freien [https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode.de CC-BY-NC-SA] verfügbar.
+* Platinen, teilbestückte Platinen, die [[Nano-BCU]] sowie komplette SMD-bestückte Bausätze können erworben werden, siehe [[Bezugsquelle-Ing-Dom]]
 
 
 == User Documentation ==
