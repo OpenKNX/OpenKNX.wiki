@@ -7,11 +7,12 @@
 |}
 
 
-== Sourcing  ==
+== Verfügbarkeit ==
 
-You can get PCBs [http://shop.sirsydom.de here] for a donation.
+* Das [https://github.com/OpenKNX/OpenKNX/tree/main/accessories/ItsyBitsy_BCU_Connector KiCAD Projekt] incl Gerberdaten ist unter der freien [https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode.de CC-BY-NC-SA] verfügbar.
+* Platinen, sowie die [[NanoBCU]] können erworben werden, siehe [[Bezugsquelle-Ing-Dom]]
+* Teileliste bei [https://www.reichelt.de/my/1797372 Reichelt]
 
-For the parts there is a [https://www.reichelt.de/my/1797372 BOM at Reichelt] for your convenience.
 
 == User Documentation ==
 
