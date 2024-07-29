@@ -4,11 +4,9 @@ KNX Transreceiver
  - [Raspi HAT](https://github.com/OpenKNX/OpenKNX/wiki/OpenKNX-RasPi-HAT)  
 Raspberry HAT with place for two NanoBCU
 
-### REG
+### REG1
  - [OpenKNX-REG1](https://github.com/OpenKNX/OpenKNX/wiki/OpenKNX-REG1)  
-System for devices on REG with 1 TE
- - [REG1 Controller2040](https://github.com/OpenKNX/OpenKNX/wiki/REG1-Controller2040)  
-Controller for REG1
+Beschreibung des OpenKNX REG1 System (inkl. aller Subkomponenten)
 
 
 ### UP
