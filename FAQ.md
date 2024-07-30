@@ -17,13 +17,7 @@ Fragen und Themen zu vorhandenen Komponenten wie dem knx stack, KaeNX oder NanoB
 Ende Januar 2022 beschlossen 5 Mitglieder aus dem KNX-User-Forum, die alle bereits längere Zeit an diversen Projekten rund um freie oder DIY-KNX-Geräte arbeiteten, sich zusammenzuschließen.  
 Der Gedanke dahinter ist ein einheitlicheres Gesamtpaket und Wissensbasis, die es dem Anwender oder potentiellen Mitentwickler einfacher macht in die Materie einzusteigen.  
 Durch Abstimmungen im Projekt sollen Synergieeffekte genutzt werden, da bestimme Elemente problemlos wiederverwendet werden können.  
-Die Gründungsmitglieder sind (in alphabetsche Reihenfolge):
 
-* Dominik (SirSydom)
-* Matthias (Masifi)
-* Mike (thewhobox)
-* Thomas (thelsing)
-* Waldemar (mumpf)
 
 ### Wie kann ich mitmachen ?
 
