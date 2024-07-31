@@ -267,7 +267,7 @@ Eine OpenKNX Applicationen besteht aus einer Produktdatenbank (knxprod) sowie ei
 
 |-
 | rowspan="2" | 0xAE2C (Dev: 0xAE2B)
-| <b>SonosModule</b>
+| <b>Sonos</b>
 | 
 | [https://github.com/OpenKNX/OAM-Sonos OAM-Sonos]
 | 
@@ -282,16 +282,25 @@ Eine OpenKNX Applicationen besteht aus einer Produktdatenbank (knxprod) sowie ei
 | [https://github.com/OpenKNX/OAM-InternetServices OAM-InternetServices]
 | [[REG1-Eth]]
 |-
-| colspan="4" |Internet Services: Wheater
+| colspan="4" |Internet Services: Wheater, SIP
 
 |-
 | rowspan="2" | 0xAE30 (Dev: 0xAE2F)
-| <b>InternetServices (WLAN) </b>
+| <b>InternetServices (WLAN)</b>
 | 
 | [https://github.com/OpenKNX/OAM-InternetServices OAM-InternetServices]
 | ESP32 Boards 
 |-
-| colspan="4" |Internet Services: Wheater
+| colspan="4" |Internet Services: Wheater, SIP
+
+|-
+| rowspan="2" | 0xAE32 (Dev: 0xAE31)
+| <b>ShutterController</b>
+| 
+| [https://github.com/OpenKNX/OAM-InternetServices OAM-ShutterController]
+| [[REG1-Base]]
+|-
+| colspan="4" |Jalousiensteuerung: Beschattung, Fensteröffnung, Nacht
 
 |}
 
