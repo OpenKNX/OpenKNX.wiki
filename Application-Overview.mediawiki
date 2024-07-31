@@ -260,7 +260,7 @@ Eine OpenKNX Applicationen besteht aus einer Produktdatenbank (knxprod) sowie ei
 | <b>SmartHomeBridge</b>
 | 
 | [https://github.com/OpenKNX/OAM-SmartHomeBridge OAM-SmartHomeBridge]
-| 
+| ESP32 Dev Boards 
 |-
 | colspan="4" |KNX Geräte in Apple HomeKit und mit Alexa (Philips Hue Emulation) verwenden
 
@@ -270,7 +270,7 @@ Eine OpenKNX Applicationen besteht aus einer Produktdatenbank (knxprod) sowie ei
 | <b>Sonos</b>
 | 
 | [https://github.com/OpenKNX/OAM-Sonos OAM-Sonos]
-| 
+| ESP32 Dev Boards 
 |-
 | colspan="4" |Sonos Steuerung über KNX
 
@@ -289,7 +289,7 @@ Eine OpenKNX Applicationen besteht aus einer Produktdatenbank (knxprod) sowie ei
 | <b>InternetServices (WLAN)</b>
 | 
 | [https://github.com/OpenKNX/OAM-InternetServices OAM-InternetServices]
-| ESP32 Boards 
+| ESP32 Dev Boards 
 |-
 | colspan="4" |Internet Services: Wheater, SIP
 
@@ -297,7 +297,7 @@ Eine OpenKNX Applicationen besteht aus einer Produktdatenbank (knxprod) sowie ei
 | rowspan="2" | 0xAE32 (Dev: 0xAE31)
 | <b>ShutterController</b>
 | 
-| [https://github.com/OpenKNX/OAM-InternetServices OAM-ShutterController]
+| [https://github.com/OpenKNX/OAM-ShutterController OAM-ShutterController]
 | [[REG1-Base]]
 |-
 | colspan="4" |Jalousiensteuerung: Beschattung, Fensteröffnung, Nacht
