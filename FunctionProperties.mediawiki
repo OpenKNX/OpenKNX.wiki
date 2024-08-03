@@ -8,6 +8,16 @@ Ausgenommen davon sind das FileTransferModule, sowie das Dali-GW.
 |-
 ! PropertyId !! Name !! Description
 
+<!-- ############################## ObjectIndex 0x9F (158) ############################## -->
+|-
+! colspan="5" |ObjectIndex 0x9E (158)
+
+|-
+| 0
+| Echo
+| Receives bytes and returns them 1:1. Can also be used for an APDU long check
+
+
 
 <!-- ############################## ObjectIndex 0x9F (159) ############################## -->
 |-
