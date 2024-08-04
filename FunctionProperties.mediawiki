@@ -14,9 +14,13 @@ Ausgenommen davon sind das FileTransferModule, sowie das Dali-GW.
 
 |-
 | 0
+| Ping
+| Receives bytes and returns quantity. Can also be used for an APDU long check
+
+|-
+| 1
 | Echo
 | Receives bytes and returns them 1:1. Can also be used for an APDU long check
-
 
 
 <!-- ############################## ObjectIndex 0x9F (159) ############################## -->
