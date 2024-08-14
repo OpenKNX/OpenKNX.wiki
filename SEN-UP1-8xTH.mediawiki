@@ -7,7 +7,7 @@ Es ist Teil des [[OpenKNX-UP1]] Systems und für die Unterputz-Anwendung entwick
 
 <b>Application:</b><br>
 Die Das SEN-UP1-8xTH Applikation unterstützt 8 digitale Zweidrahtsensoren (I2C) für Temperatur, Luftfeuchtigkeit und Luftdruck. Jeder Kanal kann alternativ auch für zwei One-Wire Temperatursensoren oder zwei potentialfreie Binäreingänge genutzt werden.
-Unterstützte Sensoren: SHT2x, SHT3x, BME280, BME680 (ohne VOC), DS18B20 <br><br>
+Unterstützte Sensoren: SHT2x, SHT3x, BME280, DS18B20 <br><br>
 
 | [[media/devices/SEN-UP1-8xTH.thumb.jpg|width=300px]]
 [[https://raw.githubusercontent.com/OpenKNX/SEN-UP1-8xTH/main/doc/Renderings/SEN-UP1-8xTH_V00.10-3D-BOT.png|width=300px]]
