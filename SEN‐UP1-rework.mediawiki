@@ -1,0 +1,189 @@
+
+
+== Beschreibung ==
+
+{|
+|-
+| Das SEN-UP1-8xTH ist ein KNX-TP1 Unterputz-Sensormodul mit 8 herausgeführten I2C-Kanälen, 3.3V und GND. Technisch sind 16 ESD-geschützte GPIOs mit optionalen PullUps auf den externen Klemmen verfügbar. <br><br>
+Es ist Teil des [[OpenKNX-UP1]] Systems und für die Unterputz-Anwendung entwickelt.<br><br>
+| [[media/devices/SEN-UP1-8xTH.thumb.jpg|width=300px]]
+[[https://raw.githubusercontent.com/OpenKNX/SEN-UP1-8xTH/main/doc/Renderings/SEN-UP1-8xTH_V00.10-3D-BOT.png|width=300px]]
+|}
+
+
+
+== Applications ==
+
+Folgende Applications sind für das Device vorkompiliert verfügbar:
+
+* [https://github.com/OpenKNX/OpenKNX/wiki/Produktinfo-Logikmodul LogicModule] (ab V3.1.3) - Logikmodul mit 99 Kanälen
+* [https://github.com/OpenKNX/OpenKNX/wiki/Produktinfo-Pr%C3%A4senzmodul PresenceModule] (in work) - 40 channel virtual presence, 99 channel logic module
+
+== Komponenten ==
+
+Das Device besteht aus folgenden OpenKNX Hardware-Elementen sowie weiteren Bauteilen, siehe Stückliste
+
+* [[REG1-Controller2040]] V1
+* [[NanoBCU]] >= V02.00
+* [[REG1-Front-Universal]] V1
+* [[REG1-Case]] V1
+
+=== Verfügbarkeit ===
+
+* Das KiCAD Projekt der REG1-Front-Universal ist unter der freien [https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode.de CC-BY-NC-SA] verfügbar.
+* Die Gehäusedaten sind unter der freien [https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode.de CC-BY-NC-SA] verfügbar.
+* Der [[REG1-Controller2040]], die [[NanoBCU]] sowie komplette SMD-bestückte Bausätze [[Bezugsquelle-Ing-Dom|können erworben werden]]
+
+=== Stückliste ===
+* 1x REG1-Controller2040 V1, SMD teilbestückt
+* 2x Wago 243-131 Lötstifte
+* 1x Busklemme rot/grau
+* 1x NanoBCU V2
+* 1x Anschlussklemme 1x4 RM3.5 KF2EDGR-3.5-4P 
+* 1x steckbare Schraubklemme 1x4 RM3.5 KF2EDGK-3.5-4P
+* 1x FPC-Kabel 10polig RM0.5 gegenüber
+* 1x REG1-Front-Universal V1
+* Reg1_Case_Main_wIO_V01.00.stl
+* Reg1_Case_Cover_wIO_noDebug_V01.00.stl
+* REG1-Case-Front-Universal_V01.00.stl
+* 4x Schraube DIN7982 2.2x6.5
+
+== Aufbau ==
+
+
+[[https://github.com/OpenKNX/OpenKNX-REG1/blob/main/doc/Pictures/Assembly-Reg1-Base-V1/REG1-Base-V1_kit.jpg|width=400px]]
+<br>Diese Teile werden benötigt
+
+[[https://github.com/OpenKNX/OpenKNX-REG1/blob/main/doc/Pictures/Assembly-Reg1-Base-V1/REG1-Base-V1_Assembly01.jpg|width=400px]]
+<br>J100 - WAGO243-131 Lötstifte und J200 - Anschlkussklemme 1x4 RM3,5 wie abgebildet einlöten
+
+[[https://github.com/OpenKNX/OpenKNX-REG1/blob/main/doc/Pictures/Assembly-Reg1-Base-V1/REG1-Base-V1_Assembly02.jpg|width=400px]] [[https://github.com/OpenKNX/OpenKNX-REG1/blob/main/doc/Pictures/Assembly-Reg1-Base-V1/REG1-Base-V1_Assembly03.jpg|width=400px]]
+<br>NanoBCU V2 wie abgebildet in den Slot einlegen. Damit die BCU im exakten 90° Winkel eingelötet wird, kann die Frontabdeckung benutzt werden.
+
+[[https://github.com/OpenKNX/OpenKNX-REG1/blob/main/doc/Pictures/Assembly-Reg1-Base-V1/REG1-Base-V1_Assembly04.jpg|width=400px]]
+<br>Es wird empfohlen erst eine Verbindung zu löten und anschließend die Ausrichtung zu kontrollieren und ggf. nachzuarbeiten. Dann alle 14 Pads verlöten.
+
+[[https://github.com/OpenKNX/OpenKNX-REG1/blob/main/doc/Pictures/Assembly-Reg1-Base-V1/REG1-Base-V1_Assembly05.jpg|width=400px]] [[https://github.com/OpenKNX/OpenKNX-REG1/blob/main/doc/Pictures/Assembly-Reg1-Base-V1/REG1-Base-V1_Assembly06.jpg|width=400px]]
+<br>Das FPC-Kabel wie abgebildet mit Front und Controller verbinden. Die Stecker müssen entriegelt und anschließend wieder verriegelt werden. 
+
+[[https://github.com/OpenKNX/OpenKNX-REG1/blob/main/doc/Pictures/Assembly-Reg1-Base-V1/REG1-Base-V1_Assembly07.jpg|width=400px]] [[https://github.com/OpenKNX/OpenKNX-REG1/blob/main/doc/Pictures/Assembly-Reg1-Base-V1/REG1-Base-V1_Assembly08.jpg|width=400px]]
+<br>Front und Controller wie abgebildet in das Gehäuse einlegen, anschließend die Frontabdeckung einsetzen.
+
+[[https://github.com/OpenKNX/OpenKNX-REG1/blob/main/doc/Pictures/Assembly-Reg1-Base-V1/REG1-Base-V1_Assembly09.jpg|width=400px]]
+<br>Den Gehäusedeckel schließen und die Schrauben mit mit Gefühl anziehen.
+
+Anschließend kann per USB eine kompatible Applikation geladen werden. KNX und USB dürfen nicht gleichzeitig ohne Isolator angeschlossen werden.
+
+== Anschlussschema ==
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+== Beschreibung ==
+
+{|
+|-
+| <b>Device:</b><br>Das SEN-UP1-8xTH ist ein KNX-TP1 Unterputz-Sensormodul mit 8 herausgeführten I2C-Kanälen, 3.3V und GND. Technisch sind 16 ESD-geschützte GPIOs mit optionalen PullUps auf den externen Klemmen verfügbar. <br><br>
+Es ist Teil des [[OpenKNX-UP1]] Systems und für die Unterputz-Anwendung entwickelt.<br><br>
+
+<b>Application:</b><br>
+Die Das SEN-UP1-8xTH Applikation unterstützt 8 digitale Zweidrahtsensoren (I2C) für Temperatur, Luftfeuchtigkeit und Luftdruck. Jeder Kanal kann alternativ auch für zwei One-Wire Temperatursensoren oder zwei potentialfreie Binäreingänge genutzt werden.
+Unterstützte Sensoren: SHT2x, SHT3x, BME280, DS18B20 <br><br>
+
+| [[media/devices/SEN-UP1-8xTH.thumb.jpg|width=300px]]
+[[https://raw.githubusercontent.com/OpenKNX/SEN-UP1-8xTH/main/doc/Renderings/SEN-UP1-8xTH_V00.10-3D-BOT.png|width=300px]]
+|}
+
+
+== Verfügbarkeit ==
+* Das KiCAD Projekt der SEN-UP1-8xTH Applikation ist unter der freien [https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode.de CC-BY-NC-SA] verfügbar.
+* Die Applikation ist unter GPLv3 verfügbar
+* Das Gehäuse ist unter der freien [https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode.de CC-BY-NC-SA] verfügbar.
+* Der [[UP1-Controller2040]] sowie komplette SMD-bestückte Bausätze können erworben werden, siehe [[Bezugsquelle-Ing-Dom]]
+
+
+== Case ==
+
+* [https://github.com/OpenKNX/SEN-UP1-8xTH/blob/main/hardware/CAD-Files/SEN-UP1-8xTH_Case_bot_003.stl SEN-UP1-8xTH_Case_bot_003.stl]
+* [https://github.com/OpenKNX/SEN-UP1-8xTH/blob/main/hardware/CAD-Files/SEN-UP1-8xTH_Case_top_003.stl SEN-UP1-8xTH_Case_top_003.stl]
+
+Screw and nut for the case M2x14 (DIN 963) and BM2 nut (DIN 439).<br>
+With FDM print they normally not needed.
+
+== Software ==
+
+* [https://github.com/OpenKNX/SEN-UP1-8xTH/releases/latest Latest FW / ETS Release]
+
+== User Dokumentation ==
+
+=== Aufbau ===
+
+tbd
+
+=== Sensoren anschließen ===
+
+Die Kanalzuordnung ist wie folgt:
+
+[[https://github.com/OpenKNX/SEN-UP1-8xTH/blob/main/doc/SEN-UP1-8xTH_V00.10_channel_numbering.jpg|width=500px]]
+
+Grundsätzlich benötigt I2C immer Pullups im Bereich 1k - 10k auf der Daten- und der Taktleitung. Für diese ggf. notwendigen Pullups sind Einbauplätze für 0805 SMD-Chip-Widerstände vorgesehen.
+
+* Anschluss von I2C-Sensoren (SHT, BME): Auf handelsüblichen Breakout-Boards für digitale Sensoren sind aber idR die benötigten Pullup-Widerstände bereits bestückt.
+
+* Anschluss von DS18B20 (OneWire) Sensoren: Pro Kanal können 2 Sensoren angeschlossen werden. Die DATA-Leitung des Sensors ist mit SCL / 1 oder SCA / 2 zu verbinden. Hier ist idR ein 4.7k Pullup-Widerstand nötig.
+
+* Anschluss von Tastern/Schaltern: Pro Kanal können 2 Kontakte angeschlossen werden. SCL / 1 bzw. SCA / 2 ist über den Kontakt mit GND zu verbinden. Externe Pullup-Widerstände sind idR nicht nötig, da die internen Pullup-Widerstände des GPIO verwendet werden.
+
+
+=== Firmware ===
+* [https://github.com/OpenKNX/SEN-UP1-8xTH/tree/main Repository]
+
+=== Ressources ===
+* [https://github.com/OpenKNX/SEN-UP1-8xTH/blob/main/doc/SEN-UP1-8xTH_V00.02.sch.pdf Schematic V00.02]
+* [https://github.com/OpenKNX/SEN-UP1-8xTH/blob/main/doc/SEN-UP1-8xTH_V00.10.sch.pdf Schematic V00.10]
+* [https://github.com/OpenKNX/SEN-UP1-8xTH Repository with all documentation]
+
+
+== Developer Documentation ==
+
+=== Version history ===
+* V00.01 - first prototype series (KUPS)
+* V00.02 - [[OpenKNX UP1]] adaptions, [[UP1 Controller2040]] V00.02
+* V00.10 - no functional changes, layouted also on one PCB with controller
+
+
+== Links ==
+
+* [https://knx-user-forum.de/forum/projektforen/openknx/1804897-sen-up1-8xth-8fach-sensormodul-f%C3%BCr-temperatur-luftfeuchte-und-luftdrucksensoren KNX User Forum]
+* [https://knx-user-forum.de/forum/%C3%B6ffentlicher-bereich/knx-eib-forum/diy-do-it-yourself/1686600-diy-8fach-sensormodul-temp-hum-press-sns-8xth KNX User Forum]
+
+== Pictures ==
+
+=== V00.10 ===
+
+[[https://github.com/OpenKNX/SEN-UP1-8xTH/raw/main/doc/SEN-UP1-8xTH_V00.10_complete_kit.jpg]]
+[[https://github.com/OpenKNX/SEN-UP1-8xTH/raw/main/doc/SEN-UP1-8xTH_V00.10_complete_kit_assembled.jpg]]
+
+=== V00.02 ===
+
+[[https://github.com/OpenKNX/SEN-UP1-8xTH/blob/main/doc/SEN-UP1-8xTH_V00.02_3D_bot.png]]
+[[https://github.com/OpenKNX/SEN-UP1-8xTH/blob/main/doc/SEN-UP1-8xTH_V00.02_3D_top.png]]
+[[https://github.com/OpenKNX/SEN-UP1-8xTH/blob/main/doc/SEN-UP1-8xTH_V00.02_PCB_bot.png]]
+[[https://github.com/OpenKNX/SEN-UP1-8xTH/blob/main/doc/SEN-UP1-8xTH_V00.02_PCB_top.png]]
+
+=== V00.01 ===
+
+[[https://github.com/OpenKNX/SEN-UP1-8xTH/blob/main/doc/KUPS-SNS-8xTH_V00.01_w_Case_wiki.jpg]]
