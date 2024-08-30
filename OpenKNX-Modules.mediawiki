@@ -41,7 +41,7 @@ This list is not yet complete! Please contribute, at least with your own modules
 |-
 | OFM || [https://github.com/OpenKNX/OFM-ShutterControllerModule ShutterControllerModule] || Jalousiensteuerung || X || ? || X || SHC || Beta || [https://github.com/mgeramb/ mgeramb]
 |-
-| OFM || [https://github.com/OpenKNX/OFM-FunctionBlocks FunctionBlocksModul] || Funktionsblöcke || X || ? || X || FCB || Beta || [https://github.com/mgeramb/ mgeramb]
+| OFM || [https://github.com/OpenKNX/OFM-FunctionBlocks FunctionBlocksModul] || Funktionsblöcke: Und, Oder mit 9 Eingängen, Prioritätsschalter || X || ? || X || FCB || Beta || [https://github.com/mgeramb/ mgeramb]
 |-
 | OFM || [https://github.com/OpenKNX/OFM-ConfigTransfer ConfigTransfer] || Universeller Konfigurationstransfer für OpenKNX-Module || X || X || X || UCT || Prod. || [https://github.com/cornelius-koepp/ cornelius-koepp] 
 |-
