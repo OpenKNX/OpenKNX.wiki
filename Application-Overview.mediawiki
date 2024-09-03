@@ -213,25 +213,43 @@ Eine OpenKNX Applicationen besteht aus einer Produktdatenbank (knxprod) sowie ei
 |-
 ! colspan="5" | 
 |-
-! colspan="5" | 0xA6 AB-SmartHouse ([https://github.com/ab-tools ab-tools])
+! colspan="5" | 0xA6 [https://www.ab-smarthouse.com AB-SmartHouse]
 
 |-
 | rowspan="2" | 0xA600
 | <b>Fingerprint</b>
-| Beta
+| Release
 | [https://github.com/OpenKNX/OAM-Fingerprint OAM-Fingerprint]
-| [https://www.ab-smarthouse.com/produkt/openknx-fingerprint-leser/?v=fa868488740a Fingerprint-Leser]
+| [https://www.ab-smarthouse.com/produkt/openknx-fingerprint-leser/ Fingerprint-Leser]
 |-
-| colspan="4" |Fingerprint.
+| colspan="4" |Fingerprint-Leser mit Synchronisation zwischen Scannern.
 
 |-
 | rowspan="2" | 0xA602
 | <b>Switch Actuator</b>
 | Beta
 | [https://github.com/OpenKNX/OAM-SwitchActuator OAM-SwitchActuator]
-| [https://www.ab-smarthouse.com/produkt/openknx-schaltaktor-8-fach/?v=fa868488740a Schaltaktor 8-fach]
+| [https://www.ab-smarthouse.com/produkt/openknx-schaltaktor-8-fach/ Schaltaktor 8-fach]
 |-
-| colspan="4" |Schaltaktor.
+| colspan="4" |8-fach Schaltaktor für 6 TE Schaltschrank-Einbau.
+
+|-
+| rowspan="2" | 0xA603
+| <b>Binäruhr</b>
+| Beta
+| [https://github.com/OpenKNX/OAM-BinaryClock OAM-BinaryClock]
+| [https://www.ab-smarthouse.com/produkt/openknx-wanduhr-binaer/ Binär-Wanduhr]
+|-
+| colspan="4" |Eine Binäruhr.
+
+|-
+| rowspan="2" | 0xA604
+| <b>Touch-Display (rund)</b>
+| In Entwicklung
+| [https://github.com/OpenKNX/OAM-TouchRound OAM-TouchRound]
+| [https://www.ab-smarthouse.com/produkt/openknx-touch-display/ Touch-Display (rund)]
+|-
+| colspan="4" |Eine rundes Touch-Display mit parametrisierbaren Funktionen.
 
 
 <!-- ############################## cornelius-koepp 0xAC ############################## -->
