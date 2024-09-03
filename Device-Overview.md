@@ -88,7 +88,7 @@ Dazu gibt es noch die Möglichkeit, bis zu 4 Binäreingänge (potentialfrei) fü
 |-
 ! Bild !! Name !! Status !! System !! Applications !! Quelle
 |-
-| rowspan="2" | ![Uploading fingerprint-gira-stainless-steel.jpg…]()
+| rowspan="2" |
 | Fingerprint-Leser
 | Release
 | RP2040
