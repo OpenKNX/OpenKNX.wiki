@@ -19,7 +19,7 @@ Eine OpenKNX Applicationen besteht aus einer Produktdatenbank (knxprod) sowie ei
 | <b>Präsenzmelder</b>
 | 
 | [https://github.com/OpenKNX/OAM-PresenceModule OAM-PresenceModule]
-| [https://www.smart-mf.de/ Real Presence]
+| [https://www.smart-mf.de/ Real Presence], [https://www.ab-smarthouse.com/produkt/openknx-praesenz-multisensor/ Präsenz-Multisensor], [https://www.ab-smarthouse.com/produkt/openknx-praesenz-sensor-kompakt-mr16/ Präsenz-Sensor Kompakt MR16]
 |-
 | colspan="4" | Eine Präsenzmelder-Applikation, die klassische Präsenzanwendungen erlaubt und die auch zur Erweiterungen von bestehender PM-Hardware geeignet ist (als Virtueller Präsenzmelder - VPM), siehe [[Produktinfo-Präsenzmodul]]. 
 <br>Mit geeigneter Hardware [https://www.smart-mf.de/ Real Presence] wird ein Präsenzmelder realisiert, der auch unbewegte Personen erkennt.
@@ -209,11 +209,11 @@ Eine OpenKNX Applicationen besteht aus einer Produktdatenbank (knxprod) sowie ei
 | colspan="4" |Dali Gateway mit einer Dali Linie
 
 
-<!-- ############################## ab-tools 0xA6 ############################## -->
+<!-- ############################## AB-SmartHouse 0xA6 ############################## -->
 |-
 ! colspan="5" | 
 |-
-! colspan="5" | 0xA6 [https://github.com/ab-tools ab-tools]
+! colspan="5" | 0xA6 AB-SmartHouse ([https://github.com/ab-tools ab-tools])
 
 |-
 | rowspan="2" | 0xA600
