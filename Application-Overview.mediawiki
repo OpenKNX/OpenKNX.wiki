@@ -213,7 +213,7 @@ Eine OpenKNX Applicationen besteht aus einer Produktdatenbank (knxprod) sowie ei
 |-
 ! colspan="5" | 
 |-
-! colspan="5" | 0xA6 [https://www.ab-smarthouse.com AB-SmartHouse]
+! colspan="5" | 0xA6 [https://www.ab-smarthouse.com/produkt-kategorie/openknx/ AB-SmartHouse]
 
 |-
 | rowspan="2" | 0xA600
@@ -249,7 +249,7 @@ Eine OpenKNX Applicationen besteht aus einer Produktdatenbank (knxprod) sowie ei
 | [https://github.com/OpenKNX/OAM-TouchRound OAM-TouchRound]
 | [https://www.ab-smarthouse.com/produkt/openknx-touch-display/ Touch-Display (rund)]
 |-
-| colspan="4" |Eine rundes Touch-Display mit parametrisierbaren Funktionen.
+| colspan="4" |Ein rundes Touch-Display mit parametrisierbaren Funktionen.
 
 
 <!-- ############################## cornelius-koepp 0xAC ############################## -->
