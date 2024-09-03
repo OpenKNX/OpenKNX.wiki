@@ -117,7 +117,7 @@ Ausgenommen davon sind das FileTransferModule, sowie das Dali-GW.
 |-
 | 3
 | OAM-Fingerprint
-| Kommandos für das Fingerprint
+| Kommandos für das Fingerprintmodul
 
 |-
 | 4
