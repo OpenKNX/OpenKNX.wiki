@@ -82,5 +82,65 @@ Ein OpenKNX Device ist eine komplette Hardware die eine OpenKNX Application ausf
 Dazu gibt es noch die Möglichkeit, bis zu 4 Binäreingänge (potentialfrei) für Taster und Fensterkontakten anzuschließen. 
 |}
 
+=== AB-SmartHouse Geräte ===
+
+{| class="wikitable" style="margin:auto"
+|-
+! Bild !! Name !! Status !! System !! Applications !! Quelle
+|-
+| rowspan="2" |
+| Fingerprint-Leser
+| Release
+| RP2040
+| [https://github.com/OpenKNX/OAM-Fingerprint OAM-Fingerprint]
+| [https://www.ab-smarthouse.com/produkt/openknx-fingerprint-leser/ AB-SmartHouse]
+|-
+| colspan="5" |Fingerprint-Leser für Zutrittskontrolle mit Synchronisationsmöglichkeit der Fingerdaten zwischen verschiedenen Lesegeräten über den Bus.
+|-
+| rowspan="2" |
+| Präsenz-Multisensor
+| Public Beta
+| RP2040
+| [https://github.com/OpenKNX/OAM-SensorModule OAM-SensorModule]
+| [https://www.ab-smarthouse.com/produkt/openknx-praesenz-multisensor/ AB-SmartHouse]
+|-
+| colspan="5" |Präsenz-Sensor (24 Ghz) mit einem zusätzlichen Bewegungsmelder, aber auch weiteren, optionalen Sensoren für Helligkeit, Temperatur, Luftdruck, Luftfeuchte, VOC und CO2.
+|-
+| rowspan="2" |
+| Präsenz-Sensor Kompakt MR16
+| Public Beta
+| RP2040
+| [https://github.com/OpenKNX/OAM-SensorModule OAM-SensorModule]
+| [https://www.ab-smarthouse.com/produkt/openknx-praesenz-sensor-kompakt-mr16/ AB-SmartHouse]
+|-
+| colspan="5" |Präsenz-Sensor (24 Ghz) mit optionalem Helligkeitssensor in kompaktem MR16-Spothaltergehäuse.
+|-
+| rowspan="2" |
+| Schaltaktor 8-fach, 6 TE
+| Public Beta
+| RP2040
+| [https://github.com/OpenKNX/OAM-SwitchActuator OAM-SwitchActuator]
+| [https://www.ab-smarthouse.com/produkt/openknx-schaltaktor-8-fach/ AB-SmartHouse]
+|-
+| colspan="5" |8-fach Schaltaktor im 6 TE Schaltschrankgehäuse mit max. 20 A Schaltleistung pro Kanal.
+|-
+| rowspan="2" |
+| Binär-Wanduhr
+| Public Beta
+| RP2040
+| [https://github.com/OpenKNX/OAM-BinaryClock OAM-BinaryClock]
+| [https://www.ab-smarthouse.com/produkt/openknx-wanduhr-binaer/ AB-SmartHouse]
+|-
+| colspan="5" |Große binäre Wanduhr, ca. 47 cm breit und 41 cm hoch.
+|-
+| rowspan="2" |
+| Touch-Display (rund)
+| In Entwicklung
+| RP2040
+| [https://github.com/OpenKNX/OAM-TouchRound OAM-TouchRound]
+| [https://www.ab-smarthouse.com/produkt/openknx-touch-display/ AB-SmartHouse]
+|-
+| colspan="5" |Ein rundes Touch-Display mit parametrisierbaren Funktionen.
+|}
 
  *1: geplant
