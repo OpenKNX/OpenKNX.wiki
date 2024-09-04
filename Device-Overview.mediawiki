@@ -88,7 +88,7 @@ Dazu gibt es noch die Möglichkeit, bis zu 4 Binäreingänge (potentialfrei) fü
 |-
 ! Bild !! Name !! Status !! System !! Applications !! Quelle
 |-
-| rowspan="2" |
+| rowspan="2" | [[media/devices/AB-SmartHouse-Fingerprint.thumb.jpg]]
 | Fingerprint-Leser
 | Release
 | RP2040
@@ -97,7 +97,7 @@ Dazu gibt es noch die Möglichkeit, bis zu 4 Binäreingänge (potentialfrei) fü
 |-
 | colspan="5" |Fingerprint-Leser für Zutrittskontrolle mit Synchronisationsmöglichkeit der Fingerdaten zwischen verschiedenen Lesegeräten über den Bus.
 |-
-| rowspan="2" |
+| rowspan="2" | [[media/devices/AB-SmartHouse-PresenceMultiSensor.thumb.jpg]]
 | Präsenz-Multisensor
 | Public Beta
 | RP2040
@@ -106,7 +106,7 @@ Dazu gibt es noch die Möglichkeit, bis zu 4 Binäreingänge (potentialfrei) fü
 |-
 | colspan="5" |Präsenz-Sensor (24 Ghz) mit einem zusätzlichen Bewegungsmelder, aber auch weiteren, optionalen Sensoren für Helligkeit, Temperatur, Luftdruck, Luftfeuchte, VOC und CO2.
 |-
-| rowspan="2" |
+| rowspan="2" | [[media/devices/AB-SmartHouse-PresenceSensorMR16.thumb.jpg]]
 | Präsenz-Sensor Kompakt MR16
 | Public Beta
 | RP2040
@@ -115,7 +115,7 @@ Dazu gibt es noch die Möglichkeit, bis zu 4 Binäreingänge (potentialfrei) fü
 |-
 | colspan="5" |Präsenz-Sensor (24 Ghz) mit optionalem Helligkeitssensor in kompaktem MR16-Spothaltergehäuse.
 |-
-| rowspan="2" |
+| rowspan="2" | [[media/devices/AB-SmartHouse-SwitchActuator.thumb.jpg]]
 | Schaltaktor 8-fach, 6 TE
 | Public Beta
 | RP2040
@@ -124,7 +124,7 @@ Dazu gibt es noch die Möglichkeit, bis zu 4 Binäreingänge (potentialfrei) fü
 |-
 | colspan="5" |8-fach Schaltaktor im 6 TE Schaltschrankgehäuse mit max. 20 A Schaltleistung pro Kanal.
 |-
-| rowspan="2" |
+| rowspan="2" | [[media/devices/AB-SmartHouse-BinaryClock.thumb.jpg]]
 | Binär-Wanduhr
 | Public Beta
 | RP2040
@@ -133,7 +133,7 @@ Dazu gibt es noch die Möglichkeit, bis zu 4 Binäreingänge (potentialfrei) fü
 |-
 | colspan="5" |Große binäre Wanduhr, ca. 47 cm breit und 41 cm hoch.
 |-
-| rowspan="2" |
+| rowspan="2" | [[media/devices/AB-SmartHouse-TouchRound.thumb.jpg]]
 | Touch-Display (rund)
 | In Entwicklung
 | RP2040
