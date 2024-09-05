@@ -68,7 +68,8 @@ Architektur: '''RP2040, SAMD21, ESP32''' Autor: [https://github.com/mumpf mumpf]
 <br/>
 
 Ein virtuelle Präsenzmelder, erweitert die Funktionen von KNX-Präsensmelder und weitere Funktionen. 
-Bietet 4 Konfigurationssets pro Kanals.
+
+* Bietet 4 Konfigurationssets pro Kanals.
 
 ----
 === Button ===
