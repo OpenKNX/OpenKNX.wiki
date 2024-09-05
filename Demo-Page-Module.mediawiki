@@ -48,7 +48,7 @@ Autor: [https://github.com/thewhobox Mike]
 
 === USB Laufwerk ===
 '''Release'''
-[https://github.com/OpenKNX/OFM-UsbExchange]
+[https://github.com/OpenKNX/OFM-UsbExchange OFM-UsbExchange]
 Architektur: '''RP2040'''
 Autor: [https://github.com/traxanos Marco Scholl]
 <br/>
