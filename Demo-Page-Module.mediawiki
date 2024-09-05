@@ -277,7 +277,7 @@ I2C-Sensoren
 '''Release'''
 [https://github.com/OpenKNX/OAM-EnoceanGateway OAM-EnoceanGateway]
 Architektur: '''???''' 
-Autor: [https://github.com/mumpf mumpf]
+Autoren: [https://github.com/mumpf mumpf], [https://github.com/Smart-MF Matthias] 
 <br/>
 Firmware: [https://github.com/OpenKNX/OAM-EnoceanGateway OAM-EnoceanGateway]
 
