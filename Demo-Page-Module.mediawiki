@@ -213,6 +213,16 @@ Kompatibles Displays:
 
 ----
 
+=== Wanduhr ===
+'''Release'''
+[https://github.com/OpenKNX/OAM-BinaryClock OAM-BinaryClock]
+Architektur: '''RP2040''' 
+Autor: [https://github.com/ab-tools Andreas Breitschopp]
+<br/>
+
+Binär-Wanduhr, die Uhrzeit und Datum anzeigt.
+----
+
 === Sensormodul ===
 [https://github.com/OpenKNX/OFM-SensorModule/blob/v1/doc/Applikationsbeschreibung-Sensor.md Applikationsbeschreibung]
 '''Release'''
