@@ -302,6 +302,16 @@ Unterstütze Lesegeräte:
 
 == Netzwerk und Internet Dienste ==
 
+=== IP Router ===
+'''Release'''
+[https://github.com/OpenKNX/OAM-IP-Router OAM-IP-Router]
+Architektur: '''RP2040, ESP32'''
+Autoren: [https://github.com/Ing-Dom Ing-Dom]
+<br/>
+
+Einfacher KNX-IP-Router
+----
+
 == Internet Wetter ==
 '''Beta'''
 [https://github.com/OpenKNX/OFM-InternetWeatherModule OFM-InternetWeatherModule] 
