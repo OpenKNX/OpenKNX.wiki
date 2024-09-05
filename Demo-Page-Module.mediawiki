@@ -256,7 +256,7 @@ I2C-Sensoren
 '''Beta'''
 [https://github.com/OpenKNX/OFM-ModbusRTU OFM-ModbusRTU]
 Architektur: '''???''' 
-Autoren: [https://github.com/GeminiServer GeminiServer] [https://github.com/Ing-Dom Ing-Dom]
+Autoren: [https://github.com/GeminiServer Erkan Çolak] [https://github.com/Ing-Dom Ing-Dom]
 <br/>
 
 Modubus Anbindung an den KNX-Bus
