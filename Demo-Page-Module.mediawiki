@@ -39,7 +39,7 @@ Erlaubt die Konfiguration des Netzwerkinterface bzw. der WLAN Daten.
 '''Beta'''
 [https://github.com/OpenKNX/OFM-FileTransferModule OFM-FileTransferModule]
 Architektur: '''RP2040'''
-Autor: [https://github.com/thewhobox thewhobox] 
+Autor: [https://github.com/thewhobox Mike] 
 <br/>
 
 Überträgt Dateien oder Updates über KNX (TP oder IP)
@@ -50,7 +50,7 @@ Autor: [https://github.com/thewhobox thewhobox]
 '''Release'''
 [https://github.com/OpenKNX/OFM-UsbExchange]
 Architektur: '''RP2040'''
-Autor: [https://github.com/traxanos traxanos]
+Autor: [https://github.com/traxanos Marco Scholl]
 <br/>
 
 Dieses Modul stellt ein virtuelles Laufwerk bereit, ähnlich einem USB-Stick, über welches Dateien auf den internen Speicher übertragen und auch (eingeschränkt) Dateien bereitgestellt werden können.
@@ -95,7 +95,7 @@ Autor: [https://github.com/mgeramb/ Michael Geramb]
 '''Development'''
 [https://github.com/OpenKNX/OFM-Meter OFM-Meter]
 Architektur: '''RP2040''' 
-Autor: [https://github.com/traxanos traxanos]
+Autor: [https://github.com/traxanos Marco Scholl]
 
 Stellt Zähler bereit.
 
@@ -126,7 +126,7 @@ Ein virtuelle Präsenzmelder, erweitert die Funktionen von KNX-Präsensmelder un
 '''Release'''
 [https://github.com/OpenKNX/OFM-VirtualButton OFM-VirtualButton]
 Architektur: '''RP2040''' 
-Autor: [https://github.com/traxanos traxanos]
+Autor: [https://github.com/traxanos Marco Scholl]
 <br/>
 
 
@@ -163,7 +163,7 @@ Automatische Jalousiensteuerung
 '''Release'''
 [https://github.com/OpenKNX/OFM-BinaryInput OFM-BinaryInput] 
 Architektur: '''RP2040'''
-Autor: [https://github.com/traxanos traxanos]
+Autor: [https://github.com/traxanos Marco Scholl]
 <br/>
 
 Stellt HW-Eingänge des Microcontrollers auf dem KNX-Bus bereit.
@@ -174,7 +174,7 @@ Stellt HW-Eingänge des Microcontrollers auf dem KNX-Bus bereit.
 '''Development'''
 [https://github.com/OpenKNX/OFM-LedModule OFM-LedModule]
 Architektur: '''RP2040'''
-Autoren: [https://github.com/Ravenspark], [https://github.com/Ing-Dom]
+Autoren: [https://github.com/Ravenspark Simon Gerber], [https://github.com/Ing-Dom Ing-Dom]
 <br/>
 
 === Schaltaktor ===
@@ -182,7 +182,7 @@ Autoren: [https://github.com/Ravenspark], [https://github.com/Ing-Dom]
 '''Release'''
 [https://github.com/OpenKNX/OFM-SwitchActuator]
 Architektur: '''RP2040'''
-Autoren: [https://github.com/ab-tools ab-tools], [https://github.com/mumpf]
+Autoren: [https://github.com/ab-tools ab-tools], [https://github.com/mumpf mumpf]
 
 === THP Sensor Modul ===
 '''Beta'''
@@ -212,7 +212,7 @@ I2C-Sensoren
 '''Beta'''
 [https://github.com/OpenKNX/OFM-ModbusRTU]
 Architektur: '''???''' 
-Autoren: [https://github.com/GeminiServer GeminiServer] [https://github.com/Ing-Dom]
+Autoren: [https://github.com/GeminiServer GeminiServer] [https://github.com/Ing-Dom Ing-Dom]
 <br/>
 
 Modubus Anbindung an den KNX-Bus
@@ -223,7 +223,7 @@ Modubus Anbindung an den KNX-Bus
 '''Beta'''
 [https://github.com/OpenKNX/OFM-SML]
 Architektur: '''RP2040''' 
-Autor: [https://github.com/traxanos traxanos]
+Autor: [https://github.com/traxanos Marco Scholl]
 <br/>
 
 Liest Stromzähler über das SML-Interface (Deutschland) aus.
