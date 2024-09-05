@@ -65,6 +65,7 @@ Dieses Modul stellt ein virtuelles Laufwerk bereit, ähnlich einem USB-Stick, ü
 Architektur: '''RP2040, SAMD21, ESP32''' 
 Autoren: [https://github.com/waldemarporscha Waldemar Porscha], [https://github.com/cornelius-koepp/ Cornelius Köpp]
 <br/>
+Firmware: [https://github.com/OpenKNX/OAM-LogicModule OAM-LogicModule]
 
 * Zeitschaltuhr
 * Sonnenauf- und Untergangssteuerung
