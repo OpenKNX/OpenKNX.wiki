@@ -14,6 +14,16 @@ Architektur: '''RP2040, SAMD21, ESP32'''
 Basis für jede OpenKNX Application. 
 Stellt Funktionen für Uhrzeit und Gerätestandort-Daten bereit.
 
+=== Konfigurationstransfer ===
+[https://github.com/OpenKNX/OFM-ConfigTransfer/blob/v1/doc/Applikationsbeschreibung-ConfigTransfer.md Applikationsbeschreibung]
+'''Release'''
+[https://github.com/OpenKNX/OFM-ConfigTransfer OFM-ConfigTransfer]
+Architektur: '''RP2040, SAMD21, ESP32'''
+Autor: [https://github.com/cornelius-koepp/ cornelius-koepp] 
+<br/>  
+
+Ermöglich die Übertragung der ETS-Konfiguration zwischen unterschiedlichen Geräten.
+
 ----
 === Network === 
 '''Beta''' 
@@ -76,6 +86,13 @@ Architektur: '''RP2040'''
 Autor: [https://github.com/traxanos traxanos]
 
 Stellt Zähler bereit.
+
+=== State Engine ===
+[https://github.com/OpenKNX/OFM-DFA/blob/beta/doc/DFA_Applikationsbeschreibung.md Applikationsbeschreibung]
+'''Alpha'''
+[https://github.com/OpenKNX/OFM-DFA OFM-DFA]
+Architektur: '''RP2040''' 
+Autor: [https://github.com/cornelius-koepp/ cornelius-koepp] 
 
 ----
 == Virtuelle Steuerungen ==
@@ -196,13 +213,8 @@ Kann zum Beispiel für Telefongesteuerte Garagentore verwendet werden.
 
 
 
-|-
 
-|-
-| OFM || [https://github.com/OpenKNX/OFM-ConfigTransfer ConfigTransfer] || Universeller Konfigurationstransfer für OpenKNX-Module || X || X || X || UCT || Prod. || [https://github.com/cornelius-koepp/ cornelius-koepp] 
-|-
-| OFM || . || . || X || ? || ? || DFA || Alpha || [https://github.com/cornelius-koepp/ cornelius-koepp] 
-|-
+
 | OFM || . || . || X || ? || ? || GEN || Alpha || [https://github.com/cornelius-koepp/ cornelius-koepp] 
 |-
 | OFM || . || . || X || - || - || PDG || Alpha || [https://github.com/cornelius-koepp/ cornelius-koepp] 
