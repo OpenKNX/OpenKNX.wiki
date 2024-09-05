@@ -91,7 +91,10 @@ Erweitert KNX-Tastsensoren und Binäreingänge um weitere Funktionen.
 
 Stellt HW-Eingänge des Microcontrollers auf dem KNX-Bus bereit.
 
+----
 
+
+<!---
 
 | OFM || [https://github.com/OpenKNX/OFM-THPSensorModule THPSensorModule] || Digitale Temperatur, Luftfeuchte und Drucksensoren || X || - || ? || THP || Beta || [https://github.com/Ing-Dom Ing-Dom]
 |-
@@ -126,3 +129,5 @@ Stellt HW-Eingänge des Microcontrollers auf dem KNX-Bus bereit.
 Infos über [[FunctionProperties]].
 
 Und welches Modul welche PropertyId verwendet.
+
+-->
