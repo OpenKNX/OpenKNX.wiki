@@ -19,7 +19,7 @@ Stellt Funktionen für Uhrzeit und Gerätestandort-Daten bereit.
 '''Release'''
 [https://github.com/OpenKNX/OFM-ConfigTransfer OFM-ConfigTransfer]
 Architektur: '''RP2040, SAMD21, ESP32'''
-Autor: [https://github.com/cornelius-koepp/ cornelius-koepp] 
+Autor: [https://github.com/cornelius-koepp/ Cornelius Köpp] 
 <br/>  
 
 Ermöglich die Übertragung der ETS-Konfiguration zwischen unterschiedlichen Geräten.
@@ -83,7 +83,7 @@ Das Logikmodul ist bei fast allen Anwendungen dabei.
 '''Beta''' 
 [https://github.com/OpenKNX/OFM-FunctionBlocks OFM-FunctionBlocksModul] 
 Architektur: '''RP2040, SAMD21, ESP32''' 
-Autor: [https://github.com/mgeramb/ mgeramb]
+Autor: [https://github.com/mgeramb/ Michael Geramb]
 <br/>
 
 * UND mit 9 Eingängen
@@ -104,7 +104,7 @@ Stellt Zähler bereit.
 '''Alpha'''
 [https://github.com/OpenKNX/OFM-DFA OFM-DFA]
 Architektur: '''RP2040''' 
-Autor: [https://github.com/cornelius-koepp/ cornelius-koepp] 
+Autor: [https://github.com/cornelius-koepp/ Cornelius Köpp] 
 
 ----
 == Virtuelle Steuerungen ==
@@ -143,7 +143,7 @@ Erweitert KNX-Tastsensoren und Binäreingänge um weitere Funktionen.
 [https://github.com/OpenKNX/OFM-ShutterControllerModule/blob/v1/doc/Applikationsbeschreibung-ShutterController.md Applikationsbeschreibung]
 '''Beta'''
 [https://github.com/OpenKNX/OFM-ShutterControllerModule OFM-ShutterControllerModule]
-Autor:  [https://github.com/mgeramb/ mgeramb]
+Autor:  [https://github.com/mgeramb/ Michael Geramb]
 <br/>
 
 Automatische Jalousiensteuerung
@@ -219,13 +219,24 @@ Modubus Anbindung an den KNX-Bus
 
 ----
 
+=== Strom-Zählerstand ===
+'''Beta'''
+[https://github.com/OpenKNX/OFM-SML]
+Architektur: '''RP2040''' 
+Autor: [https://github.com/traxanos traxanos]
+<br/>
+
+Liest Stromzähler über das SML-Interface (Deutschland) aus.
+
+----
+
 == Netzwerk und Internet Dienste ==
 
 == Internet Wetter ==
 '''Beta'''
 [https://github.com/OpenKNX/OFM-InternetWeatherModule OFM-InternetWeatherModule] 
 Architektur: '''RP2040, ESP32''' 
-Autoren: [https://github.com/mgeramb/ mgeramb], [https://github.com/cornelius-koepp/ cornelius-koepp] 
+Autoren: [https://github.com/mgeramb/ Michael Geramb], [https://github.com/cornelius-koepp/ Cornelius Köpp] 
 <br/>
 
 Liefert aktuelle und Prognose Daten von Internet Wetterdiensten auf den KNX-Bus. <br/>
@@ -248,7 +259,7 @@ Funktionen:
 '''Beta'''
 [https://github.com/OpenKNX/OFM-SmartHomeBridge OFM-SmartHomeBridge]
 Architektur: '''ESP32''' 
-Autor: [https://github.com/mgeramb/ mgeramb]
+Autor: [https://github.com/mgeramb/ Michael Geramb]
 <br/>
 Firmware: [https://github.com/OpenKNX/OAM-SmartHomeBridge]
 <br/>
@@ -261,7 +272,7 @@ Ermöglicht die Steuerung von KNX Geräte über Alex und Apple Home.
 '''Alpha'''
 [https://github.com/OpenKNX/OFM-Sonos OFM-Sonos]
 Architektur: '''ESP32''' 
-Autor: [https://github.com/mgeramb/ mgeramb]
+Autor: [https://github.com/mgeramb/ Michael Geramb]
 <br/>
 Firmware: [https://github.com/OpenKNX/OAM-SmartHomeBridge]
 <br/>
@@ -278,7 +289,7 @@ Steuerung von Sonos Smart Home Lautsprecher
 '''Beta'''
 [https://github.com/OpenKNX/OFM-SIPClientModule OFM-SIPClientModule] 
 Architektur: '''RP2040, ESP32''' 
-Autor: [https://github.com/mgeramb/ mgeramb]
+Autor: [https://github.com/mgeramb/ Michael Geramb]
 <br/>
 
 Ruft über einen IP-Telefondienstprovider eine Telefonnummer an. 
@@ -292,8 +303,8 @@ Kann zum Beispiel für Telefongesteuerte Garagentore verwendet werden.
 
 
 
-| OFM || . || . || X || ? || ? || GEN || Alpha || [https://github.com/cornelius-koepp/ cornelius-koepp] 
+| OFM || . || . || X || ? || ? || GEN || Alpha || [https://github.com/cornelius-koepp/ Cornelius Köpp] 
 |-
-| OFM || . || . || X || - || - || PDG || Alpha || [https://github.com/cornelius-koepp/ cornelius-koepp] 
+| OFM || . || . || X || - || - || PDG || Alpha || [https://github.com/cornelius-koepp/ Cornelius Köpp] 
 |-
 
