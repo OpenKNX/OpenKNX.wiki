@@ -301,8 +301,22 @@ Kompatibles Displays:
 Architektur: '''RP2040''' 
 Autor: [https://github.com/ab-tools Andreas Breitschopp]
 <br/>
+Firmware: [https://github.com/OpenKNX/OAM-BinaryClock OAM-BinaryClock]
+<br/>
 
 Binär-Wanduhr, die Uhrzeit und Datum anzeigt.
+----
+
+=== Infrarot (IR) Gateway ===
+'''Release'''
+[https://github.com/OpenKNX/GW-UP1-IR GW-UP1-IR]
+Architektur: '''RP2040''' 
+<br/>
+Firmware: [https://github.com/OpenKNX/GW-UP1-IR GW-UP1-IR]
+<br/>
+
+Unterstützt empfangen und senden von IR-Fernbedienungs-Signalen.
+
 ----
 
 === 1-Wire-Sensormodul ===
