@@ -232,6 +232,8 @@ Zudem werden folgende Sensoren unterstützt:
 Architektur: '''RP2040''' 
 Autor: [https://github.com/ab-tools Andreas Breitschopp]
 <br/>
+Firmware: [https://github.com/OpenKNX/OAM-TouchRound OAM-TouchRound]
+<br/>
 
 Funktionen:
 * Dimmen
