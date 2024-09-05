@@ -196,6 +196,24 @@ Autor: [https://github.com/Ing-Dom Ing-Dom]
 * Drucksensoren
 
 ----
+=== Elektrischer Türantrieb ===
+'''Release'''
+[https://github.com/OpenKNX/OAM-ElectricDoorDrive OAM-ElectricDoorDrive]
+Architektur: '''RP2040''' 
+Autor: [https://github.com/ab-tools Andreas Breitschopp]
+<br/>
+
+Aktuell wird folgender Türantrieb unterstützt:
+
+* dormakaba CS 80 Magneo
+
+Zudem werden folgende Sensoren unterstützt:
+
+* Öffnungs-/Absicherungssensor BEA IXIO-DT1
+* Öffnungs-/Absicherungssensor BEA IXIO-DT3
+* Absicherungssensor BEA IXIO ST
+
+----
 === Touch Taster ===
 '''Release'''
 [https://github.com/OpenKNX/OAM-TouchRound OAM-TouchRound]
