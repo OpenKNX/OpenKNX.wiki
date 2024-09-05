@@ -5,14 +5,21 @@
 == Basisfunktionen ==
 
 === Common === 
-'''[https://github.com/OpenKNX/OGM-Common/blob/v1/doc/Applikationsbeschreibung-Common.md Applikationsbeschreibung]''' '''Release''' Projektseite: '''[https://github.com/OpenKNX/OGM-Common OGM-Common]''' Architektur: '''RP2040, SAMD21, ESP32'''<br/>  
+[https://github.com/OpenKNX/OGM-Common/blob/v1/doc/Applikationsbeschreibung-Common.md Applikationsbeschreibung] 
+'''Release''' 
+[https://github.com/OpenKNX/OGM-Common OGM-Common] 
+Architektur: '''RP2040, SAMD21, ESP32'''
+<br/>  
 
 Basis für jede OpenKNX Application. 
 Stellt Funktionen für Uhrzeit und Gerätestandort-Daten bereit.
 
 ----
 === Network === 
-'''Beta''' Projektseite: '''[https://github.com/OpenKNX/OFM-Network OGM-Network]''' Architektur: '''RP2040, SAMD21, ESP32'''<br/>
+'''Beta''' 
+[https://github.com/OpenKNX/OFM-Network OGM-Network] 
+Architektur: '''RP2040, SAMD21, ESP32'''
+<br/>
 
 Basis für jede OpenKNX Application mit Ethernet oder WLAN Hardware.
 Erlaubt die Konfiguration des Netzwerkinterface bzw. der WLAN Daten.
@@ -21,7 +28,11 @@ Erlaubt die Konfiguration des Netzwerkinterface bzw. der WLAN Daten.
 == Allgemeine Funktionen ==
 
 === Logiken ===
-'''[https://github.com/OpenKNX/OFM-LogicModule/blob/v1/doc/Applikationsbeschreibung-Logik.md Applikationsbeschreibung]''' '''Release''' Projektseite:  [https://github.com/OpenKNX/OFM-LogicModule LogicModule] Architektur: '''RP2040, SAMD21, ESP32''' Autor: [https://github.com/mumpf mumpf]<br/>
+[https://github.com/OpenKNX/OFM-LogicModule/blob/v1/doc/Applikationsbeschreibung-Logik.md Applikationsbeschreibung] 
+'''Release''' [https://github.com/OpenKNX/OFM-LogicModule LogicModule] 
+Architektur: '''RP2040, SAMD21, ESP32''' 
+Autor: [https://github.com/mumpf mumpf]<br/>
+<br/>
 
 * Zeitschaltuhr
 * Sonnenauf- und Untergangssteuerung
@@ -36,7 +47,11 @@ Das Logikmodul ist bei fast allen Anwendungen dabei.
 
 ----
 === Funktionsblöcke ===
-'''[https://github.com/OpenKNX/OFM-FunctionBlocks/blob/v1/doc/Applikationsbeschreibung-FunctionBlocks.md Applikationsbeschreibung]''' '''Beta''' Projektseite: '''[https://github.com/OpenKNX/OFM-FunctionBlocks OFM-FunctionBlocksModul]''' Architektur: '''RP2040, SAMD21, ESP32''' Autor: [https://github.com/mgeramb/ mgeramb]
+[https://github.com/OpenKNX/OFM-FunctionBlocks/blob/v1/doc/Applikationsbeschreibung-FunctionBlocks.md Applikationsbeschreibung]
+'''Beta''' 
+[https://github.com/OpenKNX/OFM-FunctionBlocks OFM-FunctionBlocksModul] 
+Architektur: '''RP2040, SAMD21, ESP32''' Autor: [https://github.com/mgeramb/ mgeramb]
+<br/>
 
 * UND mit 9 Eingängen
 * ODER mit 9 Eingängen
@@ -46,7 +61,11 @@ Das Logikmodul ist bei fast allen Anwendungen dabei.
 == Virtuelle Steuerungen ==
 
 === Präsensmelder ===
-'''[https://github.com/OpenKNX/OFM-PresenceModule/blob/v1/doc/Applikationbeschreibung-Praesenz.md Applikationbeschreibung]''' '''Release''' Projektseite: '''[https://github.com/OpenKNX/OFM-PresenceModule OFM-PresenceModule]''' Architektur: '''RP2040, SAMD21, ESP32''' Autor: [https://github.com/mumpf mumpf]
+[https://github.com/OpenKNX/OFM-PresenceModule/blob/v1/doc/Applikationbeschreibung-Praesenz.md Applikationbeschreibung]
+'''Release'''
+[https://github.com/OpenKNX/OFM-PresenceModule OFM-PresenceModule]
+Architektur: '''RP2040, SAMD21, ESP32''' Autor: [https://github.com/mumpf mumpf]
+<br/>
 
 Ein virtuelle Präsenzmelder, erweitert die Funktionen von KNX-Präsensmelder und weitere Funktionen. 
 Bietet 4 Konfigurationssets pro Kanals.
