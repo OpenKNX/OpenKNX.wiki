@@ -207,6 +207,20 @@ Funktionen:
 * Schnee
 ...und vieles mehr
 
+=== Sonos ===
+'''Alpha'''
+[https://github.com/OpenKNX/OFM-Sonos OFM-Sonos]
+Architektur: '''ESP32''' 
+Autor: [https://github.com/mgeramb/ mgeramb]
+<br/>
+
+Steuerung von Sonos Smart Home Lautsprecher
+
+* Lautstärke
+* Gruppenbildung
+* Starten von Musikdiensten
+* Benachrichtigungstöne: Wird über die gespielte Musik geblendet
+
 ----
 === SIP Client===
 '''Beta'''
@@ -231,14 +245,3 @@ Kann zum Beispiel für Telefongesteuerte Garagentore verwendet werden.
 | OFM || . || . || X || - || - || PDG || Alpha || [https://github.com/cornelius-koepp/ cornelius-koepp] 
 |-
 
-
-
-1) Keine offizielle Release verfügbar (eigenes Build ist notwendig), aber das Modul wurde bereits mit ESP32 getestet.
-
-=== FunctionProperties ===
-
-Infos über [[FunctionProperties]].
-
-Und welches Modul welche PropertyId verwendet.
-
--->
