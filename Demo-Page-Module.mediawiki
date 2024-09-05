@@ -296,6 +296,17 @@ Kompatibles Displays:
 
 ----
 
+=== Gartenbewässerung ===
+'''Beta'''
+[https://github.com/OpenKNX/BEM-GardenControl BEM-GardenControl]
+Architektur: '''RP2040''' 
+Autor: [https://github.com/Smart-MF Matthias]
+<br/>
+Firmware: [https://github.com/OpenKNX/BEM-GardenControl BEM-GardenControl]
+<br/>
+
+Gartenbewässerung
+
 === Wanduhr ===
 '''Release'''
 [https://github.com/OpenKNX/OAM-BinaryClock OAM-BinaryClock]
