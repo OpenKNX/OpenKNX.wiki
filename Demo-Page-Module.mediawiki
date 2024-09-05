@@ -63,7 +63,7 @@ Dieses Modul stellt ein virtuelles Laufwerk bereit, ähnlich einem USB-Stick, ü
 [https://github.com/OpenKNX/OFM-LogicModule/blob/v1/doc/Applikationsbeschreibung-Logik.md Applikationsbeschreibung] 
 '''Release''' [https://github.com/OpenKNX/OFM-LogicModule LogicModule] 
 Architektur: '''RP2040, SAMD21, ESP32''' 
-Autor: [https://github.com/mumpf mumpf]<br/>
+Autoren: [https://github.com/waldemarporscha Waldemar Porscha], [https://github.com/mumpf mumpf]<br/>
 <br/>
 
 * Zeitschaltuhr
