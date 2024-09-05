@@ -217,7 +217,19 @@ Autoren: [https://github.com/GeminiServer GeminiServer] [https://github.com/Ing-
 
 Modubus Anbindung an den KNX-Bus
 
+=== GPIO ===
+'''Beta'''
+[https://github.com/OpenKNX/OFM-GPIOModule OFM-GPIOModule]
+Architektur: '''RP2040'''
+Autor: [https://github.com/Ing-Dom Ing-Dom]
+<br/>
 ----
+
+Ansteuerung einzelner GPIO: 
+
+* pinMode
+* digitalRead
+* digitalWrite
 
 === Strom-Zählerstand ===
 '''Beta'''
