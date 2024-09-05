@@ -139,6 +139,8 @@ Ein virtuelle Präsenzmelder, erweitert die Funktionen von KNX-Präsensmelder un
 Architektur: '''RP2040''' 
 Autor: [https://github.com/traxanos Marco Scholl]
 <br/>
+Firmware: [https://github.com/OpenKNX/OAM-VirtualButton OAM-VirtualButton]
+<br/>
 
 
 Erweitert KNX-Tastsensoren und Binäreingänge um weitere Funktionen.
