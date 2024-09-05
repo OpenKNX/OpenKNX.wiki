@@ -230,6 +230,20 @@ Autoren: [https://github.com/ab-tools Andreas Breitschopp], [https://github.com/
 Firmware: [https://github.com/OpenKNX/OAM-SwitchActuator OAM-SwitchActuator]
 <br/>
 
+----
+=== Sound Modul ===
+'''Release''''
+[https://github.com/OpenKNX/SOM-UP SOM-UP]
+Architektur: '''RP2040''' 
+Autor: [https://github.com/traxanos Marco Scholl]
+<br/>
+Firmware: [[https://github.com/OpenKNX/SOM-UP SOM-UP]
+<br/>
+
+KNX-MP3-Player mit integriertem Verstärker zum direkten Anschluss an einen UP-Lautsprecher zur Nutzung als Klingel bzw. Signalgeber.
+
+----
+
 === THP Sensor Modul ===
 '''Beta'''
 [https://github.com/OpenKNX/OFM-THPSensorModule OFM-THPSensorModule] 
