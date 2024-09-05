@@ -186,11 +186,13 @@ Stellt HW-Eingänge des Microcontrollers auf dem KNX-Bus bereit.
 
 ----
 
-=== LED Ansteuerung ===
+=== LED Dimmer ===
 '''Development'''
 [https://github.com/OpenKNX/OFM-LedModule OFM-LedModule]
 Architektur: '''RP2040'''
 Autoren: [https://github.com/Ravenspark Simon Gerber], [https://github.com/Ing-Dom Ing-Dom]
+<br/>
+Firmeware: [https://github.com/OpenKNX/LED-UP1-4x24V LED-UP1-4x24V]
 <br/>
 
 === Schaltaktor ===
