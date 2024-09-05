@@ -312,7 +312,7 @@ Autoren: [https://github.com/Ing-Dom Ing-Dom]
 Einfacher KNX-IP-Router
 ----
 
-== Internet Wetter ==
+=== Internet Wetter ===
 '''Beta'''
 [https://github.com/OpenKNX/OFM-InternetWeatherModule OFM-InternetWeatherModule] 
 Architektur: '''RP2040, ESP32''' 
