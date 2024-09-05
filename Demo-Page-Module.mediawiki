@@ -145,6 +145,7 @@ Erweitert KNX-Tastsensoren und Binäreingänge um weitere Funktionen.
 [https://github.com/OpenKNX/OFM-ShutterControllerModule OFM-ShutterControllerModule]
 Autor:  [https://github.com/mgeramb/ Michael Geramb]
 <br/>
+Firmware: [https://github.com/OpenKNX/OAM-ShutterController OAM-ShutterController]
 
 Automatische Jalousiensteuerung
 
