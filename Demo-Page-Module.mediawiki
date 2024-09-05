@@ -110,6 +110,23 @@ Erweitert KNX-Tastsensoren und Binäreingänge um weitere Funktionen.
 
 ----
 
+=== Jalousiensteuerung ===
+[https://github.com/OpenKNX/OFM-ShutterControllerModule/blob/v1/doc/Applikationsbeschreibung-ShutterController.md Applikationsbeschreibung]
+'''Beta'''
+[https://github.com/OpenKNX/OFM-ShutterControllerModule OFM-ShutterControllerModule]
+Autor:  [https://github.com/mgeramb/ mgeramb]
+<br/>
+
+Automatische Jalousiensteuerung
+
+* Nachbetrieb: Automatisches öffnen und schließen
+* 2 Beschattungmodus: Normale Beschattung und starke Beschattung an Hitzetagen
+* Fenster gekippt: Lüftstellung der Jalousien
+* Fenster offen: automatische Hochfahren
+* Handbedienung: erweiterte Bedienfunktionn
+
+----
+
 == Hardware abhängige Steuerungen ==
 
 === Binär Eingang ===
@@ -163,10 +180,20 @@ Funktionen:
 ...und vieles mehr
 
 ----
-<!--
-| OFM || [https://github.com/OpenKNX/OFM-SIPClientModule SIPClientModule] || Bringt ein Telefon über ein SIP Gateway zum läuten, benötigt Ethernet oder WLAN HW || X || ? || X || SIP || Beta || [https://github.com/mgeramb/ mgeramb]
-|-
-| OFM || [https://github.com/OpenKNX/OFM-ShutterControllerModule ShutterControllerModule] || Jalousiensteuerung || X || ? || X || SHC || Beta || [https://github.com/mgeramb/ mgeramb],
+=== SIP Client===
+'''Beta'''
+[https://github.com/OpenKNX/OFM-SIPClientModule OFM-SIPClientModule] 
+Architektur: '''RP2040, ESP32''' 
+Autor: [https://github.com/mgeramb/ mgeramb]
+<br/>
+
+Ruft über einen IP-Telefondienstprovider eine Telefonnummer an. 
+Es wird jedoch keine Audioverbindung hergestellt. 
+Kann zum Beispiel für Telefongesteuerte Garagentore verwendet werden.
+----
+
+
+
 
 
 |-
