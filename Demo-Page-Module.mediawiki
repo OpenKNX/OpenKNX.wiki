@@ -196,6 +196,22 @@ Autor: [https://github.com/Ing-Dom Ing-Dom]
 * Drucksensoren
 
 ----
+=== Touch Taster ===
+'''Release'''
+[https://github.com/OpenKNX/OAM-TouchRound OAM-TouchRound]
+Architektur: '''RP2040''' 
+Autor: [https://github.com/ab-tools Andreas Breitschopp]
+<br/>
+
+Funktionen:
+* Dimmen
+* Schalten
+* Türsteuerung
+
+Kompatibles Displays:
+* Seeed Studio Round Display for XIAO
+
+----
 
 === Sensormodul ===
 [https://github.com/OpenKNX/OFM-SensorModule/blob/v1/doc/Applikationsbeschreibung-Sensor.md Applikationsbeschreibung]
