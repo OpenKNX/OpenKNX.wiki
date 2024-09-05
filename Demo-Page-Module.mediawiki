@@ -311,6 +311,7 @@ Binär-Wanduhr, die Uhrzeit und Datum anzeigt.
 '''Release'''
 [https://github.com/OpenKNX/GW-UP1-IR GW-UP1-IR]
 Architektur: '''RP2040''' 
+Autor: [https://github.com/thewhobox Mike]
 <br/>
 Firmware: [https://github.com/OpenKNX/GW-UP1-IR GW-UP1-IR]
 <br/>
