@@ -87,7 +87,7 @@ Autor: [https://github.com/traxanos traxanos]
 
 Stellt Zähler bereit.
 
-=== State Engine ===
+=== Zustandsmodelle (DEAs) ===
 [https://github.com/OpenKNX/OFM-DFA/blob/beta/doc/DFA_Applikationsbeschreibung.md Applikationsbeschreibung]
 '''Alpha'''
 [https://github.com/OpenKNX/OFM-DFA OFM-DFA]
@@ -171,6 +171,17 @@ Autor: [https://github.com/Ing-Dom Ing-Dom]
 
 ----
 
+=== Sensormodul ===
+[https://github.com/OpenKNX/OFM-SensorModule/blob/v1/doc/Applikationsbeschreibung-Sensor.md Applikationsbeschreibung]
+'''Release'''
+[https://github.com/OpenKNX/OFM-SensorModule OFM-SensorModule]
+Architektur: '''???''' 
+Autor: [https://github.com/mumpf mumpf]
+<br/>
+
+I2C-Sensoren
+----
+
 == Netzwerk und Internet Dienste ==
 
 == Internet Wetter ==
@@ -219,7 +230,7 @@ Kann zum Beispiel für Telefongesteuerte Garagentore verwendet werden.
 |-
 | OFM || . || . || X || - || - || PDG || Alpha || [https://github.com/cornelius-koepp/ cornelius-koepp] 
 |-
-| OFM || [https://github.com/OpenKNX/OFM-SensorModule SensorModule] || (I2C-) Sensormodul || ? || ? || ? || SENS || Prod. || [https://github.com/mumpf mumpf]
+
 
 
 1) Keine offizielle Release verfügbar (eigenes Build ist notwendig), aber das Modul wurde bereits mit ESP32 getestet.
