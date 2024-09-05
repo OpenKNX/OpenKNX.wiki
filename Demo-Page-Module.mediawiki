@@ -97,6 +97,9 @@ Autor: [https://github.com/mgeramb/ Michael Geramb]
 [https://github.com/OpenKNX/OFM-Meter OFM-Meter]
 Architektur: '''RP2040''' 
 Autor: [https://github.com/traxanos Marco Scholl]
+<br/>
+Firmware: [https://github.com/OpenKNX/OAM-Meter OAM-Meter]
+<br/>
 
 Stellt Zähler bereit.
 
@@ -174,6 +177,8 @@ Automatische Jalousiensteuerung
 Architektur: '''RP2040'''
 Autor: [https://github.com/traxanos Marco Scholl]
 <br/>
+Firmware: [[https://github.com/OpenKNX/OFM-BinaryInput OFM-BinaryInput]
+<br/>
 
 Stellt HW-Eingänge des Microcontrollers auf dem KNX-Bus bereit.
 
@@ -213,6 +218,8 @@ Autor: [https://github.com/Ing-Dom Ing-Dom]
 [https://github.com/OpenKNX/OAM-ElectricDoorDrive OAM-ElectricDoorDrive]
 Architektur: '''RP2040''' 
 Autor: [https://github.com/ab-tools Andreas Breitschopp]
+<br/>
+Firmware: [[https://github.com/OpenKNX/OAM-ElectricDoorDrive OAM-ElectricDoorDrive]
 <br/>
 
 Aktuell wird folgender Türantrieb unterstützt:
@@ -266,6 +273,18 @@ Autor: [https://github.com/mumpf mumpf]
 I2C-Sensoren
 ----
 
+=== Enocean Gateway ===
+'''Release'''
+[https://github.com/OpenKNX/OAM-EnoceanGateway OAM-EnoceanGateway]
+Architektur: '''???''' 
+Autor: [https://github.com/mumpf mumpf]
+<br/>
+Firmware: [https://github.com/OpenKNX/OAM-EnoceanGateway OAM-EnoceanGateway]
+
+Enocean Gateway für KNX
+
+----
+
 === Modbus ===
 '''Beta'''
 [https://github.com/OpenKNX/OFM-ModbusRTU OFM-ModbusRTU]
@@ -274,7 +293,7 @@ Autoren: [https://github.com/GeminiServer Erkan Çolak] [https://github.com/Ing-
 <br/>
 
 Modubus Anbindung an den KNX-Bus
-
+----
 === GPIO ===
 '''Beta'''
 [https://github.com/OpenKNX/OFM-GPIOModule OFM-GPIOModule]
@@ -322,6 +341,7 @@ Unterstütze Lesegeräte:
 Architektur: '''RP2040, ESP32'''
 Autoren: [https://github.com/Ing-Dom Ing-Dom]
 <br/>
+Firmware: [https://github.com/OpenKNX/OAM-IP-Router OAM-IP-Router]
 
 Einfacher KNX-IP-Router
 ----
