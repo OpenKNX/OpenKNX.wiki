@@ -106,6 +106,12 @@ Stellt Zähler bereit.
 [https://github.com/OpenKNX/OFM-DFA OFM-DFA]
 Architektur: '''RP2040''' 
 Autor: [https://github.com/cornelius-koepp/ Cornelius Köpp] 
+<br/>
+Firmware: [https://github.com/OpenKNX/OAM-StateEngine OAM-StateEngine]
+<br/>
+
+Deterministischer endlicher Automat ('''D'''eterministic '''F'''inite '''A'''utomaton)
+
 
 ----
 == Virtuelle Steuerungen ==
