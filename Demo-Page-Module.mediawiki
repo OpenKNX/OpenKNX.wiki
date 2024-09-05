@@ -291,6 +291,8 @@ Enocean Gateway für KNX
 Architektur: '''???''' 
 Autoren: [https://github.com/GeminiServer Erkan Çolak] [https://github.com/Ing-Dom Ing-Dom]
 <br/>
+Firmware: [https://github.com/OpenKNX/OAM-ModbusGateway OAM-ModbusGateway]
+<br/>
 
 Modubus Anbindung an den KNX-Bus
 ----
