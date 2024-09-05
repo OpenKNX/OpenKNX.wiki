@@ -73,7 +73,11 @@ Ein virtuelle Präsenzmelder, erweitert die Funktionen von KNX-Präsensmelder un
 
 ----
 === Button ===
-'''[https://github.com/OpenKNX/OFM-VirtualButton/blob/v1/doc/Applikationsbeschreibung-Taster.md Applikationsbeschreibung]'''  '''Release''' Projektseite: '''[https://github.com/OpenKNX/OFM-VirtualButton OFM-VirtualButton]''' Architektur: '''RP2040''' Autor: [https://github.com/traxanos traxanos]<br/>
+[https://github.com/OpenKNX/OFM-VirtualButton/blob/v1/doc/Applikationsbeschreibung-Taster.md Applikationsbeschreibung]  
+'''Release''' 
+Projektseite: [https://github.com/OpenKNX/OFM-VirtualButton OFM-VirtualButton]
+Architektur: '''RP2040''' Autor: [https://github.com/traxanos traxanos]
+<br/>
 
 
 Erweitert KNX-Tastsensoren und Binäreingänge um weitere Funktionen.
@@ -88,7 +92,11 @@ Erweitert KNX-Tastsensoren und Binäreingänge um weitere Funktionen.
 == Hardware abhängige Steuerungen ==
 
 === Binär Eingang ===
-'''[https://github.com/OpenKNX/OFM-BinaryInput/blob/v1/doc/Applikationsbeschreibung-Binaereingang.md]''' '''Release''' Projektseite: [https://github.com/OpenKNX/OFM-BinaryInput OFM-BinaryInput] Autor: [https://github.com/traxanos traxanos ]
+[https://github.com/OpenKNX/OFM-BinaryInput/blob/v1/doc/Applikationsbeschreibung-Binaereingang.md Applikationsbeschreibung]
+'''Release''' 
+Projektseite: [https://github.com/OpenKNX/OFM-BinaryInput OFM-BinaryInput] 
+Autor: [https://github.com/traxanos traxanos]
+<br/>
 
 Stellt HW-Eingänge des Microcontrollers auf dem KNX-Bus bereit.
 
