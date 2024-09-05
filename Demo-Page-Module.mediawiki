@@ -250,6 +250,7 @@ KNX-MP3-Player mit integriertem Verstärker zum direkten Anschluss an einen UP-L
 Architektur: '''RP2040''' 
 Autor: [https://github.com/Ing-Dom Ing-Dom]
 <br/>
+Firmware: [https://github.com/OpenKNX/SEN-UP1-8xTH SEN-UP1-8xTH]
 
 * Digitale Temperatur
 * Luftfeuchte
