@@ -158,6 +158,13 @@ Stellt HW-Eingänge des Microcontrollers auf dem KNX-Bus bereit.
 
 ----
 
+=== LED Ansteuerung ===
+'''Development'''
+[https://github.com/OpenKNX/OFM-LedModule OFM-LedModule]
+Architektur: '''RP2040'''
+Autoren: [https://github.com/Ravenspark], [https://github.com/Ing-Dom]
+<br/>
+
 === THP Sensor Modul ===
 '''Beta'''
 [https://github.com/OpenKNX/OFM-THPSensorModule OFM-THPSensorModule] 
