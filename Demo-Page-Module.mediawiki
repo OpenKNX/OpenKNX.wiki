@@ -165,6 +165,13 @@ Architektur: '''RP2040'''
 Autoren: [https://github.com/Ravenspark], [https://github.com/Ing-Dom]
 <br/>
 
+=== Schaltaktor ===
+[https://github.com/OpenKNX/OFM-SwitchActuator/blob/main/doc/Applikationbeschreibung-Schaltaktor.md Applikationbeschreibung]
+'''Release'''
+[https://github.com/OpenKNX/OFM-SwitchActuator]
+Architektur: '''RP2040'''
+Autoren: [https://github.com/ab-tools ab-tools], [https://github.com/mumpf]
+
 === THP Sensor Modul ===
 '''Beta'''
 [https://github.com/OpenKNX/OFM-THPSensorModule OFM-THPSensorModule] 
