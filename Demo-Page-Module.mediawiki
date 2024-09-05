@@ -210,7 +210,7 @@ I2C-Sensoren
 
 === Modbus ===
 '''Beta'''
-[https://github.com/OpenKNX/OFM-ModbusRTU]
+[https://github.com/OpenKNX/OFM-ModbusRTU OFM-ModbusRTU]
 Architektur: '''???''' 
 Autoren: [https://github.com/GeminiServer GeminiServer] [https://github.com/Ing-Dom Ing-Dom]
 <br/>
@@ -238,6 +238,7 @@ Liest Stromzähler über das SML-Interface (Deutschland) aus.
 Architektur: '''RP2040, ESP32''' 
 Autoren: [https://github.com/mgeramb/ Michael Geramb], [https://github.com/cornelius-koepp/ Cornelius Köpp] 
 <br/>
+Firmware: [https://github.com/OpenKNX/OAM-InternetServices OAM-InternetServices]
 
 Liefert aktuelle und Prognose Daten von Internet Wetterdiensten auf den KNX-Bus. <br/>
 
@@ -261,7 +262,7 @@ Funktionen:
 Architektur: '''ESP32''' 
 Autor: [https://github.com/mgeramb/ Michael Geramb]
 <br/>
-Firmware: [https://github.com/OpenKNX/OAM-SmartHomeBridge]
+Firmware: [https://github.com/OpenKNX/OAM-SmartHomeBridge OAM-SmartHomeBridge]
 <br/>
 
 Ermöglicht die Steuerung von KNX Geräte über Alex und Apple Home.
@@ -274,7 +275,7 @@ Ermöglicht die Steuerung von KNX Geräte über Alex und Apple Home.
 Architektur: '''ESP32''' 
 Autor: [https://github.com/mgeramb/ Michael Geramb]
 <br/>
-Firmware: [https://github.com/OpenKNX/OAM-SmartHomeBridge]
+Firmware: [https://github.com/OpenKNX/OAM-Sonos OAM-Sonos]
 <br/>
 
 Steuerung von Sonos Smart Home Lautsprecher
@@ -291,6 +292,8 @@ Steuerung von Sonos Smart Home Lautsprecher
 Architektur: '''RP2040, ESP32''' 
 Autor: [https://github.com/mgeramb/ Michael Geramb]
 <br/>
+Firmware: [https://github.com/OpenKNX/OAM-InternetServices OAM-InternetServices]
+<br/>
 
 Ruft über einen IP-Telefondienstprovider eine Telefonnummer an. 
 Es wird jedoch keine Audioverbindung hergestellt. 
@@ -299,7 +302,7 @@ Kann zum Beispiel für Telefongesteuerte Garagentore verwendet werden.
 
 
 
-
+<!---
 
 
 
@@ -307,4 +310,6 @@ Kann zum Beispiel für Telefongesteuerte Garagentore verwendet werden.
 |-
 | OFM || . || . || X || - || - || PDG || Alpha || [https://github.com/cornelius-koepp/ Cornelius Köpp] 
 |-
+
+-->
 
