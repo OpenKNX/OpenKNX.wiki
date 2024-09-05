@@ -25,6 +25,16 @@ Basis für jede OpenKNX Application mit Ethernet oder WLAN Hardware.
 Erlaubt die Konfiguration des Netzwerkinterface bzw. der WLAN Daten.
 
 ----
+=== Dateitransfer ===
+'''Beta'''
+[https://github.com/OpenKNX/OFM-FileTransferModule OFM-FileTransferModule]
+Architektur: '''RP2040'''
+Autor: [https://github.com/thewhobox thewhobox] 
+<br/>
+
+Überträgt Dateien oder Updates über KNX (TP oder IP)
+
+----
 == Allgemeine Funktionen ==
 
 === Logiken ===
@@ -39,8 +49,8 @@ Autor: [https://github.com/mumpf mumpf]<br/>
 * Treppenlichtfunktion
 * Logik-Verknüfpungen
 * Typekonverter
-* Formelberechung
-* ..und vieles mehr
+* Formelberechnung
+...und vieles mehr
 * flexible zu Konfigurieren.
 
 Das Logikmodul ist bei fast allen Anwendungen dabei.
@@ -50,12 +60,22 @@ Das Logikmodul ist bei fast allen Anwendungen dabei.
 [https://github.com/OpenKNX/OFM-FunctionBlocks/blob/v1/doc/Applikationsbeschreibung-FunctionBlocks.md Applikationsbeschreibung]
 '''Beta''' 
 [https://github.com/OpenKNX/OFM-FunctionBlocks OFM-FunctionBlocksModul] 
-Architektur: '''RP2040, SAMD21, ESP32''' Autor: [https://github.com/mgeramb/ mgeramb]
+Architektur: '''RP2040, SAMD21, ESP32''' 
+Autor: [https://github.com/mgeramb/ mgeramb]
 <br/>
 
 * UND mit 9 Eingängen
 * ODER mit 9 Eingängen
 * Prioritätschalter Der aktive Eingang mit der höchsten Priorität sendet den konfigurierten Ganzzahlenwert auf den Ausgang
+
+----
+=== Zählermodul ===
+'''Development'''
+[https://github.com/OpenKNX/OFM-Meter OFM-Meter]
+Architektur: '''RP2040''' 
+Autor: [https://github.com/traxanos traxanos]
+
+Stellt Zähler bereit.
 
 ----
 == Virtuelle Steuerungen ==
@@ -74,9 +94,10 @@ Ein virtuelle Präsenzmelder, erweitert die Funktionen von KNX-Präsensmelder un
 ----
 === Button ===
 [https://github.com/OpenKNX/OFM-VirtualButton/blob/v1/doc/Applikationsbeschreibung-Taster.md Applikationsbeschreibung]  
-'''Release''' 
-Projektseite: [https://github.com/OpenKNX/OFM-VirtualButton OFM-VirtualButton]
-Architektur: '''RP2040''' Autor: [https://github.com/traxanos traxanos]
+'''Release'''
+[https://github.com/OpenKNX/OFM-VirtualButton OFM-VirtualButton]
+Architektur: '''RP2040''' 
+Autor: [https://github.com/traxanos traxanos]
 <br/>
 
 
@@ -93,8 +114,9 @@ Erweitert KNX-Tastsensoren und Binäreingänge um weitere Funktionen.
 
 === Binär Eingang ===
 [https://github.com/OpenKNX/OFM-BinaryInput/blob/v1/doc/Applikationsbeschreibung-Binaereingang.md Applikationsbeschreibung]
-'''Release''' 
-Projektseite: [https://github.com/OpenKNX/OFM-BinaryInput OFM-BinaryInput] 
+'''Release'''
+[https://github.com/OpenKNX/OFM-BinaryInput OFM-BinaryInput] 
+Architektur: '''RP2040'''
 Autor: [https://github.com/traxanos traxanos]
 <br/>
 
@@ -102,21 +124,51 @@ Stellt HW-Eingänge des Microcontrollers auf dem KNX-Bus bereit.
 
 ----
 
+=== THP Sensor Modul ===
+'''Beta'''
+[https://github.com/OpenKNX/OFM-THPSensorModule OFM-THPSensorModule] 
+Architektur: '''RP2040''' 
+Autor: [https://github.com/Ing-Dom Ing-Dom]
+<br/>
 
-<!---
+* Digitale Temperatur
+* Luftfeuchte
+* Drucksensoren
 
-| OFM || [https://github.com/OpenKNX/OFM-THPSensorModule THPSensorModule] || Digitale Temperatur, Luftfeuchte und Drucksensoren || X || - || ? || THP || Beta || [https://github.com/Ing-Dom Ing-Dom]
-|-
-| OFM || [https://github.com/OpenKNX/OFM-FileTransferModule FileTransferModule] || Überträgt Dateien oder Updates über KNX (TP oder IP) || X || - || - || N/A || Beta || [https://github.com/thewhobox thewhobox] 
+----
 
+== Netzwerk und Internet Dienste ==
 
-| OFM || [https://github.com/OpenKNX/OFM-Meter Meter] || Zählermodul || X || ? || ? || MTR || DEV. || [https://github.com/traxanos traxanos]
-|-
-| OFM || [https://github.com/OpenKNX/OFM-InternetWeatherModule InternetWeatherModule] || Ruft Wetterdaten aus dem Internet ab, benötigt Ethernet oder WLAN HW || X || ? || X || IW || Beta || [https://github.com/mgeramb/ mgeramb]
-|-
+== Internet Wetter ==
+'''Beta'''
+[https://github.com/OpenKNX/OFM-InternetWeatherModule OFM-InternetWeatherModule] 
+Architektur: '''RP2040, ESP32''' 
+Autoren: [https://github.com/mgeramb/ mgeramb], [https://github.com/cornelius-koepp/ cornelius-koepp] 
+<br/>
+
+Liefert aktuelle und Prognose Daten von Internet Wetterdiensten auf den KNX-Bus. <br/>
+
+Wetterdienste:
+* OpenWeatherMap
+* OpenMeteo
+
+Funktionen:
+* Aktuelles Wetter
+* Stunden und Tagesprognose
+* Temperatur
+* Wind
+* Bewölkung
+* Regen
+* Schnee
+...und vieles mehr
+
+----
+<!--
 | OFM || [https://github.com/OpenKNX/OFM-SIPClientModule SIPClientModule] || Bringt ein Telefon über ein SIP Gateway zum läuten, benötigt Ethernet oder WLAN HW || X || ? || X || SIP || Beta || [https://github.com/mgeramb/ mgeramb]
 |-
-| OFM || [https://github.com/OpenKNX/OFM-ShutterControllerModule ShutterControllerModule] || Jalousiensteuerung || X || ? || X || SHC || Beta || [https://github.com/mgeramb/ mgeramb]
+| OFM || [https://github.com/OpenKNX/OFM-ShutterControllerModule ShutterControllerModule] || Jalousiensteuerung || X || ? || X || SHC || Beta || [https://github.com/mgeramb/ mgeramb],
+
+
 |-
 
 |-
