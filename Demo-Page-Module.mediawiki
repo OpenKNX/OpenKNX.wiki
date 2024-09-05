@@ -45,6 +45,18 @@ Autor: [https://github.com/thewhobox thewhobox]
 Überträgt Dateien oder Updates über KNX (TP oder IP)
 
 ----
+
+=== USB Laufwerk ===
+'''Release'''
+[https://github.com/OpenKNX/OFM-UsbExchange]
+Architektur: '''RP2040'''
+Autor: [https://github.com/traxanos traxanos]
+<br/>
+
+Dieses Modul stellt ein virtuelles Laufwerk bereit, ähnlich einem USB-Stick, über welches Dateien auf den internen Speicher übertragen und auch (eingeschränkt) Dateien bereitgestellt werden können.
+
+---- 
+
 == Allgemeine Funktionen ==
 
 === Logiken ===
