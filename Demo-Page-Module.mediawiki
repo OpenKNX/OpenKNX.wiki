@@ -1,0 +1,109 @@
+= OpenKNX Modules =
+
+[[Application-Overview|OpenKNX Applications]] sind modular aufgebaut.
+
+== Basisfunktionen ==
+
+=== Common === 
+'''[https://github.com/OpenKNX/OGM-Common/blob/v1/doc/Applikationsbeschreibung-Common.md Applikationsbeschreibung]''' '''Release''' Projektseite: '''[https://github.com/OpenKNX/OGM-Common OGM-Common]''' Architektur: '''RP2040, SAMD21, ESP32'''<br/>  
+
+Basis für jede OpenKNX Application. 
+Stellt Funktionen für Uhrzeit und Gerätestandort-Daten bereit.
+
+----
+=== Network === 
+'''Beta''' Projektseite: '''[https://github.com/OpenKNX/OFM-Network OGM-Network]''' Architektur: '''RP2040, SAMD21, ESP32'''<br/>
+
+Basis für jede OpenKNX Application mit Ethernet oder WLAN Hardware.
+Erlaubt die Konfiguration des Netzwerkinterface bzw. der WLAN Daten.
+
+----
+== Allgemeine Funktionen ==
+
+=== Logiken ===
+'''[https://github.com/OpenKNX/OFM-LogicModule/blob/v1/doc/Applikationsbeschreibung-Logik.md Applikationsbeschreibung]''' '''Release''' Projektseite:  [https://github.com/OpenKNX/OFM-LogicModule LogicModule] Architektur: '''RP2040, SAMD21, ESP32''' Autor: [https://github.com/mumpf mumpf]<br/>
+
+* Zeitschaltuhr
+* Sonnenauf- und Untergangssteuerung
+* Treppenlichtfunktion
+* Logik-Verknüfpungen
+* Typekonverter
+* Formelberechung
+* ..und vieles mehr
+* flexible zu Konfigurieren.
+
+Das Logikmodul ist bei fast allen Anwendungen dabei.
+
+----
+=== Funktionsblöcke ===
+'''[https://github.com/OpenKNX/OFM-FunctionBlocks/blob/v1/doc/Applikationsbeschreibung-FunctionBlocks.md Applikationsbeschreibung]''' '''Beta''' Projektseite: '''[https://github.com/OpenKNX/OFM-FunctionBlocks OFM-FunctionBlocksModul]''' Architektur: '''RP2040, SAMD21, ESP32''' Autor: [https://github.com/mgeramb/ mgeramb]
+
+* UND mit 9 Eingängen
+* ODER mit 9 Eingängen
+* Prioritätschalter Der aktive Eingang mit der höchsten Priorität sendet den konfigurierten Ganzzahlenwert auf den Ausgang
+
+----
+== Virtuelle Steuerungen ==
+
+=== Präsensmelder ===
+'''[https://github.com/OpenKNX/OFM-PresenceModule/blob/v1/doc/Applikationbeschreibung-Praesenz.md Applikationbeschreibung]''' '''Release''' Projektseite: '''[https://github.com/OpenKNX/OFM-PresenceModule OFM-PresenceModule]''' Architektur: '''RP2040, SAMD21, ESP32''' Autor: [https://github.com/mumpf mumpf]
+
+Ein virtuelle Präsenzmelder, erweitert die Funktionen von KNX-Präsensmelder und weitere Funktionen. 
+Bietet 4 Konfigurationssets pro Kanals.
+
+----
+=== Button ===
+'''[https://github.com/OpenKNX/OFM-VirtualButton/blob/v1/doc/Applikationsbeschreibung-Taster.md Applikationsbeschreibung]'''  '''Release''' Projektseite: '''[https://github.com/OpenKNX/OFM-VirtualButton OFM-VirtualButton]''' Architektur: '''RP2040''' Autor: [https://github.com/traxanos traxanos]<br/>
+
+
+Erweitert KNX-Tastsensoren und Binäreingänge um weitere Funktionen.
+
+* Einfachklick
+* Dopplelklick
+* 2-Fach-Klick
+* Extra langer Klick
+
+----
+
+== Hardware abhängige Steuerungen ==
+
+=== Binär Eingang ===
+'''[https://github.com/OpenKNX/OFM-BinaryInput/blob/v1/doc/Applikationsbeschreibung-Binaereingang.md]''' '''Release''' Projektseite: [https://github.com/OpenKNX/OFM-BinaryInput OFM-BinaryInput] Autor: [https://github.com/traxanos traxanos ]
+
+Stellt HW-Eingänge des Microcontrollers auf dem KNX-Bus bereit.
+
+
+
+| OFM || [https://github.com/OpenKNX/OFM-THPSensorModule THPSensorModule] || Digitale Temperatur, Luftfeuchte und Drucksensoren || X || - || ? || THP || Beta || [https://github.com/Ing-Dom Ing-Dom]
+|-
+| OFM || [https://github.com/OpenKNX/OFM-FileTransferModule FileTransferModule] || Überträgt Dateien oder Updates über KNX (TP oder IP) || X || - || - || N/A || Beta || [https://github.com/thewhobox thewhobox] 
+
+
+| OFM || [https://github.com/OpenKNX/OFM-Meter Meter] || Zählermodul || X || ? || ? || MTR || DEV. || [https://github.com/traxanos traxanos]
+|-
+| OFM || [https://github.com/OpenKNX/OFM-InternetWeatherModule InternetWeatherModule] || Ruft Wetterdaten aus dem Internet ab, benötigt Ethernet oder WLAN HW || X || ? || X || IW || Beta || [https://github.com/mgeramb/ mgeramb]
+|-
+| OFM || [https://github.com/OpenKNX/OFM-SIPClientModule SIPClientModule] || Bringt ein Telefon über ein SIP Gateway zum läuten, benötigt Ethernet oder WLAN HW || X || ? || X || SIP || Beta || [https://github.com/mgeramb/ mgeramb]
+|-
+| OFM || [https://github.com/OpenKNX/OFM-ShutterControllerModule ShutterControllerModule] || Jalousiensteuerung || X || ? || X || SHC || Beta || [https://github.com/mgeramb/ mgeramb]
+|-
+
+|-
+| OFM || [https://github.com/OpenKNX/OFM-ConfigTransfer ConfigTransfer] || Universeller Konfigurationstransfer für OpenKNX-Module || X || X || X || UCT || Prod. || [https://github.com/cornelius-koepp/ cornelius-koepp] 
+|-
+| OFM || . || . || X || ? || ? || DFA || Alpha || [https://github.com/cornelius-koepp/ cornelius-koepp] 
+|-
+| OFM || . || . || X || ? || ? || GEN || Alpha || [https://github.com/cornelius-koepp/ cornelius-koepp] 
+|-
+| OFM || . || . || X || - || - || PDG || Alpha || [https://github.com/cornelius-koepp/ cornelius-koepp] 
+|-
+| OFM || [https://github.com/OpenKNX/OFM-SensorModule SensorModule] || (I2C-) Sensormodul || ? || ? || ? || SENS || Prod. || [https://github.com/mumpf mumpf]
+
+
+1) Keine offizielle Release verfügbar (eigenes Build ist notwendig), aber das Modul wurde bereits mit ESP32 getestet.
+
+=== FunctionProperties ===
+
+Infos über [[FunctionProperties]].
+
+Und welches Modul welche PropertyId verwendet.
