@@ -116,6 +116,7 @@ Autor: [https://github.com/cornelius-koepp/ Cornelius Köpp]
 [https://github.com/OpenKNX/OFM-PresenceModule OFM-PresenceModule]
 Architektur: '''RP2040, SAMD21, ESP32''' Autor: [https://github.com/mumpf mumpf]
 <br/>
+Firmware: [https://github.com/OpenKNX/OAM-PresenceModule OAM-PresenceModule]
 
 Ein virtuelle Präsenzmelder, erweitert die Funktionen von KNX-Präsensmelder und weitere Funktionen. 
 
