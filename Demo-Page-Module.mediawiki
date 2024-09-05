@@ -196,6 +196,17 @@ Autor: [https://github.com/mumpf mumpf]
 I2C-Sensoren
 ----
 
+=== Modbus ===
+'''Beta'''
+[https://github.com/OpenKNX/OFM-ModbusRTU]
+Architektur: '''???''' 
+Autoren: [https://github.com/GeminiServer GeminiServer] [https://github.com/Ing-Dom]
+<br/>
+
+Modubus Anbindung an den KNX-Bus
+
+----
+
 == Netzwerk und Internet Dienste ==
 
 == Internet Wetter ==
