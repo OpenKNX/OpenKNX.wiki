@@ -182,7 +182,7 @@ Autoren: [https://github.com/Ravenspark Simon Gerber], [https://github.com/Ing-D
 '''Release'''
 [https://github.com/OpenKNX/OFM-SwitchActuator OFM-SwitchActuator]
 Architektur: '''RP2040'''
-Autoren: [https://github.com/ab-tools ab-tools], [https://github.com/mumpf mumpf]
+Autoren: [https://github.com/ab-tools Andreas Breitschopp], [https://github.com/mumpf mumpf]
 
 === THP Sensor Modul ===
 '''Beta'''
