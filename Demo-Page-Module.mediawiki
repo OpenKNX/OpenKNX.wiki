@@ -214,11 +214,26 @@ Funktionen:
 * Schnee
 ...und vieles mehr
 
+=== Smart Home Bridge ===
+'''Beta'''
+[https://github.com/OpenKNX/OFM-SmartHomeBridge OFM-SmartHomeBridge]
+Architektur: '''ESP32''' 
+Autor: [https://github.com/mgeramb/ mgeramb]
+<br/>
+Firmware: [https://github.com/OpenKNX/OAM-SmartHomeBridge]
+<br/>
+
+Ermöglicht die Steuerung von KNX Geräte über Alex und Apple Home.
+
+----
+
 === Sonos ===
 '''Alpha'''
 [https://github.com/OpenKNX/OFM-Sonos OFM-Sonos]
 Architektur: '''ESP32''' 
 Autor: [https://github.com/mgeramb/ mgeramb]
+<br/>
+Firmware: [https://github.com/OpenKNX/OAM-SmartHomeBridge]
 <br/>
 
 Steuerung von Sonos Smart Home Lautsprecher
