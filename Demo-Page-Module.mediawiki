@@ -242,6 +242,20 @@ Liest Stromzähler über das SML-Interface (Deutschland) aus.
 
 ----
 
+=== Fingerabdruckleser ===
+'''Release'''
+[https://github.com/OpenKNX/OAM-Fingerprint OAM-Fingerprint]
+Architektur: '''RP2040''' 
+Autor: [https://github.com/ab-tools Andreas Breitschopp]
+<br/>
+
+Liest Fingerabdrücke und ermöglich damit die Steuerung von KNX Geräten.
+Unterstütze Lesegeräte:
+
+* R503 (Speicherkapazität: 200 Finger)
+* R503S (Speicherkapazität: 150 Finger)
+* R503Pro (Speicherkapazität: 1500 Finger)
+
 == Netzwerk und Internet Dienste ==
 
 == Internet Wetter ==
