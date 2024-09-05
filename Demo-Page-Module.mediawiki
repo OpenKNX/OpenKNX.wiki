@@ -264,15 +264,17 @@ Autor: [https://github.com/ab-tools Andreas Breitschopp]
 Binär-Wanduhr, die Uhrzeit und Datum anzeigt.
 ----
 
-=== Sensormodul ===
+=== 1-Wire-Sensormodul ===
 [https://github.com/OpenKNX/OFM-SensorModule/blob/v1/doc/Applikationsbeschreibung-Sensor.md Applikationsbeschreibung]
 '''Release'''
 [https://github.com/OpenKNX/OFM-SensorModule OFM-SensorModule]
 Architektur: '''???''' 
 Autor: [https://github.com/mumpf mumpf]
 <br/>
+[https://github.com/OpenKNX/OAM-OneWireModule]
+<br/>
 
-I2C-Sensoren
+1-Wire-Sensoren
 ----
 
 === Enocean Gateway ===
