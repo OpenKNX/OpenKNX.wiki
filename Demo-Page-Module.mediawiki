@@ -195,6 +195,31 @@ Autoren: [https://github.com/Ravenspark Simon Gerber], [https://github.com/Ing-D
 Firmeware: [https://github.com/OpenKNX/LED-UP1-4x24V LED-UP1-4x24V]
 <br/>
 
+----
+=== Dali Gatway ===
+'''Release'''
+[https://github.com/OpenKNX/GW-REG1-Dali GW-REG1-Dali]
+Architektur: '''RP2040'''
+Autor: [https://github.com/thewhobox Mike], [https://github.com/Ing-Dom Ing-Dom]
+<br/>
+Firmware: [https://github.com/OpenKNX/GW-REG1-Dali GW-REG1-Dali]
+<br/>
+
+KNX Dali GW. 
+Unterstütze Geräte:
+
+* DT0	Leuchtstofflampe
+* DT1	Notbeleuchtung	
+* DT2	Entladungslampen
+* DT3	NV-Halogenlampen
+* DT4	Glühlampen
+* DT5	0-10V Netzteil	
+* DT6	LED
+* DT7	Schaltrelais	
+* DT8	Farb/Temperatur LED	
+
+----
+
 === Schaltaktor ===
 [https://github.com/OpenKNX/OFM-SwitchActuator/blob/main/doc/Applikationbeschreibung-Schaltaktor.md Applikationbeschreibung]
 '''Release'''
