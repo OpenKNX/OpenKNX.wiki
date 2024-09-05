@@ -180,7 +180,7 @@ Autoren: [https://github.com/Ravenspark Simon Gerber], [https://github.com/Ing-D
 === Schaltaktor ===
 [https://github.com/OpenKNX/OFM-SwitchActuator/blob/main/doc/Applikationbeschreibung-Schaltaktor.md Applikationbeschreibung]
 '''Release'''
-[https://github.com/OpenKNX/OFM-SwitchActuator]
+[https://github.com/OpenKNX/OFM-SwitchActuator OFM-SwitchActuator]
 Architektur: '''RP2040'''
 Autoren: [https://github.com/ab-tools ab-tools], [https://github.com/mumpf mumpf]
 
