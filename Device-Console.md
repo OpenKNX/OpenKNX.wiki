@@ -1,8 +1,24 @@
-Most OpenKNX Devices have a Device Console which can be accessed over USB and a serial console program like putty.
+## Einleitung
 
-Be carefull: Don't connect a device to USB and KNX simultaniously !
+Die meisten OpenKNX Applications haben eine sogenannte "Device Console" mit der über die USB Verbindung zum PC und einem Konsolenprogramm wie zB. Putty wichtige Infos abgerufen werden können.
 
-Your serial console should be configured to use LF or CR+LF as new line indication. CR will not work.
+_ToDo: hier ein Screenshot einfügen mit der Startup Ausgabe_
+
+**Vorsicht:**
+
+Grundsätzlich sollte ein OpenKNX Device niemals mit USB und KNX-TP gleichzeitig verbunden werden - denn das Massepotential von KNX muss vom "normalen" Erdpotential isoliert bleiben.
+
+**Lösung:**
+1. Verwendung eines USB-Isolators (gibts für <10€ bei ebay / Aliexpress, suche nach "USB Isolator Adum3160")
+2. Verwendung eines Laptops im Batteriebetrieb, also ohne Verwendung eines 230V Steckernetzteils.
+
+Das Terminalprogramm muss für `LF` oder `CR+LF` als Zeilenumbruch konfiguriert werden. `CR` funktioniert nicht.
+
+## Verwendung
+
+Die Device-Console ist ein interaktives Konsolenprogramm mit Ein- und Ausgaben. Die verfügbaren Befehle können mit der Eingabe von `h` gefolgt von `Enter` angezeigt werden.
+
+_ToDo: hier ein Screenshot einfügen mit Ausgabe von h_
 
 ## Settings for putty
 
