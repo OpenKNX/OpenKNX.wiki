@@ -14,7 +14,8 @@ Ein OpenKNX Device ist eine komplette Hardware die eine OpenKNX Application ausf
 | [[SEN-UP1-8xTH]]
 | Public Beta
 | [[OpenKNX-UP1|UP1]]
-| [[SEN-UP1-8xTH]]
+| [[SEN-UP1-8xTH]]‎ <br />
+[https://github.com/OpenKNX/OAM-SensorModule SensorModule] (>= 3.2.11)
 | [[Bezugsquelle-Ing-Dom|Ing-Dom]]
 |-
 | colspan="5" |KNX-TP1 Unterputz-Sensormodul mit 8 herausgeführten I2C-Kanälen, 3.3V und GND. Technisch sind 16 ESD-geschützte GPIOs mit optionalen PullUps auf den externen Klemmen verfügbar.
@@ -28,13 +29,15 @@ Ein OpenKNX Device ist eine komplette Hardware die eine OpenKNX Application ausf
 |-
 | rowspan="2" | [[media/devices/REG1-Base-V1.thumb.jpg]]
 | [[REG1-Base]]
-| Public Beta
+| Stable
 | [[OpenKNX-REG1|REG1]]
 | [https://github.com/OpenKNX/OAM-LogicModule LogicModule] (>= 3.1.3) ‎<br />
-[https://github.com/OpenKNX/OAM-PresenceModule PresenceModule ] (>= 3.1.0)
+[https://github.com/OpenKNX/OAM-PresenceModule PresenceModule ] (>= 3.1.0) ‎<br />
+[https://github.com/OpenKNX/OAM-Meter MeterModule] (planned)
 | [[Bezugsquelle-Ing-Dom|Ing-Dom]]
 |-
-| colspan="5" |KNX-TP1 Reiheneinbaugerät für 35mm Hutschiene. Mit herausgeführtem I2C/UART-Kanal, 3.3V und GND. Ideale Basis für Applikationen mit keinem oder wenig IO-Bedarf.
+| colspan="5" |KNX-TP1 Reiheneinbaugerät für 35mm Hutschiene. Ideale Basis für Applikationen mit keinem oder wenig IO-Bedarf. ‎<br />
+1x 4Pin Sensoranschluss UART/I2C incl. 3.3V Versorgung auf steckbarer 3.5mm Schraubklemme
 |-
 | rowspan="2" | [[media/devices/REG1-Base-IP.thumb.jpg]]
 | [[REG1-Base-IP]]
@@ -57,12 +60,36 @@ Ein OpenKNX Device ist eine komplette Hardware die eine OpenKNX Application ausf
 |-
 | rowspan="2" | [[media/devices/REG1-Dali.thumb.jpg]]
 | [[REG1-Dali]]
-| Closed Beta
+| Public Beta
 | [[OpenKNX-REG1|REG1]]
 | [https://github.com/OpenKNX/GW-REG1-Dali GW-REG1-Dali]
 | [[Bezugsquelle-Ing-Dom|Ing-Dom]]
 |-
 | colspan="5" |KNX-TP Reiheneinbaugerät für 35mm Hutschiene und REG1-App-Dali Erweiterung für den Einsatz als KNX / Dali Gateway.
+|-
+| rowspan="2" | [[media/devices/REG1-SEN-Multi.thumb.jpg]]
+| [[REG1-SEN-Multi]]
+| Closed Beta
+| [[OpenKNX-REG1|REG1]]
+| [https://github.com/OpenKNX/OAM-THPSensorModule THPSensorModule] (planned) <br />
+[https://github.com/OpenKNX/OAM-Meter MeterModule] (planned)
+| [[Bezugsquelle-Ing-Dom|Ing-Dom]]
+|-
+| colspan="5" |KNX-TP Reiheneinbaugerät für 35mm Hutschiene und Multi-Sensor Erweiterungsplatine.<br />
+1x 4Pin Sensoranschluss UART/I2C incl. 3.3V Versorgung auf steckbarer 3.5mm Schraubklemme<br />
+2x 4Pin Sensoranschluss UART/I2C incl. 3.3V Versorgung RJ10/RJ22<br />
+3x galvanisch getrennte Binäreingänge für potentialfreie Kontakte (S0, Taster, Magnetkontakte etc..) auf steckbarer 3.5mm Schraubklemme
+|-
+| rowspan="2" | [[media/devices/REG1-SA-4xSELV.thumb.jpg]]
+| [[REG1-SA-4xSELV]]
+| Closed Beta
+| [[OpenKNX-REG1|REG1]]
+| [https://github.com/OpenKNX/OAM-SwitchActuator SwitchActuator ] (planned)
+| [[Bezugsquelle-Ing-Dom|Ing-Dom]]
+|-
+| colspan="5" |KNX-TP Reiheneinbaugerät für 35mm Hutschiene und Schaltaktor-Erweiterungsplatine.<br />
+1x 4Pin Sensoranschluss UART/I2C incl. 3.3V Versorgung auf steckbarer 3.5mm Schraubklemme<br />
+4x bistabile Wechsler-Relais (NC, NO, COM) für SELV-Stromkreise (2A bis 30VDC, 1A bis 50VAC) auf steckbarer 3.5mm Schraubklemme<br />
 |}
 
 === SMART-MF Geräte ===
