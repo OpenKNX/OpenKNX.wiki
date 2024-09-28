@@ -129,5 +129,9 @@ Ausgenommen davon sind das FileTransferModule, sowie das Dali-GW.
 | OFM-Network
 | Kommandos für das Netzwerkmodul
 
+|-
+| 6
+| OFM-PresenceModule
+| Kommandos für den VPM
 
 |}
