@@ -10,6 +10,6 @@ Werden keine Projekte gelistet, bitte einmal darunter auf die Schaltfläche `Akt
 
 Wurde ein Projekt sowie ein Release ausgewählt, klickt man auf `Herunterladen`.
 
-Danach landet das ausgewählte Release auf der rechten Seite und man kann mit dem Pfeil ganz rechts die in dem Release enthaltenen Firmware-Varianten anzeigen lassen. Dort wähl man nun die entsprechende Hardware, die man flashen möchte aus.
+Danach landet das ausgewählte Release auf der rechten Seite und man kann mit dem Pfeil ganz rechts die in dem Release enthaltenen Firmware-Varianten anzeigen lassen. Dort wählt man nun die entsprechende Hardware, die man flashen möchte, aus.
 
-Daraufhin hat man unten links die Möglichkeit eine passende KnxProd dazu zu erstellen sowie die Firmware auf eine per USB angeschlossene Hardware aufzuspielen.
+Daraufhin hat man unten links die Möglichkeit eine passende KnxProd zu erstellen sowie die Firmware auf eine per USB angeschlossene Hardware aufzuspielen.
