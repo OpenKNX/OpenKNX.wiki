@@ -1,11 +1,11 @@
-Die neueste Version der OpenKNX Toolbox gibt es hier:
+Die neueste Version unserer OpenKNX Toolbox gibt es hier:
 https://github.com/OpenKNX/OpenKNX.Toolbox/releases
 
 Dort die `OpenKNX.Toolbox.Binaries.zip` herunterladen und die darin enthaltene `OpenKNX.Toolbox.exe` ausführen.
 
 [[media/OpenKNX-Toolbox.png]]
 
-Hier kann oben links zunächst ein Projekt und danach ein Release dieses Projektes ausgewählt werden.
+In der Toolbox kann oben links zunächst ein Projekt und danach ein Release dieses Projektes ausgewählt werden.
 Werden keine Projekte gelistet, bitte einmal darunter auf die Schaltfläche `Aktualisieren` klicken, wodurch die Projekt- und Releaseliste geladen wird.
 
 Wurde ein Projekt sowie ein Release ausgewählt, klickt man auf `Herunterladen`.
