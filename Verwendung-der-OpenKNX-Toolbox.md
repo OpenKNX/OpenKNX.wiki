@@ -6,7 +6,7 @@ Dort die `OpenKNX.Toolbox.Binaries.zip` herunterladen und die darin enthaltene `
 [[media/OpenKNX-Toolbox.png]]
 
 In der Toolbox kann oben links zunächst ein Projekt und danach ein Release dieses Projektes ausgewählt werden.
-Werden keine Projekte gelistet, bitte einmal darunter auf die Schaltfläche `Aktualisieren` klicken, wodurch die Projekt- und Releaseliste geladen wird.
+Werden keine Projekte gelistet, bitte einmal darunter auf die Schaltfläche `Aktualisieren` klicken, wodurch die Projekt- und Releaseliste geladen wird. Je nach Auswahl des entsprechenden Kontrollkästchen werden auch Pre-Releases angezeigt.
 
 Wurde ein Projekt sowie ein Release ausgewählt, klickt man auf `Herunterladen`.
 
