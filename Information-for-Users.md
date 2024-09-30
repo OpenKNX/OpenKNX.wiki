@@ -1,7 +1,12 @@
-## Quick Start Guide
+## Quick Start Guide (Deutsch)
 
-1. Suche dir ein passenden OpenKNX Gerät aus: [[Device Overview]] und baue es auf bzw. bestelle einen fertigen Bausatz.
+1. Suche dir ein passenden OpenKNX Gerät aus: [[Device Overview]] und baue es auf oder bestelle einen Bausatz.
 2. Lade und verwendet unsere [OpenKNX Toolbox](https://github.com/OpenKNX/OpenKNX/wiki/Verwendung-der-OpenKNX-Toolbox), um eine KnxProd bei dir lokal zu bauen sowie die Firmware auf das Gerät zu flashen.
+
+## Quick Start Guide (English)
+
+1. Search for a suitable OpenKNX device: [[Device Overview]] and assemble it or order a construction kit.
+2. Download and use our [OpenKNX Toolbox](https://github.com/OpenKNX/OpenKNX/wiki/Usage-of-OpenKNX-Toolbox) to locally build a KnxProd as well as flash the firmware to the device.
 
 ## Reference
 
