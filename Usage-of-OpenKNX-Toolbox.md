@@ -6,7 +6,7 @@ There you can download `OpenKNX.Toolbox.Binaries.zip` and execute the contained 
 [[media/OpenKNX-Toolbox.png]]
 
 In the Toolbox you select on the top left a project first and afterwards a release of that project.
-In case there are no projects listed, please click one time on the button `Aktualisieren` which will update the project and release list.
+In case there are no projects listed, please click one time on the button `Aktualisieren` which will update the project and release list. Depending on the selection of the corresponding checkbox also pre-releases as displayed.
 
 After a project and release has been selected, click on `Herunterladen` and the release is being downloaded.
 
