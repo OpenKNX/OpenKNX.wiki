@@ -1,11 +1,18 @@
-= OpenKNX Modules =
+
 
 [[Application-Overview|OpenKNX Applications]] sind modular aufgebaut.
 
+= Hardwareabhängig =
+ 
+== Aktoren ==
+== Sensoren ==
+== Gateways ==
+== Spezial-Hardware ==
 
-== Allgemeine Funktionen ==
 
-=== Logiken ===
+= Allgemeine Funktionen =
+
+== Logiken ==
 [https://github.com/OpenKNX/OFM-LogicModule/blob/v1/doc/Applikationsbeschreibung-Logik.md Applikationsbeschreibung] 
 '''Release''' [https://github.com/OpenKNX/OFM-LogicModule LogicModule] 
 Architektur: '''RP2040, SAMD21, ESP32''' 
@@ -65,17 +72,17 @@ Deterministischer endlicher Automat ('''D'''eterministic '''F'''inite '''A'''uto
 ----
 == Virtuelle Steuerungen ==
 
-=== Präsensmelder ===
-[https://github.com/OpenKNX/OFM-PresenceModule/blob/v1/doc/Applikationbeschreibung-Praesenz.md Applikationbeschreibung]
-'''Release'''
-[https://github.com/OpenKNX/OFM-PresenceModule OFM-PresenceModule]
-Architektur: '''RP2040, SAMD21, ESP32''' Autor: [https://github.com/mumpf mumpf]
-<br/>
-Firmware: [https://github.com/OpenKNX/OAM-PresenceModule OAM-PresenceModule]
+=== Präsensmelder [Beta] ===
 
 Ein virtuelle Präsenzmelder, erweitert die Funktionen von KNX-Präsensmelder und weitere Funktionen. 
 
 * Bietet 4 Konfigurationssets pro Kanals.
+
+[https://github.com/OpenKNX/OFM-PresenceModule/blob/v1/doc/Applikationbeschreibung-Praesenz.md Applikationbeschreibung]
+
+Repo: [https://github.com/OpenKNX/OFM-PresenceModule OFM-PresenceModule]
+
+Release: [https://github.com/OpenKNX/OAM-PresenceModule/releases OAM-PresenceModule]
 
 ----
 === Button ===
