@@ -2,60 +2,6 @@
 
 [[Application-Overview|OpenKNX Applications]] sind modular aufgebaut.
 
-== Basisfunktionen ==
-
-=== Common === 
-[https://github.com/OpenKNX/OGM-Common/blob/v1/doc/Applikationsbeschreibung-Common.md Applikationsbeschreibung] 
-'''Release''' 
-[https://github.com/OpenKNX/OGM-Common OGM-Common] 
-Architektur: '''RP2040, SAMD21, ESP32'''
-<br/>  
-
-Basis für jede OpenKNX Application. 
-Stellt Funktionen für Uhrzeit und Gerätestandort-Daten bereit.
-
-=== Konfigurationstransfer ===
-[https://github.com/OpenKNX/OFM-ConfigTransfer/blob/v1/doc/Applikationsbeschreibung-ConfigTransfer.md Applikationsbeschreibung]
-'''Release'''
-[https://github.com/OpenKNX/OFM-ConfigTransfer OFM-ConfigTransfer]
-Architektur: '''RP2040, SAMD21, ESP32'''
-Autor: [https://github.com/cornelius-koepp/ Cornelius Köpp] 
-<br/>  
-
-Ermöglich die Übertragung der ETS-Konfiguration zwischen unterschiedlichen Geräten.
-
-----
-=== Network === 
-'''Beta''' 
-[https://github.com/OpenKNX/OFM-Network OGM-Network] 
-Architektur: '''RP2040, SAMD21, ESP32'''
-<br/>
-
-Basis für jede OpenKNX Application mit Ethernet oder WLAN Hardware.
-Erlaubt die Konfiguration des Netzwerkinterface bzw. der WLAN Daten.
-
-----
-=== Dateitransfer ===
-'''Beta'''
-[https://github.com/OpenKNX/OFM-FileTransferModule OFM-FileTransferModule]
-Architektur: '''RP2040'''
-Autor: [https://github.com/thewhobox Mike] 
-<br/>
-
-Überträgt Dateien oder Updates über KNX (TP oder IP)
-
-----
-
-=== USB Laufwerk ===
-'''Release'''
-[https://github.com/OpenKNX/OFM-UsbExchange OFM-UsbExchange]
-Architektur: '''RP2040'''
-Autor: [https://github.com/traxanos Marco Scholl]
-<br/>
-
-Dieses Modul stellt ein virtuelles Laufwerk bereit, ähnlich einem USB-Stick, über welches Dateien auf den internen Speicher übertragen und auch (eingeschränkt) Dateien bereitgestellt werden können.
-
----- 
 
 == Allgemeine Funktionen ==
 
@@ -488,6 +434,60 @@ Es wird jedoch keine Audioverbindung hergestellt.
 Kann zum Beispiel für Telefongesteuerte Garagentore verwendet werden.
 ----
 
+== Basisfunktionen ==
+
+=== Common === 
+[https://github.com/OpenKNX/OGM-Common/blob/v1/doc/Applikationsbeschreibung-Common.md Applikationsbeschreibung] 
+'''Release''' 
+[https://github.com/OpenKNX/OGM-Common OGM-Common] 
+Architektur: '''RP2040, SAMD21, ESP32'''
+<br/>  
+
+Basis für jede OpenKNX Application. 
+Stellt Funktionen für Uhrzeit und Gerätestandort-Daten bereit.
+
+=== Konfigurationstransfer ===
+[https://github.com/OpenKNX/OFM-ConfigTransfer/blob/v1/doc/Applikationsbeschreibung-ConfigTransfer.md Applikationsbeschreibung]
+'''Release'''
+[https://github.com/OpenKNX/OFM-ConfigTransfer OFM-ConfigTransfer]
+Architektur: '''RP2040, SAMD21, ESP32'''
+Autor: [https://github.com/cornelius-koepp/ Cornelius Köpp] 
+<br/>  
+
+Ermöglich die Übertragung der ETS-Konfiguration zwischen unterschiedlichen Geräten.
+
+----
+=== Network === 
+'''Beta''' 
+[https://github.com/OpenKNX/OFM-Network OGM-Network] 
+Architektur: '''RP2040, SAMD21, ESP32'''
+<br/>
+
+Basis für jede OpenKNX Application mit Ethernet oder WLAN Hardware.
+Erlaubt die Konfiguration des Netzwerkinterface bzw. der WLAN Daten.
+
+----
+=== Dateitransfer ===
+'''Beta'''
+[https://github.com/OpenKNX/OFM-FileTransferModule OFM-FileTransferModule]
+Architektur: '''RP2040'''
+Autor: [https://github.com/thewhobox Mike] 
+<br/>
+
+Überträgt Dateien oder Updates über KNX (TP oder IP)
+
+----
+
+=== USB Laufwerk ===
+'''Release'''
+[https://github.com/OpenKNX/OFM-UsbExchange OFM-UsbExchange]
+Architektur: '''RP2040'''
+Autor: [https://github.com/traxanos Marco Scholl]
+<br/>
+
+Dieses Modul stellt ein virtuelles Laufwerk bereit, ähnlich einem USB-Stick, über welches Dateien auf den internen Speicher übertragen und auch (eingeschränkt) Dateien bereitgestellt werden können.
+
+---- 
 
 
 <!---
