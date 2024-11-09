@@ -23,7 +23,7 @@
 
 == Usage ==
 
-The PiPico BCU COnnector is meant for rapid building of KNX devices with no or very little external circuitry. You can solder wire terminals directly to the GPIOs and connect some sensor.
+The PiPico BCU Connector is meant for rapid building of KNX devices with no or very little external circuitry. You can solder wire terminals directly to the GPIOs and connect some sensor.
 
 Be carefull: never connect to USB and KNX simultaneously without using a USB isolator.
 
