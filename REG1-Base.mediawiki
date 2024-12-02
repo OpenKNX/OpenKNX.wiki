@@ -15,10 +15,11 @@ Es ist ein KNX-TP1 Reiheneinbaugerät für 35mm Hutschiene. Mit herausgeführtem
 * [[REG1-Front-Universal]] V1
 * [[REG1-Case]] V1
 
-== Applications ==
+== OpenKNX Applikationen ==
 
 * [https://github.com/OpenKNX/OpenKNX/wiki/Produktinfo-Logikmodul LogicModule] (ab V3.1.3) - Logikmodul mit 99 Kanälen
 * [https://github.com/OpenKNX/OpenKNX/wiki/Produktinfo-Pr%C3%A4senzmodul PresenceModule] (ab V3.1) - 40 channel virtual presence, 99 channel logic module
+* [https://github.com/OpenKNX/OAM-SensorModule/releases/latest SensorModule] (ab V3.15) - Auslesen diverser digitaler I2C Sensoren, Logikkanäle
 
 
 == Verfügbarkeit ==
