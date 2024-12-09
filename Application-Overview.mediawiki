@@ -80,7 +80,7 @@ Eine OpenKNX Applicationen besteht aus einer Produktdatenbank (knxprod) sowie ei
 ! colspan="5" | 0xA1 Ing-Dom
 
 |-
-| rowspan="2" | 0xA102
+| rowspan="2" | 0xA102<br>0xA103 (Beta)
 | <b>SEN-UP1-8xTH</b> [[SEN-UP1-8xTH|Info]]
 | Public Beta
 | [https://github.com/OpenKNX/SEN-UP1-8xTH SEN-UP1-8xTH]
@@ -100,13 +100,31 @@ Eine OpenKNX Applicationen besteht aus einer Produktdatenbank (knxprod) sowie ei
 <br><br>Unterstützte Sensoren: SHT2x, SHT3x, BME280, BME680 (ohne VOC), DS18B20 (2x)
 
 |-
-| rowspan="2" | 0xA11E
+| rowspan="2" | 0xA114<br>0xA115 (Beta)
+| <b>LED-UP1-4x24</b> [[LED-UP1-4x24|Info]]
+| Alpha
+| [https://github.com/OpenKNX/LED-UP1-4x24 LED-UP1-4x24]
+| [[LED-UP1-4x24]]
+|-
+| colspan="4" |4-kanaliger LED-Dimmer
+
+|-
+| rowspan="2" | 0xA11F<br>0xA11E (Beta)
 | <b>OAM-IP-Router</b> [[OAM-IP-Router|Info]]
 | Closed Beta
 | [https://github.com/OpenKNX/OAM-IP-Router OAM-IP-Router]
 | [[REG1-Eth]]
 |-
 | colspan="4" |IP-Router (IP-TP Koppler)
+
+|-
+| rowspan="2" | 0xA128<br>0xA129 (Beta)
+| <b>WeatherWN90LP</b> [[WeatherWN90LP|Info]]
+| Alpha
+| [https://github.com/OpenKNX/OAM-WeatherWN90LP OAM-WeatherWN90LP]
+| [[WeatherWN90LP]]
+|-
+| colspan="4" |KNX Modul für die ecowitt WN90LP Modbus Wetterstation
 
 <!-- ############################## Smart-MF 0xA2 ############################## -->
 |-
