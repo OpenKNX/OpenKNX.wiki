@@ -118,6 +118,15 @@ Dazu gibt es noch die Möglichkeit, bis zu 4 Binäreingänge (potentialfrei) fü
 |-
 | colspan="5" |Senormodul für den Außenbereich, das in ein IPx Gehäuse passt. 
 |-
+| rowspan="2" | 
+| KNX-Klingel/Soundmodul
+| release
+| RP2040
+| [https://github.com/OpenKNX/SOM-UP SOM-UP]
+| [[Bezugsquelle-Smart-MF|Smart-MF (Masifi)]]
+|-
+| colspan="5" |Kann Ton-Dateien/Klingeltöne (wav,mp3,...) via KNX-Nachricht abspielen. 
+|-
 |}
 
 === AB-SmartHouse Geräte ===
