@@ -99,7 +99,7 @@ Ein OpenKNX Device ist eine komplette Hardware die eine OpenKNX Application ausf
 |-
 ! Bild !! Name !! Status !! System !! Applications !! Quelle
 |-
-| rowspan="2" |
+| rowspan="2" | [[https://www.smart-mf.de/wp-content/uploads/2022/11/Device_SensorMod_Innen_quadratisch-removebg-preview-1.png]]
 | KNX-Sensormodul
 | Public Beta
 | RP2040 HW-Version 4.1
