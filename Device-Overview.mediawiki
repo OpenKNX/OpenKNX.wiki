@@ -146,7 +146,7 @@ Dazu gibt es noch die Möglichkeit, bis zu 4 Binäreingänge (potentialfrei) fü
 |-
 | rowspan="2" | [[media/devices/AB-SmartHouse-PresenceMultiSensor.thumb.jpg]]
 | Präsenz-Multisensor
-| Public Beta
+| Release
 | RP2040
 | [https://github.com/OpenKNX/OAM-SensorModule OAM-SensorModule]
 | [https://www.ab-smarthouse.com/produkt/openknx-praesenz-multisensor/ AB-SmartHouse]
@@ -155,7 +155,7 @@ Dazu gibt es noch die Möglichkeit, bis zu 4 Binäreingänge (potentialfrei) fü
 |-
 | rowspan="2" | [[media/devices/AB-SmartHouse-PresenceSensorMR16.thumb.jpg]]
 | Präsenz-Sensor Kompakt MR16
-| Public Beta
+| Release
 | RP2040
 | [https://github.com/OpenKNX/OAM-SensorModule OAM-SensorModule]
 | [https://www.ab-smarthouse.com/produkt/openknx-praesenz-sensor-kompakt-mr16/ AB-SmartHouse]
@@ -164,12 +164,21 @@ Dazu gibt es noch die Möglichkeit, bis zu 4 Binäreingänge (potentialfrei) fü
 |-
 | rowspan="2" | [[media/devices/AB-SmartHouse-SwitchActuator.thumb.jpg]]
 | Schaltaktor 8-fach, 6 TE
-| Public Beta
+| Release
 | RP2040
 | [https://github.com/OpenKNX/OAM-SwitchActuator OAM-SwitchActuator]
 | [https://www.ab-smarthouse.com/produkt/openknx-schaltaktor-8-fach/ AB-SmartHouse]
 |-
 | colspan="5" |8-fach Schaltaktor im 6 TE Schaltschrankgehäuse mit max. 20 A Schaltleistung pro Kanal.
+|-
+| rowspan="2" | [[media/devices/AB-SmartHouse-BinaryInput.thumb.jpg]]
+| Binäreingang 16-fach, 6 TE
+| Public Beta
+| RP2040
+| [https://github.com/ab-tools/OAM-BinaryInput OAM-BinaryInput]
+| [https://www.ab-smarthouse.com/produkt/openknx-binaereingang-16-fach-6-te/ AB-SmartHouse]
+|-
+| colspan="5" |16-fach Binäreingang im 6 TE Schaltschrankgehäuse (potentialfrei, 10-30 VDC, 230 VAC)
 |-
 | rowspan="2" | [[media/devices/AB-SmartHouse-BinaryClock.thumb.jpg]]
 | Binär-Wanduhr
