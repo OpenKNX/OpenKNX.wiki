@@ -137,37 +137,36 @@ Eine OpenKNX Applicationen besteht aus einer Produktdatenbank (knxprod) sowie ei
 | <b>EnocenGateway</b>
 | Release
 | [https://github.com/OpenKNX/OAM-EnoceanGateway OAM-EnoceanGateway]
-| 
+| [https://www.smart-mf.de/ Sensormodul]
 |-
-| colspan="4" |hier Beschreibung einfügen
+| colspan="4" |Enocean Gateway mit 32 Kanälen
 
 |-
 | rowspan="2" | 0xA210
 | <b>GardenControl</b>
 | Release
 | [https://github.com/OpenKNX/BEM-GardenControl BEM-GardenControl]
-| 
+| [https://www.smart-mf.de/ Sensormodul]
 |-
-| colspan="4" |hier Beschreibung einfügen
+| colspan="4" |Gartenbewässerung für 12 24VAC Ventilen + 2x 4-20mA + 3x ADC + 3x Binär/S0 
 
 |-
 | rowspan="2" | 0xA220
 | <b>Binäreingang pot 28CH</b>
 | in Work
 | [https://github.com/OpenKNX/BE-REG4-28xPOT BE-REG4-28xPOT]
-| 
+| [https://www.smart-mf.de/ Sensormodul]
 |-
-| colspan="4" |hier Beschreibung einfügen
+| colspan="4" |Binäreingang mit 28 Kanälen.
 
 |-
 | rowspan="2" | 0xA228<br/>0xA229
 | <b>SoundModule</b>
 | Release
 | [https://github.com/OpenKNX/SOM-UP SOM-UP]
-| 
+| [https://www.smart-mf.de/ Sensormodul]
 |-
-| colspan="4" |hier Beschreibung einfügen
-
+| colspan="4" |KNX Soundmodul/Klingel. Kann Audiofiles wie Mp3, WAV, ... abspielen
 |-
 | rowspan="2" | 0xA230
 | <b>Modbus-RTU / S0 / Binär Gateway</b>
@@ -175,7 +174,7 @@ Eine OpenKNX Applicationen besteht aus einer Produktdatenbank (knxprod) sowie ei
 | [https://github.com/OpenKNX/OAM-ModbusGateway OAM-ModbusGateway]
 | 
 |-
-| colspan="4" |hier Beschreibung einfügen
+| colspan="4" |Modbus RTU Gateway + 2x Binär/S0-Inputs für Gas, Wasser, Strom
 
 <!-- ############################## traxanos  0xA3 ############################## -->
 |-
