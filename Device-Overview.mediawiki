@@ -153,7 +153,32 @@ Dazu gibt es noch die Möglichkeit, bis zu 4 Binäreingänge (potentialfrei) fü
 | [https://github.com/OpenKNX/BEM-GardenControl OAM-GardenControl]
 | [[Bezugsquelle-Smart-MF|Smart-MF (Masifi)]]
 |-
-| colspan="5" |Der GardenControl ist ein Bewässerungsautomat von bis zu 12 24VAC Wasserventilen. Darüber hinaus kann man ihn noch um zwei Relais, zum Schalten von 230V Gräten wie Pumpen, erweitern. Als Eingänge stehen noch zwei 4-20mA Inputs, 3x ADC und 3x Binäar und S0 zur Verfügung.    
+| colspan="5" |Der GardenControl ist ein Bewässerungsautomat von bis zu 12 24VAC Wasserventilen. Darüber hinaus kann man ihn noch um zwei Relais, zum Schalten von 230V Gräten wie Pumpen, erweitern. Als Eingänge stehen noch zwei 4-20mA Inputs, 3x ADC und 3x Binär und S0 zur Verfügung.    
+|-
+| rowspan="2" | [[media/devices/Smart-MF-SML-Reader.thumb.jpg]]
+| eHz SML-Zähler-Modul + S0
+| release
+| RP2040
+| "in Work"
+| [[Bezugsquelle-Smart-MF|Smart-MF (Masifi)]]
+|-
+| colspan="5" |Zählermodul zum einlesen von 2 SML Zählern in Kombination mit drei weiteren S0-Eingängen für Gas, Wasser, Strom 
+|-
+| rowspan="2" | [[media/devices/Smart-MF-1TE-Module.thumb.jpg]]
+| 1TE Module: <br />
+- Logikmodul<br />
+- VirtualPresence-Modul<br />
+- 1-Wire Gateway <br />
+- S0-Zähler-Modul<br />
+| release
+| RP2040
+| [https://github.com/OpenKNX/OAM-LogicModule/releases/latest LogicModule]  ‎<br />
+[https://github.com/OpenKNX/OAM-PresenceModule/releases/latest PresenceModule ] ‎<br />
+[https://github.com/OpenKNX/OAM-SensorModule/releases/latest SensorModule] ‎<br />
+[https://github.com/OpenKNX/OAM-Meter MeterModule + Binärinput] (in Work)
+| [[Bezugsquelle-Smart-MF|Smart-MF (Masifi)]]
+|-
+| colspan="5" |Modular aufgebautes 1TE System für viele Anwendungsfälle. 
 |-
 |}
 
