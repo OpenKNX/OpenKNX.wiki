@@ -135,7 +135,7 @@ Eine OpenKNX Applicationen besteht aus einer Produktdatenbank (knxprod) sowie ei
 |-
 | rowspan="2" | 0xA200
 | <b>EnocenGateway</b>
-| ???
+| Release
 | [https://github.com/OpenKNX/OAM-EnoceanGateway OAM-EnoceanGateway]
 | 
 |-
@@ -144,7 +144,7 @@ Eine OpenKNX Applicationen besteht aus einer Produktdatenbank (knxprod) sowie ei
 |-
 | rowspan="2" | 0xA210
 | <b>GardenControl</b>
-| ???
+| Release
 | [https://github.com/OpenKNX/BEM-GardenControl BEM-GardenControl]
 | 
 |-
@@ -153,7 +153,7 @@ Eine OpenKNX Applicationen besteht aus einer Produktdatenbank (knxprod) sowie ei
 |-
 | rowspan="2" | 0xA220
 | <b>Binäreingang pot 28CH</b>
-| ???
+| in Work
 | [https://github.com/OpenKNX/BE-REG4-28xPOT BE-REG4-28xPOT]
 | 
 |-
@@ -162,7 +162,7 @@ Eine OpenKNX Applicationen besteht aus einer Produktdatenbank (knxprod) sowie ei
 |-
 | rowspan="2" | 0xA228<br/>0xA229
 | <b>SoundModule</b>
-| ???
+| Release
 | [https://github.com/OpenKNX/SOM-UP SOM-UP]
 | 
 |-
@@ -171,7 +171,7 @@ Eine OpenKNX Applicationen besteht aus einer Produktdatenbank (knxprod) sowie ei
 |-
 | rowspan="2" | 0xA230
 | <b>Modbus-RTU / S0 / Binär Gateway</b>
-| ???
+| Release
 | [https://github.com/OpenKNX/OAM-ModbusGateway OAM-ModbusGateway]
 | 
 |-
