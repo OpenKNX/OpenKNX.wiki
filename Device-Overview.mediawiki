@@ -99,7 +99,7 @@ Ein OpenKNX Device ist eine komplette Hardware die eine OpenKNX Application ausf
 |-
 ! Bild !! Name !! Status !! System !! Applications !! Quelle
 |-
-| rowspan="2" | [[https://www.smart-mf.de/wp-content/uploads/2022/11/Device_SensorMod_Innen_quadratisch-removebg-preview-1.png]]
+| rowspan="2" | [[media/devices/Smart-MF-Sensormodul.thumb.jpg]]
 | KNX-Sensormodul
 | release
 | RP2040 HW-Version 4.1
@@ -109,7 +109,7 @@ Ein OpenKNX Device ist eine komplette Hardware die eine OpenKNX Application ausf
 | colspan="5" |Mit dem Sensormodul ist es möglich die Temperatur, Luftfeuchte, Luftdruck, VOC & CO2 in einem Raum zu bestimmen. Dank der Zwischenplatine kann das System auch noch mit weiteren Features erweitert werden. Dazu zählt z.B. ein Buzzer als Audio-Signal, oder ein ToF-Sensor zum Messen von Abständen, oder Füllständen. 
 Dazu gibt es noch die Möglichkeit, bis zu 4 Binäreingänge (potentialfrei) für Taster und Fensterkontakten anzuschließen. 
 |-
-| rowspan="2" | 
+| rowspan="2" | [[media/devices/Smart-MF-Sensormodul_Aussen.thumb.jpg]]
 | Sensormodul "Außen"
 | release
 | RP2040
@@ -118,14 +118,42 @@ Dazu gibt es noch die Möglichkeit, bis zu 4 Binäreingänge (potentialfrei) fü
 |-
 | colspan="5" |Senormodul für den Außenbereich, das in ein IPx Gehäuse passt. 
 |-
-| rowspan="2" | 
+| rowspan="2" | [[media/devices/Smart-MF-SOM-UP.thumb.jpg]]
 | KNX-Klingel/Soundmodul
 | release
 | RP2040
 | [https://github.com/OpenKNX/SOM-UP SOM-UP]
 | [[Bezugsquelle-Smart-MF|Smart-MF (Masifi)]]
 |-
-| colspan="5" |Kann Ton-Dateien/Klingeltöne (wav,mp3,...) via KNX-Nachricht abspielen. 
+| colspan="5" |Kann Ton-Dateien/Klingeltöne (wav,mp3,...) via KNX-Nachricht abspielen. Dazu gibt es noch 4 weitere Binäreingänge.
+|-
+| rowspan="2" | 
+| Enocean Gateway 
+| release
+| RP2040
+| [https://github.com/OpenKNX/OAM-EnoceanGateway OAM-EnoceanGateway]
+| [[Bezugsquelle-Smart-MF|Smart-MF (Masifi)]]
+|-
+| colspan="5" |EnOcean Gateway mit 32 Kanälen. Unterstützung von verschlüsselten Botschaften wird mit einem späteren Firmware-Update auch noch kommen. 
+|-
+| rowspan="2" | 
+| Modbus RTU Gateway 
+| release
+| RP2040
+| [https://github.com/OpenKNX/OAM-ModbusGateway OAM-ModbusGateway]
+| [[Bezugsquelle-Smart-MF|Smart-MF (Masifi)]]
+|-
+| colspan="5" |Modbus RTU Gateway mit 99 Kanälen und zusätzlichen zwei Binär und S0-Eingängen für Gas, Wasser, Stromzähler  
+|-
+|-
+| rowspan="2" | 
+| GardenControl Bewässerungsautomat 
+| release
+| RP2040
+| [https://github.com/OpenKNX/BEM-GardenControl OAM-GardenControl]
+| [[Bezugsquelle-Smart-MF|Smart-MF (Masifi)]]
+|-
+| colspan="5" |Der GardenControl ist ein Bewässerungsautomat von bis zu 12 24VAC Wasserventilen. Darüber hinaus kann man ihn noch um zwei Relais, zum Schalten von 230V Gräten wie Pumpen, erweitern. Als Eingänge stehen noch zwei 4-20mA Inputs, 3x ADC und 3x Binäar und S0 zur Verfügung.    
 |-
 |}
 
