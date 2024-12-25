@@ -125,7 +125,35 @@ Dazu gibt es noch die Möglichkeit, bis zu 4 Binäreingänge (potentialfrei) fü
 | [https://github.com/OpenKNX/SOM-UP SOM-UP]
 | [[Bezugsquelle-Smart-MF|Smart-MF (Masifi)]]
 |-
-| colspan="5" |Kann Ton-Dateien/Klingeltöne (wav,mp3,...) via KNX-Nachricht abspielen. 
+| colspan="5" |Kann Ton-Dateien/Klingeltöne (wav,mp3,...) via KNX-Nachricht abspielen. Dazu gibt es noch 4 weitere Binäreingänge.
+|-
+| rowspan="2" | 
+| Enocean Gateway 
+| release
+| RP2040
+| [https://github.com/OpenKNX/OAM-EnoceanGateway OAM-EnoceanGateway]
+| [[Bezugsquelle-Smart-MF|Smart-MF (Masifi)]]
+|-
+| colspan="5" |EnOcean Gateway mit 32 Kanälen. Unterstützung von verschlüsselten Botschaften wird mit einem späteren Firmware-Update auch noch kommen. 
+|-
+| rowspan="2" | 
+| Modbus RTU Gateway 
+| release
+| RP2040
+| [https://github.com/OpenKNX/OAM-ModbusGateway OAM-ModbusGateway]
+| [[Bezugsquelle-Smart-MF|Smart-MF (Masifi)]]
+|-
+| colspan="5" |Modbus RTU Gateway mit 99 Kanälen und zusätzlichen zwei Binär und S0-Eingängen für Gas, Wasser, Stromzähler  
+|-
+|-
+| rowspan="2" | 
+| GardenControl Bewässerungsautomat 
+| release
+| RP2040
+| [https://github.com/OpenKNX/BEM-GardenControl OAM-GardenControl]
+| [[Bezugsquelle-Smart-MF|Smart-MF (Masifi)]]
+|-
+| colspan="5" |Der GardenControl ist ein Bewässerungsautomat von bis zu 12 24VAC Wasserventilen. Darüber hinaus kann man ihn noch um zwei Relais, zum Schalten von 230V Gräten wie Pumpen, erweitern. Als Eingänge stehen noch zwei 4-20mA Inputs, 3x ADC und 3x Binäar und S0 zur Verfügung.    
 |-
 |}
 
