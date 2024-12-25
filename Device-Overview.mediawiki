@@ -127,7 +127,7 @@ Dazu gibt es noch die Möglichkeit, bis zu 4 Binäreingänge (potentialfrei) fü
 |-
 | colspan="5" |Kann Ton-Dateien/Klingeltöne (wav,mp3,...) via KNX-Nachricht abspielen. Dazu gibt es noch 4 weitere Binäreingänge.
 |-
-| rowspan="2" | 
+| rowspan="2" | [[media/devices/Smart-MF-Enocean-Gateway.thumb.jpg]]
 | Enocean Gateway 
 | release
 | RP2040
@@ -136,7 +136,7 @@ Dazu gibt es noch die Möglichkeit, bis zu 4 Binäreingänge (potentialfrei) fü
 |-
 | colspan="5" |EnOcean Gateway mit 32 Kanälen. Unterstützung von verschlüsselten Botschaften wird mit einem späteren Firmware-Update auch noch kommen. 
 |-
-| rowspan="2" | 
+| rowspan="2" | [[media/devices/Smart-MF-Modbus.thumb.jpg]]
 | Modbus RTU Gateway 
 | release
 | RP2040
@@ -146,7 +146,7 @@ Dazu gibt es noch die Möglichkeit, bis zu 4 Binäreingänge (potentialfrei) fü
 | colspan="5" |Modbus RTU Gateway mit 99 Kanälen und zusätzlichen zwei Binär und S0-Eingängen für Gas, Wasser, Stromzähler  
 |-
 |-
-| rowspan="2" | 
+| rowspan="2" | [[media/devices/Smart-MF-GardenControl.thumb.jpg]]
 | GardenControl Bewässerungsautomat 
 | release
 | RP2040
