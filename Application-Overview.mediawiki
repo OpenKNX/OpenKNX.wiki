@@ -320,7 +320,7 @@ Eine OpenKNX Applicationen besteht aus einer Produktdatenbank (knxprod) sowie ei
 
 
 |-
-| rowspan="2" | 0xAE2E (Dev: 0xAE2D) 0xAE34 (Dev: 0xAE33)
+| rowspan="2" | TP: 0xAE2E (Dev: 0xAE2D) IP:0xAE34 (Dev: 0xAE33)
 | <b>InternetServices</b>
 | 
 | [https://github.com/OpenKNX/OAM-InternetServices OAM-InternetServices]
