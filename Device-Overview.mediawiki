@@ -228,7 +228,7 @@ Dazu gibt es noch die Möglichkeit, bis zu 4 Binäreingänge (potentialfrei) fü
 | Binäreingang 16-fach, 6 TE
 | Public Beta
 | RP2040
-| [https://github.com/ab-tools/OAM-BinaryInput OAM-BinaryInput]
+| [https://github.com/OpenKNX/OAM-BinaryInput OAM-BinaryInput]
 | [https://www.ab-smarthouse.com/produkt/openknx-binaereingang-16-fach-6-te/ AB-SmartHouse]
 |-
 | colspan="5" |16-fach Binäreingang im 6 TE Schaltschrankgehäuse (potentialfrei, 10-30 VDC, 230 VAC)
