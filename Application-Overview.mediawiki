@@ -272,7 +272,7 @@ Eine OpenKNX Applicationen besteht aus einer Produktdatenbank (knxprod) sowie ei
 | rowspan="2" | 0xA605
 | <b>Binary Input</b>
 | Public Beta
-| [https://github.com/ab-tools/OAM-BinaryInput OAM-BinaryInput]
+| [https://github.com/OpenKNX/OAM-BinaryInput OAM-BinaryInput]
 | [https://www.ab-smarthouse.com/produkt/openknx-binaereingang-16-fach-6-te/ Binäreingang 16-fach, 6 TE]
 |-
 | colspan="4" |16-fach Binäreingang für 6 TE Schaltschrank-Einbau (potentialfrei, 10-30 VDC, 230 VAC).
