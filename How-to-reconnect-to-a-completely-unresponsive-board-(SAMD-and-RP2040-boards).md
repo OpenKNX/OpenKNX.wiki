@@ -1,3 +1,9 @@
+Eine aktualisierte (deutsche) Version dieser Seite befindet sich unter
+
+[Verfahren zur Wiederbelebung eines nicht mehr ansprechbaren Gerätes](https://github.com/OpenKNX/OpenKNX/wiki/Verfahren-zur-Wiederbelebung-eines-nicht-mehr-ansprechbaren-Ger%C3%A4tes)
+
+Frühere Version (englisch);
+
 # Background
  
 There might be cases where your borard gets stuck and you have the impression, it is bricked. Don't worry, this is not the case. the following chapters describe the steps which are necessary to solve this situation.
