@@ -1,6 +1,6 @@
 Eine aktualisierte (deutsche) Version dieser Seite befindet sich unter
 
-[Verfahren zur Wiederbelebung eines nicht mehr ansprechbaren Gerätes](https://github.com/OpenKNX/OpenKNX/wiki/Verfahren-zur-Wiederbelebung-eines-nicht-mehr-ansprechbaren-Ger%C3%A4tes)
+[[Verfahren zur Wiederbelebung eines nicht mehr ansprechbaren Gerätes]]
 
 Frühere Version (englisch);
 
