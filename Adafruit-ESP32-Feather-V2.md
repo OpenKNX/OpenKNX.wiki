@@ -15,4 +15,4 @@ Bezugsquellen (Beispiele):
 
 - [Adafruit](https://www.adafruit.com/product/5400)
 - [Amazon](https://www.amazon.de/s?k=%22adafruit+esp32+feather+v2%22&__mk_de_DE=ÅMÅŽÕÑ&crid=2ORWC3EFWGS5D&sprefix=adafruit+esp32+feather+v2%22%2Caps%2C102&ref=nb_sb_noss_2)
-- [berrybase.at](https://www.berrybase.at/adafruit-esp32-feather-v2)
+- [berrybase](https://www.berrybase.at/adafruit-esp32-feather-v2)
