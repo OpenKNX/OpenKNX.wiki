@@ -252,4 +252,21 @@ Dazu gibt es noch die Möglichkeit, bis zu 4 Binäreingänge (potentialfrei) fü
 | colspan="5" |Ein rundes Touch-Display mit parametrisierbaren Funktionen.
 |}
 
+=== Standard Dev Boards ===
+
+{| class="wikitable" style="margin:auto"
+|-
+! Bild !! Name !! Status !! System !! Applications !! Quelle
+|-
+| rowspan="2" |  [[https://github.com/OpenKNX/OAM-SmartHomeBridge/blob/v1/doc/pic/FeatherV2-2.jpg|20px]]
+| [[ADF-ESP32-FEATHER-V2]]
+| Public Beta
+|
+| 
+| [[Adafruit|https://www.adafruit.com/product/5400]]
+|-
+| colspan="5" | Adafruit ESP32 DevBoard. Ready to use for IP only devices or TP devices with connected BCU
+|}
+
+
  *1: geplant
