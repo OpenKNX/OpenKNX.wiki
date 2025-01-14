@@ -3,15 +3,15 @@
 {|
 |-
 | The PiPico BCU Connector is an adapter PCB to connect a Raspberry Pi Pico MCU Board with a [[NanoBCU]] (or MicroBCU) and has a KNX Connector, Reset- and Prog-Button and a Prog-LED.
-| [[https://github.com/OpenKNX/OpenKNX/blob/main/accessories/PiPico_BCU_Connector/doc/Pictures/PiPico_BCU_Connector_V00.01_soldered_small.jpg|width=300px]]
+| [[https://github.com/OpenKNX/OpenKNX/blob/main/Hardware/OpenKNX/PiPico_BCU_Connector/doc/Pictures/PiPico_BCU_Connector_V00.01_soldered_small.jpg|width=300px]]
 |}
 
 == Ressources ==
 
-* [https://github.com/OpenKNX/OpenKNX/blob/main/accessories/PiPico_BCU_Connector/doc/PiPico_BCU_Connector_schematic_V00.01.png Schematic V00.01]
-* [https://github.com/OpenKNX/OpenKNX/blob/main/accessories/PiPico_BCU_Connector/doc/PiPico_BCU_Connector_V00.02.sch.pdf Schematic V00.02]
-* [https://github.com/OpenKNX/OpenKNX/blob/main/accessories/PiPico_BCU_Connector/doc/PiPico_BCU_Connector_V00.03.sch.pdf Schematic V00.03]
-* [https://github.com/OpenKNX/OpenKNX/blob/main/accessories/PiPico_BCU_Connector/doc/PiPico_BCU_Connector_V00.03.sch.pdf Schematic V00.04]
+* [https://github.com/OpenKNX/OpenKNX/blob/main/Hardware/OpenKNX/PiPico_BCU_Connector/doc/PiPico_BCU_Connector_schematic_V00.01.png Schematic V00.01]
+* [https://github.com/OpenKNX/OpenKNX/blob/main/Hardware/OpenKNX/PiPico_BCU_Connector/doc/PiPico_BCU_Connector_V00.02.sch.pdf Schematic V00.02]
+* [https://github.com/OpenKNX/OpenKNX/blob/main/Hardware/OpenKNX/PiPico_BCU_Connector/doc/PiPico_BCU_Connector_V00.03.sch.pdf Schematic V00.03]
+* [https://github.com/OpenKNX/OpenKNX/blob/main/Hardware/OpenKNX/PiPico_BCU_Connector/doc/PiPico_BCU_Connector_V00.03.sch.pdf Schematic V00.04]
 
 
 
@@ -39,7 +39,7 @@ https://github.com/OpenKNX/OAM-PresenceModule/blob/main/doc/Applikationbeschreib
 
 == Verfügbarkeit ==
 
-* Das KiCAD-Projekt incl. Gerberdaten sowie STL Dateien für das Gehäuse sind im [https://github.com/OpenKNX/OpenKNX/tree/main/accessories/PiPico_BCU_Connector Repository] unter der freien [https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode.de CC-BY-NC-SA] verfügbar.
+* Das KiCAD-Projekt incl. Gerberdaten sowie STL Dateien für das Gehäuse sind im [https://github.com/OpenKNX/OpenKNX/tree/main/Hardware/OpenKNX/PiPico_BCU_Connector Repository] unter der freien [https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode.de CC-BY-NC-SA] verfügbar.
 * Platinen, sowie die [[NanoBCU]] können auch erworben werden, siehe [[Bezugsquelle-Ing-Dom]]
 
 
@@ -79,14 +79,14 @@ There is a 3D-printable case availible
 |}
 
 === STL files ===
-* [https://github.com/OpenKNX/OpenKNX/blob/main/accessories/PiPico_BCU_Connector/PiPico-Case/OpenKNX-PiPico_Case_bot_001.stl OpenKNX-PiPico_Case_bot_001.stl]
-* [https://github.com/OpenKNX/OpenKNX/blob/main/accessories/PiPico_BCU_Connector/PiPico-Case/OpenKNX-PiPico_Case_top_001.stl OpenKNX-PiPico_Case_top_001.stl]
+* [https://github.com/OpenKNX/OpenKNX/blob/main/Hardware/OpenKNX/PiPico_BCU_Connector/PiPico-Case/OpenKNX-PiPico_Case_bot_001.stl OpenKNX-PiPico_Case_bot_001.stl]
+* [https://github.com/OpenKNX/OpenKNX/blob/main/Hardware/OpenKNX/PiPico_BCU_Connector/PiPico-Case/OpenKNX-PiPico_Case_top_001.stl OpenKNX-PiPico_Case_top_001.stl]
 
 === Case pictures ===
 
-[[https://github.com/OpenKNX/OpenKNX/blob/main/accessories/PiPico_BCU_Connector/doc/Pictures/PiPico-Case_001_001.jpg|width=300px]]
-[[https://github.com/OpenKNX/OpenKNX/blob/main/accessories/PiPico_BCU_Connector/doc/Pictures/PiPico-Case_001_002.jpg|width=300px]]
-[[https://github.com/OpenKNX/OpenKNX/blob/main/accessories/PiPico_BCU_Connector/doc/Pictures/PiPico-Case_001_003.jpg|width=300px]]
+[[https://github.com/OpenKNX/OpenKNX/blob/main/Hardware/OpenKNX/PiPico_BCU_Connector/doc/Pictures/PiPico-Case_001_001.jpg|width=300px]]
+[[https://github.com/OpenKNX/OpenKNX/blob/main/Hardware/OpenKNX/PiPico_BCU_Connector/doc/Pictures/PiPico-Case_001_002.jpg|width=300px]]
+[[https://github.com/OpenKNX/OpenKNX/blob/main/Hardware/OpenKNX/PiPico_BCU_Connector/doc/Pictures/PiPico-Case_001_003.jpg|width=300px]]
 
 == Pictures ==
 
@@ -94,16 +94,16 @@ There is a 3D-printable case availible
 (V00.03 is almost identical)
 
 
-[[https://github.com/OpenKNX/OpenKNX/blob/main/accessories/PiPico_BCU_Connector/doc/PiPico_BCU_Connector_V00.04_3D_bot.png]]
+[[https://github.com/OpenKNX/OpenKNX/blob/main/Hardware/OpenKNX/PiPico_BCU_Connector/doc/PiPico_BCU_Connector_V00.04_3D_bot.png]]
 
 === V00.02 ===
 
-[[https://github.com/OpenKNX/OpenKNX/blob/main/accessories/PiPico_BCU_Connector/doc/PiPico_BCU_Connector_V00.02_3D_top.png]]
+[[https://github.com/OpenKNX/OpenKNX/blob/main/Hardware/OpenKNX/PiPico_BCU_Connector/doc/PiPico_BCU_Connector_V00.02_3D_top.png]]
 
-[[https://github.com/OpenKNX/OpenKNX/blob/main/accessories/PiPico_BCU_Connector/doc/PiPico_BCU_Connector_V00.02_3D_bot.png]]
+[[https://github.com/OpenKNX/OpenKNX/blob/main/Hardware/OpenKNX/PiPico_BCU_Connector/doc/PiPico_BCU_Connector_V00.02_3D_bot.png]]
 
 === V00.01 ===
 
-[[https://github.com/OpenKNX/OpenKNX/blob/main/accessories/PiPico_BCU_Connector/doc/Pictures/PiPico_BCU_Connector_V00.01_soldered.jpg]]
+[[https://github.com/OpenKNX/OpenKNX/blob/main/Hardware/OpenKNX/PiPico_BCU_Connector/doc/Pictures/PiPico_BCU_Connector_V00.01_soldered.jpg]]
 
-[[https://github.com/OpenKNX/OpenKNX/blob/main/accessories/PiPico_BCU_Connector/doc/Pictures/PiPico_BCU_Connector_V00.01_soldered_unsoldered_top.jpg]]
+[[https://github.com/OpenKNX/OpenKNX/blob/main/Hardware/OpenKNX/PiPico_BCU_Connector/doc/Pictures/PiPico_BCU_Connector_V00.01_soldered_unsoldered_top.jpg]]
