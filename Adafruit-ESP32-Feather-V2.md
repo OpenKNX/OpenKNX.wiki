@@ -1,5 +1,3 @@
-# Adafruit ESP32 Feather V2
-
 The board is ready to use for KNX-IP only application.
 
 For using with KNX-TP a BCU will be needed.
