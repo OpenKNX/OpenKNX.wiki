@@ -72,8 +72,8 @@ Ein OpenKNX Device ist eine komplette Hardware die eine OpenKNX Application ausf
 | [[REG1-SEN-Multi]]
 | Closed Beta
 | [[OpenKNX-REG1|REG1]]
-| [https://github.com/OpenKNX/OAM-THPSensorModule THPSensorModule] (planned) <br />
-[https://github.com/OpenKNX/OAM-Meter MeterModule] (planned)
+| [https://github.com/OpenKNX/OAM-Meter MeterModule] <br />
+[https://github.com/OpenKNX/OAM-THPSensorModule THPSensorModule] (planned)
 | [[Bezugsquelle-Ing-Dom|Ing-Dom]]
 |-
 | colspan="5" |KNX-TP Reiheneinbaugerät für 35mm Hutschiene und Multi-Sensor Erweiterungsplatine.<br />
