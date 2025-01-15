@@ -46,6 +46,7 @@
 * Reg1_Case_Cover_wIO_noDebug_V01.00.stl
 * REG1-Case-Front-Universal_V01.00.stl
 * 4x Schraube DIN7982 2.2x6.5
+* Aufkleber REG1-Sen-Multi
 
 == Aufbau ==
 
