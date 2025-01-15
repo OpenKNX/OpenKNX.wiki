@@ -19,9 +19,8 @@
 
 == Applications ==
 
+* [https://github.com/OpenKNX/OAM-Meter/releases Zählermodul] (Beta) - 3 SML-Leseköpfe, 3 galvanisch getrennte Binäreingänge (z.B. S0)
 * [https://github.com/OpenKNX/OAM-SensorModule Sensormodul] (geplant) - I2C Sensoren, 3 galvanisch getrennte Binäreingänge
-* [https://github.com/OpenKNX/OAM-Meter Zählermodul] (Beta) - 3 SML-Leseköpfe, 3 galvanisch getrennte Binäreingänge für S0
-
 
 == Verfügbarkeit ==
 
