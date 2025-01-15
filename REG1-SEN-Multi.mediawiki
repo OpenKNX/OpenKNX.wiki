@@ -38,11 +38,13 @@
 * 1x steckbare Schraubklemme 1x4 RM3.5 KF2EDGK-3.5-4P
 * 1x FPC-Kabel 10polig RM0.5 gegenüber
 * 1x REG1-Front-Universal V1
-
+* 1x REG1-App-Sen-Multi, SMD teilbestückt
+* 1x 1x10 Stiftleiste, gewinkelt, RM2.54
+* 1x Anschlussklemme 1x6 RM3.5 KF2EDGR-3.5-6P 
+* 1x steckbare Schraubklemme 1x6 RM3.5 KF2EDGK-3.5-6P
 * Reg1_Case_Main_wIO_V01.00.stl
 * Reg1_Case_Cover_wIO_noDebug_V01.00.stl
 * REG1-Case-Front-Universal_V01.00.stl
-
 * 4x Schraube DIN7982 2.2x6.5
 
 == Aufbau ==
