@@ -8,7 +8,7 @@ Ein OpenKNX Device ist eine komplette Hardware die eine OpenKNX Application ausf
 
 {| class="wikitable" style="margin:auto"
 |-
-! Bild !! Name !! Status !! System !! Applications !! Quelle
+! Bild !! ID / Name !! Status !! System !! Applications !! Quelle
 |-
 | rowspan="2" | [[media/devices/SEN-UP1-8xTH.thumb.jpg]]
 | [[SEN-UP1-8xTH]]
@@ -19,6 +19,17 @@ Ein OpenKNX Device ist eine komplette Hardware die eine OpenKNX Application ausf
 | [[Bezugsquelle-Ing-Dom|Ing-Dom]]
 |-
 | colspan="5" |KNX-TP1 Unterputz-Sensormodul mit 8 herausgeführten I2C-Kanälen, 3.3V und GND. Technisch sind 16 ESD-geschützte GPIOs mit optionalen PullUps auf den externen Klemmen verfügbar.
+|-
+| rowspan="2" | [[media/devices/UP1-PM-HF.thumb.jpg]]
+| [[UP1-PM-HF]]<br />UP1 Präsenzmelder+
+| Closed Beta
+| [[OpenKNX-UP1|UP1]]
+| [https://github.com/OpenKNX/OAM-SensorModule SensorModule] (>= 4.1.6)
+| [[Bezugsquelle-Ing-Dom|Ing-Dom]]
+|-
+| colspan="5" |KNX-TP1 Unterputz-Präsenmelder für die Montage auf 60mm UP-Dosen und Integration in 55mm Programme.<br>
+Front: HLK-LD2420 HF/Radarsensor, VEML7700 Lichtsensor, TOF400 Entfernungsmesser für Lichtschrankenfunktion, Touch-Taste und Status-LED (RGB)<br>
+Rückseite: 4 Binäreingänge, Anschlussmöglichkeit für abgesetzten Temp/Feuchte-Sensor (z.B. SHT31)
 |}
 
 === Reiheneinbaugerät (REG) ===
