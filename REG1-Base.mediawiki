@@ -66,4 +66,6 @@ Es ist ein KNX-TP1 Reiheneinbaugerät für 35mm Hutschiene. Mit herausgeführtem
 [[https://github.com/OpenKNX/OpenKNX-REG1/blob/main/doc/Pictures/Assembly-Reg1-Base-V1/REG1-Base-V1_Assembly09.jpg|width=400px]]
 <br>Den Gehäusedeckel schließen und die Schrauben mit mit Gefühl anziehen.
 
+Bei Bausätzen ab Ende 2024 muss zusätzlich die die Federklemme eingesetzt werden, siehe [https://knx-user-forum.de/forum/projektforen/openknx/1813112-openknx-reg1-erweiterbare-1te-hutschienengeräte-powered-by-rp2040?p=1979523#post1979523 diesen Beitrag im KNX-User-Forum].
+
 Anschließend kann per USB eine kompatible Applikation geladen werden. KNX und USB dürfen nicht gleichzeitig ohne Isolator angeschlossen werden.
