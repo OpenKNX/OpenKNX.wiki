@@ -11,8 +11,8 @@ Ein OpenKNX Device ist eine komplette Hardware die eine OpenKNX Application ausf
 ! Bild !! ID / Name !! Status !! System !! Applications !! Quelle
 |-
 | rowspan="2" | [[media/devices/SEN-UP1-8xTH.thumb.jpg]]
-| [[SEN-UP1-8xTH]]
-| Public Beta
+| [[SEN-UP1-8xTH]]<br />UP1 8xSensor
+| Stable
 | [[OpenKNX-UP1|UP1]]
 | [[SEN-UP1-8xTH]]‎ <br />
 [https://github.com/OpenKNX/OAM-SensorModule SensorModule] (>= 3.2.11)
@@ -39,7 +39,7 @@ Rückseite: 4 Binäreingänge, Anschlussmöglichkeit für abgesetzten Temp/Feuch
 ! Bild !! Name !! Status !! System !! Applications !! Quelle
 |-
 | rowspan="2" | [[media/devices/REG1-Base-V1.thumb.jpg]]
-| [[REG1-Base]]
+| [[REG1-Base]]<br />REG1 Basismodul
 | Stable
 | [[OpenKNX-REG1|REG1]]
 | [https://github.com/OpenKNX/OAM-LogicModule/releases/latest LogicModule] (>= 3.1.3) ‎<br />
@@ -51,27 +51,21 @@ Rückseite: 4 Binäreingänge, Anschlussmöglichkeit für abgesetzten Temp/Feuch
 | colspan="5" |KNX-TP1 Reiheneinbaugerät für 35mm Hutschiene. Ideale Basis für Applikationen mit keinem oder wenig IO-Bedarf. ‎<br />
 1x 4Pin Sensoranschluss UART/I2C incl. 3.3V Versorgung auf steckbarer 3.5mm Schraubklemme
 |-
-| rowspan="2" | [[media/devices/REG1-Base-IP.thumb.jpg]]
-| [[REG1-Base-IP]]
-| Public Beta
+| rowspan="2" | [[media/devices/REG1-LAN-TP-Base.thumb.jpg]]
+| [[REG1-LAN-TP-Base]]<br />REG1 Basismodul LAN+TP
+| Private Beta
 | [[OpenKNX-REG1|REG1]]
-| [https://github.com/OpenKNX/OAM-LogicModule/releases LogicModule]  (>= 3.1.3)<br />
-[https://github.com/OpenKNX/OAM-PresenceModule/releases PresenceModule] (>= 3.1.0)
+| [https://github.com/OpenKNX/OAM-IP-Router IP-Router] <br>
+[https://github.com/OpenKNX/OAM-SmartHomeBridge SmartHomeBridge] (planned)<br>
+[https://github.com/OpenKNX/OAM-Sonos Sonos] (planned)<br>
+[https://github.com/OpenKNX/OAM-InternetServices InternetServices] (planned)<br>
 | [[Bezugsquelle-Ing-Dom|Ing-Dom]]
 |-
-| colspan="5" |KNX-IP Reiheneinbaugerät für 35mm Hutschiene. Ideale Basis für Applikationen mit hohem Datenaufkommen und ohne IO-Bedarf. Auch für Anwendung abseits KNX anwendbar.
-|-
-| rowspan="2" | [[media/devices/REG1-Eth-V1.thumb.jpg]]
-| [[REG1-Eth]]
-| Public Beta
-| [[OpenKNX-REG1|REG1]]
-| [https://github.com/OpenKNX/OAM-IP-Router IP-Router]
-| [[Bezugsquelle-Ing-Dom|Ing-Dom]]
-|-
-| colspan="5" |KNX-TP Reiheneinbaugerät für 35mm Hutschiene und REG1-App-Eth Erweiterung mit 10/100Base-T Ethernet. Komplett busversorgt. Ideale Basis für Interoperabilität zwischen KNX und IP-Welt.
+| colspan="5" |KNX-TP1 Reiheneinbaugerät für 35mm Hutschiene. Ideale Basis für Applikationen mit keinem oder wenig IO-Bedarf. ‎<br />
+1x 4Pin Sensoranschluss UART/I2C incl. 3.3V Versorgung auf steckbarer 3.5mm Schraubklemme
 |-
 | rowspan="2" | [[media/devices/REG1-Dali.thumb.jpg]]
-| [[REG1-Dali]]
+| [[REG1-Dali]]<br />REG1 Dali Gateway
 | Public Beta
 | [[OpenKNX-REG1|REG1]]
 | [https://github.com/OpenKNX/GW-REG1-Dali GW-REG1-Dali]
@@ -80,7 +74,7 @@ Rückseite: 4 Binäreingänge, Anschlussmöglichkeit für abgesetzten Temp/Feuch
 | colspan="5" |KNX-TP Reiheneinbaugerät für 35mm Hutschiene und REG1-App-Dali Erweiterung für den Einsatz als KNX / Dali Gateway.
 |-
 | rowspan="2" | [[media/devices/REG1-SEN-Multi.thumb.jpg]]
-| [[REG1-SEN-Multi]]
+| [[REG1-SEN-Multi]]<br />REG1 Multisensor
 | Closed Beta
 | [[OpenKNX-REG1|REG1]]
 | [https://github.com/OpenKNX/OAM-Meter MeterModule] <br />
@@ -93,7 +87,7 @@ Rückseite: 4 Binäreingänge, Anschlussmöglichkeit für abgesetzten Temp/Feuch
 3x galvanisch getrennte Binäreingänge für potentialfreie Kontakte (S0, Taster, Magnetkontakte etc..) auf steckbarer 3.5mm Schraubklemme
 |-
 | rowspan="2" | [[media/devices/REG1-SA-4xSELV.thumb.jpg]]
-| [[REG1-SA-4xSELV]]
+| [[REG1-SA-4xSELV]]<br />REG1 Schaltaktor 4xSELV
 | Closed Beta
 | [[OpenKNX-REG1|REG1]]
 | [https://github.com/OpenKNX/OAM-SwitchActuator SwitchActuator ] (planned)
@@ -102,6 +96,25 @@ Rückseite: 4 Binäreingänge, Anschlussmöglichkeit für abgesetzten Temp/Feuch
 | colspan="5" |KNX-TP Reiheneinbaugerät für 35mm Hutschiene und Schaltaktor-Erweiterungsplatine.<br />
 1x 4Pin Sensoranschluss UART/I2C incl. 3.3V Versorgung auf steckbarer 3.5mm Schraubklemme<br />
 4x bistabile Wechsler-Relais (NC, NO, COM) für SELV-Stromkreise (2A bis 30VDC, 1A bis 50VAC) auf steckbarer 3.5mm Schraubklemme<br />
+|-
+| rowspan="2" | [[media/devices/REG1-Base-IP.thumb.jpg]]
+| [[REG1-Base-IP]]<br/>REG1 Basismodul IP
+| Deprecated
+| [[OpenKNX-REG1|REG1]]
+| [https://github.com/OpenKNX/OAM-LogicModule/releases LogicModule]  (>= 3.1.3)<br />
+[https://github.com/OpenKNX/OAM-PresenceModule/releases PresenceModule] (>= 3.1.0)
+| [[Bezugsquelle-Ing-Dom|Ing-Dom]]
+|-
+| colspan="5" |KNX-IP Reiheneinbaugerät für 35mm Hutschiene. Ideale Basis für Applikationen mit hohem Datenaufkommen und ohne IO-Bedarf. Auch für Anwendung abseits KNX anwendbar.
+|-
+| rowspan="2" | [[media/devices/REG1-Eth-V1.thumb.jpg]]
+| [[REG1-Eth]]<br/>REG1 LAN Gateway
+| Deprecated
+| [[OpenKNX-REG1|REG1]]
+| [https://github.com/OpenKNX/OAM-IP-Router IP-Router]
+| [[Bezugsquelle-Ing-Dom|Ing-Dom]]
+|-
+| colspan="5" |KNX-TP Reiheneinbaugerät für 35mm Hutschiene und REG1-App-Eth Erweiterung mit 10/100Base-T Ethernet. Komplett busversorgt. Ideale Basis für Interoperabilität zwischen KNX und IP-Welt.
 |}
 
 === SMART-MF Geräte ===
