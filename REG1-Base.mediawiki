@@ -46,7 +46,7 @@ Es ist ein KNX-TP1 Reiheneinbaugerät für 35mm Hutschiene. Mit herausgeführtem
 
 
 [[https://github.com/OpenKNX/OpenKNX-REG1/blob/main/doc/Pictures/Assembly-Reg1-Base-V1/REG1-Base-V1_kit.jpg|width=400px]]
-<br>Diese Teile werden benötigt
+<br>Diese Teile werden benötigt - Bausatz auf Vollständigkeit prüfen. Ggf. sind Teile bereits gelötet.
 
 [[https://github.com/OpenKNX/OpenKNX-REG1/blob/main/doc/Pictures/Assembly-Reg1-Base-V1/REG1-Base-V1_Assembly01.jpg|width=400px]]
 <br>J100 - WAGO243-131 Lötstifte und J200 - Anschlkussklemme 1x4 RM3,5 wie abgebildet einlöten
