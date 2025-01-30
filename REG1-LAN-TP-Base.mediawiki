@@ -1,0 +1,45 @@
+== Beschreibung ==
+
+{|
+|-
+| KNX-TP Reiheneinbaugerät für 35mm Hutschiene mit 10/100Base-T Ethernet. Komplett busversorgt. Ideale Basis für Interoperabilität zwischen KNX und IP-Welt. <br><br>
+<br><br>
+| [[media/devices/REG1-LAN-TP-Base.thumb.jpg]]
+|}
+
+== Komponenten ==
+
+* [[REG1-ControllerESP]]
+* [[NanoBCU]] >= V02.00
+* [[REG1-Front-RGB]]
+* [[REG1-Case]]
+
+== Applications ==
+
+* [https://github.com/OpenKNX/OAM-IP-Router IP-Router]
+* [https://github.com/OpenKNX/OAM-SmartHomeBridge SmartHomeBridge] (planned)
+* [https://github.com/OpenKNX/OAM-Sonos Sonos] (planned)
+* [https://github.com/OpenKNX/OAM-InternetServices InternetServices] (planned)
+
+== Verfügbarkeit ==
+
+* Release unter [https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode.de CC-BY-NC-SA] nach Abschluss der Beta-Phase
+* Der [[REG1-ControllerESP]], die [[Nano-BCU]] sowie komplette SMD-bestückte Bausätze können erworben werden, siehe [[Bezugsquelle-Ing-Dom]]
+
+=== Stückliste ===
+* 1x REG1-ControllerESP, teilbestückt
+* 2x Wago 243-131 Lötstifte
+* 1x HanRun HR911105A RJ45 Buchse
+* 1x Busklemme rot/grau
+* 1x NanoBCU V2, 5130, Vcc2 = 3.3V
+* 1x FPC-Kabel 10polig RM0.5 gegenüber
+* 1x REG1-Front-RGB
+* 1x Reg1_CaseIP_Main_ESP_LAN_V01.20.stl
+* 1x Reg1_Case_SpringClamp_V01.11.stl
+* 1x Reg1_CaseIP_Cover_ESP_LAN_V01.20.stl
+* 1x REG1-Case-Front-Universal_RGB.stl
+* 4x Schraube DIN7982 2.2x6.5
+
+== Aufbau ==
+
+tbd
