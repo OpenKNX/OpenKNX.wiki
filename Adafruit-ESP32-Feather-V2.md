@@ -1,4 +1,3 @@
-# Adafruit ESP32 Feather V2 
 Das Board ist ein Standard-Development Board mit 8MB Flash und 2 MB PSRAM.
 Für IP Only Geräte kann das Board betrieben mit einem USB Netzteil ohne Zubehör betrieben werden.
 
