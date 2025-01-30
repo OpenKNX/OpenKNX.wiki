@@ -281,7 +281,7 @@ Dazu gibt es noch die Möglichkeit, bis zu 4 Binäreingänge (potentialfrei) fü
 |-
 ! Bild !! Name !! Status !! System !! Applications !! Quelle
 |-
-| rowspan="2" |  [[https://github.com/OpenKNX/OAM-SmartHomeBridge/blob/v1/doc/pic/FeatherV2-2.jpg|20px]]
+| rowspan="2" | [[media/devices/adafruit_feather_v2/Adafruit-Feather-V2-2-small.jpg]]
 | [[Adafruit-ESP32-Feather-V2|ADF-ESP32-FEATHER-V2]]
 | Public Beta
 |
