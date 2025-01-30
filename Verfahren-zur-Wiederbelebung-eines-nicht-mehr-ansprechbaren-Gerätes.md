@@ -1,6 +1,6 @@
 # Hintergrund
 
-Es gib Fälle, bei denen das Gerät nicht mehr antwortet. Meist passiert das nach dem flashen der Firmware, weil man z.B. eine falsche Firmware genommen hat. Oder nach dem Programmieren aus der ETS heraus, weil man im Logikmodul eine Endlosschleife gebaut hat. Oder weil man nicht die Sensoren angeschlossen hat, die man in der ETS-Parametrierung angegeben hat. Es handelt sich um seltene Ereignisse, aber sie kommen gelegentlich vor. Die folgenden Punkte beschreiben, wie man ein solches Gerät wieder zum Leben erweckt.
+Es gibt Fälle, bei denen das Gerät nicht mehr antwortet. Meist passiert das nach dem flashen der Firmware, weil man z.B. eine falsche Firmware genommen hat. Oder nach dem Programmieren aus der ETS heraus, weil man im Logikmodul eine Endlosschleife gebaut hat. Oder weil man nicht die Sensoren angeschlossen hat, die man in der ETS-Parametrierung angegeben hat. Es handelt sich um seltene Ereignisse, aber sie kommen gelegentlich vor. Die folgenden Punkte beschreiben, wie man ein solches Gerät wieder zum Leben erweckt.
 
 
 ## Alle Geräte (Prozessorunabhängig)
