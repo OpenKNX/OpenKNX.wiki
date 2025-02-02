@@ -8,6 +8,11 @@ Die DALI-Funktion wird über eine REG1-Applikationsplatine mit Dali Schnittstell
 | [[media/devices/REG1-Dali.thumb.jpg]]
 |}
 
+== Versionen ==
+
+Das OpenKNX Dali Gateway exisitiert in der Version V01.00 und V01.20.<br>
+
+
 == Komponenten ==
 
 * [[REG1-Controller2040]] V1
