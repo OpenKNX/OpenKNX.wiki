@@ -11,7 +11,13 @@ Die DALI-Funktion wird über eine REG1-Applikationsplatine mit Dali Schnittstell
 == Versionen ==
 
 Das OpenKNX Dali Gateway exisitiert in der Version V01.00 und V01.20.<br>
-
+Die Versionen laufen mit der selben Firmware / Applikation und unterscheiden sich in Gehäusedetails sowie der Dali-Applikations-PCB.<br>
+=== Änderungen V01.20 ===
+* neues Design der Frontpartie mit größere LED-Aussparungen
+* Abschirmung der LEDs im Gehäuse
+* Verwendung einer Federklemme für besseren Halt auf der Hutschiene
+* Verwendung der neuen REG1-App-2xDALI (nur ein DALI-Kanal wird genutzt)
+* Aufkleber
 
 == Komponenten ==
 
@@ -32,6 +38,7 @@ Das OpenKNX Dali Gateway exisitiert in der Version V01.00 und V01.20.<br>
 * Das KiCAD Projekt der REG1-App-Dali ist unter der freien [https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode.de CC-BY-NC-SA] verfügbar.
 * Das KiCAD Projekt der REG1-App-2xDALI ist unter der freien [https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode.de CC-BY-NC-SA] verfügbar.
 * Die STL-Gehäusedaten sind unter der freien [https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode.de CC-BY-NC-SA] verfügbar.
+* siehe [https://github.com/OpenKNX/OpenKNX-REG1/tree/main OpenKNX-REG1 Repository]
 * Der [[REG1-Controller2040]], die [[NanoBCU]] sowie komplette SMD-bestückte Bausätze können erworben werden, siehe [[Bezugsquelle-Ing-Dom]]
 
 == Stückliste ==
@@ -70,7 +77,7 @@ Das OpenKNX Dali Gateway exisitiert in der Version V01.00 und V01.20.<br>
 * 1x Aufkleber REG1-Dali_Label.png
 
 == Aufbau ==
-
+Hinweis: der Aufbau zeigt die Version V01.00. Der Aufbau der V01.20 erfolgt analog.
 
 [[https://github.com/OpenKNX/OpenKNX-REG1/blob/main/doc/Pictures/Assembly-REG1-Dali/REG1-Dali_kit.jpg|width=400px]]
 <br>Diese Teile werden benötigt
