@@ -3,7 +3,7 @@
 {|
 |-
 | Das REG1-Dali ist ein KNX-TP1 Reiheneinbaugerät für 35mm Hutschiene im [[OpenKNX-REG1]] System.<br><br>
-Die DALI-Funktion wird über die REG1-App-Dali realisiert.
+Die DALI-Funktion wird über eine REG1-Applikationsplatine mit Dali Schnittstelle realisiert.
 
 | [[media/devices/REG1-Dali.thumb.jpg]]
 |}
@@ -12,11 +12,11 @@ Die DALI-Funktion wird über die REG1-App-Dali realisiert.
 
 * [[REG1-Controller2040]] V1
 * [[NanoBCU]] >= V02.00
-* REG1-App-Dali (https://github.com/OpenKNX/GW-REG1-Dali/tree/master/Hardware/REG1-App-Dali)
+* [https://github.com/OpenKNX/OpenKNX-REG1/tree/main/hardware/EDA-Files/REG1-App-Dali REG1-App-Dali] oder [https://github.com/OpenKNX/OpenKNX-REG1/tree/main/hardware/EDA-Files/REG1-App-2xDALI REG1-App-2xDALI]
 * [[REG1-Front-Universal]] V1
 * [[REG1-Case]] V1
 
-== Applications ==
+== OpenKNX Applikationen ==
 
 * https://github.com/OpenKNX/GW-REG1-Dali
 
@@ -25,10 +25,13 @@ Die DALI-Funktion wird über die REG1-App-Dali realisiert.
 
 * Das KiCAD Projekt der REG1-Front-Universal ist unter der freien [https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode.de CC-BY-NC-SA] verfügbar.
 * Das KiCAD Projekt der REG1-App-Dali ist unter der freien [https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode.de CC-BY-NC-SA] verfügbar.
-* Die Gehäusedaten sind unter der freien [https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode.de CC-BY-NC-SA] verfügbar.
+* Das KiCAD Projekt der REG1-App-2xDALI ist unter der freien [https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode.de CC-BY-NC-SA] verfügbar.
+* Die STL-Gehäusedaten sind unter der freien [https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode.de CC-BY-NC-SA] verfügbar.
 * Der [[REG1-Controller2040]], die [[NanoBCU]] sowie komplette SMD-bestückte Bausätze können erworben werden, siehe [[Bezugsquelle-Ing-Dom]]
 
-=== Stückliste ===
+== Stückliste ==
+
+=== Geräteversion V01.00 ===
 * 1x REG1-Controller2040 V1, SMD teilbestückt
 * 2x Wago 243-131 Lötstifte
 * 1x Busklemme rot/grau
@@ -36,12 +39,30 @@ Die DALI-Funktion wird über die REG1-App-Dali realisiert.
 * 1x FPC-Kabel 10polig RM0.5 gegenüber
 * 1x REG1-Front-Universal V1
 * Reg1_Case_Main_wDali_noIO_V01.00.stl
+* Reg1_Case_SpringClamp.stp
 * Reg1_Case_Cover_wDali_noDebug_noIO_V01.00.stl
 * REG1-Case-Front-Universal_V01.00_Dali.3mf
 * 4x Schraube DIN7982 2.2x6.5
 * 1x REG1-App-Dali, SMD teilbestückt
 * 1x Anschlussklemme 1x4 RM3.5 KF2EDGR-3.5-4P
 * 1x steckbare Schraubklemme 1x4 RM3.5 KF2EDGK-3.5-4P
+
+
+=== Geräteversion V01.20 ===
+* 1x REG1-Controller2040 V1, SMD teilbestückt
+* 2x Wago 243-131 Lötstifte
+* 1x Busklemme rot/grau
+* 1x NanoBCU V2
+* 1x FPC-Kabel 10polig RM0.5 gegenüber
+* 1x REG1-Front-Universal V1
+* Reg1_Case_Main_wDali_noIO_V01.20.stl
+* Reg1_Case_Cover_wDali_wDebug_noIO_V01.20.stl
+* REG1-Case-Front-Universal_RGB_V01.20.stl
+* 4x Schraube DIN7982 2.2x6.5
+* 1x REG1-App-2xDALI, SMD teilbestückt
+* 1x Anschlussklemme 1x4 RM3.5 KF2EDGR-3.5-4P
+* 1x steckbare Schraubklemme 1x4 RM3.5 KF2EDGK-3.5-4P
+* 1x Aufkleber REG1-Dali_Label.png
 
 == Aufbau ==
 
