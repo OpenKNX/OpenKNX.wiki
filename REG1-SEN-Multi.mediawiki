@@ -53,22 +53,31 @@
 [[https://github.com/OpenKNX/OpenKNX-REG1/blob/main/doc/Pictures/Assembly-REG1-SEN-Multi/REG1-SEN-Multi_kit.jpg|width=400px]]
 <br>Diese Teile werden benötigt
 
-[[https://github.com/OpenKNX/OpenKNX-REG1/blob/main/doc/Pictures/Assembly-Reg1-Base-V1/REG1-Base-V1_Assembly01.jpg|width=400px]]
-<br>J100 - WAGO243-131 Lötstifte und J200 - Anschlkussklemme 1x4 RM3,5 wie abgebildet einlöten
+[[https://github.com/OpenKNX/OpenKNX-REG1/blob/main/doc/Pictures/Assembly-REG1-SEN-Multi/REG1-SEN-Multi_Assembly01.jpg|width=400px]]
+<br>Frontplatine mit dem Controller-PCB verbinden und zum Funktionstest per USB passende FW aufspielen und Funktion der Progtaste testen. Front dann wieder abstecken.
 
-[[https://github.com/OpenKNX/OpenKNX-REG1/blob/main/doc/Pictures/Assembly-Reg1-Base-V1/REG1-Base-V1_Assembly02.jpg|width=400px]] [[https://github.com/OpenKNX/OpenKNX-REG1/blob/main/doc/Pictures/Assembly-Reg1-Base-V1/REG1-Base-V1_Assembly03.jpg|width=400px]]
-<br>NanoBCU V2 wie abgebildet in den Slot einlegen. Damit die BCU im exakten 90° Winkel eingelötet wird, kann die Frontabdeckung benutzt werden.
+[[https://github.com/OpenKNX/OpenKNX-REG1/blob/main/doc/Pictures/Assembly-REG1-SEN-Multi/REG1-SEN-Multi_Assembly10.jpg|width=400px]] [[https://github.com/OpenKNX/OpenKNX-REG1/blob/main/doc/Pictures/Assembly-REG1-SEN-Multi/REG1-SEN-Multi_Assembly11.jpg|width=400px]]
+<br>Stecker J100 und J200 einlöte, Pads für die Nano BCU V2 wie abgebildet verzinnen.
 
-[[https://github.com/OpenKNX/OpenKNX-REG1/blob/main/doc/Pictures/Assembly-Reg1-Base-V1/REG1-Base-V1_Assembly04.jpg|width=400px]]
-<br>Es wird empfohlen erst eine Verbindung zu löten und anschließend die Ausrichtung zu kontrollieren und ggf. nachzuarbeiten. Dann alle 14 Pads verlöten.
+[[https://github.com/OpenKNX/OpenKNX-REG1/blob/main/doc/Pictures/Assembly-REG1-SEN-Multi/REG1-SEN-Multi_Assembly20.jpg|width=400px]] [[https://github.com/OpenKNX/OpenKNX-REG1/blob/main/doc/Pictures/Assembly-REG1-SEN-Multi/REG1-SEN-Multi_Assembly21.jpg|width=400px]]
+<br>die BCU mit geeigneter Unterlage im rechten Winkel ausrichten. Es wird empfohlen erst eine Verbindung zu löten und anschließend die Ausrichtung zu kontrollieren und ggf. nachzuarbeiten. Dann alle Pads verlöten.<br>
 
-[[https://github.com/OpenKNX/OpenKNX-REG1/blob/main/doc/Pictures/Assembly-Reg1-Base-V1/REG1-Base-V1_Assembly05.jpg|width=400px]] [[https://github.com/OpenKNX/OpenKNX-REG1/blob/main/doc/Pictures/Assembly-Reg1-Base-V1/REG1-Base-V1_Assembly06.jpg|width=400px]]
-<br>Das FPC-Kabel wie abgebildet mit Front und Controller verbinden. Die Stecker müssen entriegelt und anschließend wieder verriegelt werden. 
+[[https://github.com/OpenKNX/OpenKNX-REG1/blob/main/doc/Pictures/Assembly-REG1-SEN-Multi/REG1-SEN-Multi_Assembly22.jpg|width=400px]]
+<br>KNX und Front anschließen und testhalber das Gerät mit PA und Applikation programmieren. KNX und Front wieder entfernen.
 
-[[https://github.com/OpenKNX/OpenKNX-REG1/blob/main/doc/Pictures/Assembly-Reg1-Base-V1/REG1-Base-V1_Assembly07.jpg|width=400px]] [[https://github.com/OpenKNX/OpenKNX-REG1/blob/main/doc/Pictures/Assembly-Reg1-Base-V1/REG1-Base-V1_Assembly08.jpg|width=400px]]
-<br>Front und Controller wie abgebildet in das Gehäuse einlegen, anschließend die Frontabdeckung einsetzen.
+[[https://github.com/OpenKNX/OpenKNX-REG1/blob/main/doc/Pictures/Assembly-REG1-SEN-Multi/REG1-SEN-Multi_Assembly30.jpg|width=400px]] [[https://github.com/OpenKNX/OpenKNX-REG1/blob/main/doc/Pictures/Assembly-REG1-SEN-Multi/REG1-SEN-Multi_Assembly31.jpg|width=400px]] [[https://github.com/OpenKNX/OpenKNX-REG1/blob/main/doc/Pictures/Assembly-REG1-SEN-Multi/REG1-SEN-Multi_Assembly32.jpg|width=400px]]
+<br>Stecker und Pinleiste der Applikationsplatine wie abgebildet verlöten.
 
-[[https://github.com/OpenKNX/OpenKNX-REG1/blob/main/doc/Pictures/Assembly-Reg1-Base-V1/REG1-Base-V1_Assembly09.jpg|width=400px]]
-<br>Den Gehäusedeckel schließen und die Schrauben mit mit Gefühl anziehen.
+[[https://github.com/OpenKNX/OpenKNX-REG1/blob/main/doc/Pictures/Assembly-REG1-SEN-Multi/REG1-SEN-Multi_Assembly40.jpg|width=400px]] [[https://github.com/OpenKNX/OpenKNX-REG1/blob/main/doc/Pictures/Assembly-REG1-SEN-Multi/REG1-SEN-Multi_Assembly41.jpg|width=400px]] 
+<br>App und Controller wie abgebildet ins Gehäuse einlegen und ausrichten. 2 Pins vorsichtig verlöten. Dabei auf Abstand zum Gehäuse und minimale Lötzeit achten, damit sich das Gehäuse nicht verformt.
+
+[[https://github.com/OpenKNX/OpenKNX-REG1/blob/main/doc/Pictures/Assembly-REG1-SEN-Multi/REG1-SEN-Multi_Assembly42.jpg|width=400px]] [[https://github.com/OpenKNX/OpenKNX-REG1/blob/main/doc/Pictures/Assembly-REG1-SEN-Multi/REG1-SEN-Multi_Assembly43.jpg|width=400px]] 
+<br>App und Controller herausnehmen und alle Pins gut verlöten.
+
+[[https://github.com/OpenKNX/OpenKNX-REG1/blob/main/doc/Pictures/Assembly-REG1-SEN-Multi/REG1-SEN-Multi_Assembly50.jpg|width=400px]] [[https://github.com/OpenKNX/OpenKNX-REG1/blob/main/doc/Pictures/Assembly-REG1-SEN-Multi/REG1-SEN-Multi_Assembly50.jpg|width=400px]] 
+<br>Front und Controller verbinden, und mit App wie abgebildet in das Gehäuse einlegen, anschließend die Frontabdeckung einsetzen. Anschließend den Deckel schließen und verschrauben.
+
+[[https://github.com/OpenKNX/OpenKNX-REG1/blob/main/doc/Pictures/Assembly-REG1-SEN-Multi/REG1-SEN-Multi_Assembly60.jpg|width=400px]] [[https://github.com/OpenKNX/OpenKNX-REG1/blob/main/doc/Pictures/Assembly-REG1-SEN-Multi/REG1-SEN-Multi_Assembly61.jpg|width=400px]] 
+<br>Aufkleber wie abgebildet aufkleben, wenn gewünscht die USB-Buchse mit einem scharfen Messer ausschneiden.
 
 Anschließend kann per USB eine kompatible Applikation geladen werden. KNX und USB dürfen nicht gleichzeitig ohne Isolator angeschlossen werden.
