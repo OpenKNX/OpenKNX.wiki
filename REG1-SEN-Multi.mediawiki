@@ -10,10 +10,16 @@
 | [[media/devices/REG1-SEN-Multi.thumb.jpg]]
 |}
 
+
+== Versionen ==
+
+* V01.20 - erste Version
+
+
 == Komponenten ==
 
 * [[REG1-Controller2040]] V1
-* [[NanoBCU]] >= V02.00, VCC2 = 5V
+* [[NanoBCU]] >= V02.00, NCN5130, VCC2 = 5V
 * [[REG1-Front-Universal]] V1
 * [[REG1-Case]] V1
 
