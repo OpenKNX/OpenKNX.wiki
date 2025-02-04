@@ -7,7 +7,7 @@
 2x 4Pin Sensoranschluss UART/I2C incl. 3.3V Versorgung RJ10/RJ22<br>
 3x galvanisch getrennte Binäreingänge für potentialfreie Kontakte (S0, Taster, Magnetkontakte etc..) auf steckbarer 3.5mm Schraubklemme 
 
-| [[media/devices/REG1-Base-V1.thumb.jpg]]
+| [[media/devices/REG1-SEN-Multi.thumb.jpg]]
 |}
 
 == Komponenten ==
