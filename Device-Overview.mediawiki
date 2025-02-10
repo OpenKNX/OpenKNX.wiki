@@ -263,7 +263,7 @@ Dazu gibt es noch die Möglichkeit, bis zu 4 Binäreingänge (potentialfrei) fü
 | [https://github.com/OpenKNX/OAM-BinaryInput OAM-BinaryInput]
 | [https://www.ab-smarthouse.com/produkt/openknx-binaereingang-16-fach-6-te/ AB-SmartHouse]
 |-
-| colspan="5" |16-fach Binäreingang im 6 TE Schaltschrankgehäuse (potentialfrei, 10-30 VDC, 230 VAC)
+| colspan="5" |16-fach Binäreingang im 6 TE Schaltschrankgehäuse (potentialfrei, 10-30 VDC, 230 VAC).
 |-
 | rowspan="2" | [[media/devices/AB-SmartHouse-HeatingActuator.thumb.jpg]]
 | Heizungsaktor 12-fach, 6 TE
@@ -272,7 +272,7 @@ Dazu gibt es noch die Möglichkeit, bis zu 4 Binäreingänge (potentialfrei) fü
 | [https://github.com/OpenKNX/OAM-HeatingActuator OAM-HeatingActuator]
 | [https://www.ab-smarthouse.com/produkt/openknx-heizungsaktor-12-fach-6-te/ AB-SmartHouse]
 |-
-| colspan="5" |16-fach Binäreingang im 6 TE Schaltschrankgehäuse (potentialfrei, 10-30 VDC, 230 VAC)
+| colspan="5" |12-fach Heizungsaktor im 6 TE Schaltschrankgehäuse für elektro-motorische Stellantriebe.
 |-
 | rowspan="2" | [[media/devices/AB-SmartHouse-BinaryClock.thumb.jpg]]
 | Binär-Wanduhr
