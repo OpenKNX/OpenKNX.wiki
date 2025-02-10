@@ -270,12 +270,21 @@ Eine OpenKNX Applicationen besteht aus einer Produktdatenbank (knxprod) sowie ei
 
 |-
 | rowspan="2" | 0xA605
-| <b>Binary Input</b>
-| Public Beta
+| <b>Binäreingang</b>
+| Release
 | [https://github.com/OpenKNX/OAM-BinaryInput OAM-BinaryInput]
 | [https://www.ab-smarthouse.com/produkt/openknx-binaereingang-16-fach-6-te/ Binäreingang 16-fach, 6 TE]
 |-
 | colspan="4" |16-fach Binäreingang für 6 TE Schaltschrank-Einbau (potentialfrei, 10-30 VDC, 230 VAC).
+
+|-
+| rowspan="2" | 0xA606
+| <b>Heizungsaktor</b>
+| Public Beta
+| [https://github.com/OpenKNX/OAM-HeatingActuator OAM-HeatingActuator]
+| [https://www.ab-smarthouse.com/produkt/openknx-heizungsaktor-12-fach-6-te/ Heizungsaktor 12-fach, 6 TE]
+|-
+| colspan="4" |12-fach Heizungsaktor im 6 TE Schaltschrankgehäuse für elektro-motorische Stellantriebe.
 
 
 <!-- ############################## cornelius-koepp 0xAC ############################## -->
