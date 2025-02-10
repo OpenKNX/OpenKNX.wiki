@@ -20,7 +20,9 @@ Wir haben uns auf die Nutzung des Bereiches 0xA000 to 0xAFFF geeinigt:
 <tr><td>0xAC00 to 0xACFF</td><td>44032 to 44287</td><td><a href="https://github.com/cornelius-koepp">cornelius-koepp</a></td></tr>
 <tr><td>0xAE00 to 0xAE28</td><td>44544 to 44584</td><td><a href="https://github.com/ginkel">ginkel</a></td></tr>
 <tr><td>0xAE29 to 0xAE69</td><td>44585 to 44649</td><td><a href="https://github.com/mgeramb">mgeramb</a></td></tr>
+<!-- Platzhalter für Erweiterung: <tr><td>0xAE6A to 0xAE7F</td> -->
 <tr><td>0xAEA0 to 0xAEAF</td><td>44704 to 44719</td><td>Marco L</td></tr>
+<!-- Platzhalter für Erweiterung: <tr><td>0xAEB0 to 0xAEBF</td><td>44720 to 44735</td><td>Marco L</td></tr> -->
 <tr><td colspan="3"></td></tr>
 <tr><td>0xAF00 to 0xAFFF</td><td>44800 to 45055</td><td>No public usage</td></tr>
 </table>
