@@ -45,18 +45,30 @@ https://github.com/OpenKNX/OAM-PresenceModule/blob/main/doc/Applikationbeschreib
 
 == Assembly ==
 
-* U1: Raspberry Pi Pico MCU Board.
-* GN1: [[NanoBCU]] or MicroBCU connected with 2.54 pin headers
-* J1: KNX-Connector pins (Reichelt: WAGO 243-131)
-* SW1-2(*1),3-4(*2): SMD push button 3.3x2.5 (e.g. XUNPU TS-1089S-02526)
-* C1(*1)/C2(*2): 0805 SMD MLCC 330pF
-* R1(*1)/R4(*2): 0805 SMD resistor 2k2
-* R2(*1)/R5(*2): 0805 SMD resistor 220
-* R3(*1)/R6(*2): 0805 SMD resistor 1k
-* D1(*1)/D3(*2): 0805 LED e.g Reichelt SMD-LED 0805 RT (mostly on the top side of the LED, cathode (-) is marked green. This side must be oriented to the closed side of the printed U around the footprint)
-* D2: SMAJ40CA (optional, recommend if there is no SMAJ40CA on the BCU)
-
-Buttons and program-LED can be placed on front- (*1) or back-side (*2).
+{| class="wikitable"
+|-
+! style="text-align:center;" | Buttons and Program-LED on Front !! style="text-align:center;" | Buttons and Program-LED on Back !! Part
+|-
+| colspan="2" style="text-align:center;" | U1 || Raspberry Pi Pico MCU Board
+|-
+| colspan="2" style="text-align:center;" | GN1 || [[NanoBCU]] or MicroBCU connected with 2.54 pin headers
+|-
+| colspan="2" style="text-align:center;" | J1 || KNX-Connector pins (Reichelt: WAGO 243-131)
+|-
+| style="text-align:center;" | SW1, SW2 || style="text-align:center;" | SW3, SW4 || SMD push button 3.3x2.5 (e.g. XUNPU TS-1089S-02526)
+|-
+| style="text-align:center;" | C1 || style="text-align:center;" | C2 || 0805 SMD MLCC 330pF
+|-
+| style="text-align:center;" | R1 || style="text-align:center;" | R4 || 0805 SMD resistor 2k2
+|-
+| style="text-align:center;" | R2 || style="text-align:center;" | R5 || 0805 SMD resistor 220
+|-
+| style="text-align:center;" | R3 || style="text-align:center;" | R6 || 0805 SMD resistor 1k
+|-
+| style="text-align:center;" | D1 || style="text-align:center;" | D3 || 0805 LED e.g Reichelt SMD-LED 0805 RT (mostly on the top side of the LED, cathode (-) is marked green. This side must be oriented to the closed side of the printed U around the footprint) 
+|-
+| colspan="2" style="text-align:center;" | D2 || SMAJ40CA (optional, recommend if there is no SMAJ40CA on the BCU)
+|}
 
 == Case ==
 
