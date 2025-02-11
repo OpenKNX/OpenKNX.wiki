@@ -47,7 +47,9 @@ https://github.com/OpenKNX/OAM-PresenceModule/blob/main/doc/Applikationbeschreib
 
 {| class="wikitable"
 |-
-! style="text-align:center;" | Buttons and Program-LED on Front !! style="text-align:center;" | Buttons and Program-LED on Back !! Part
+! colspan="2" | Buttons and Program-LED Position !! colspan="2" style="text-align:center;" | 
+|-
+! style="text-align:center;" | on Front !! style="text-align:center;" | on Back !! Part
 |-
 | colspan="2" style="text-align:center;" | U1 || Raspberry Pi Pico MCU Board
 |-
