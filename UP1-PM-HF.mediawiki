@@ -1,0 +1,45 @@
+== Beschreibung ==
+
+{|
+|-
+| KNX-TP1 Unterputz-Präsenmelder für die Montage auf 60mm UP-Dosen und Integration in 55mm Programme.<br>
+Front: HLK-LD2420 HF/Radarsensor, VEML7700 Lichtsensor, TOF400 Entfernungsmesser für Lichtschrankenfunktion, Touch-Taste und Status-LED (RGB)<br>
+Rückseite: 4 Binäreingänge, Anschlussmöglichkeit für abgesetzten Temp/Feuchte-Sensor (z.B. SHT31) <br><br>
+<br><br>
+| [[media/devices/UP1-PM-HF.thumb.jpg]]
+|}
+
+== Komponenten ==
+
+* UP1 PM HF Basisplatine
+* [[NanoBCU]] >= V02.00, NCN5130, VCC2 = 3.3V
+
+== Applications ==
+
+* [https://github.com/OpenKNX/OAM-SensorModule SensorModule] (>= 4.1.6) 
+
+== Verfügbarkeit ==
+
+* Release unter [https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode.de CC-BY-NC-SA] nach Abschluss der Beta-Phase
+* diverse Einzelteile sowie komplette SMD-bestückte Bausätze können erworben werden, siehe [[Bezugsquelle-Ing-Dom]]
+
+=== Stückliste ===
+* 1x UP1-PM-HF, teilbestückt
+* 2x Wago 243-131 Lötstifte
+* 1x Busklemme rot/grau
+* 1x Stiftleiste SMD 1x7
+* 1x NanoBCU V2, 5130, Vcc2 = 3.3V
+* Elko
+* SMD Buchsenleiste 01x
+* SMD Buchsenleiste 02x
+
+
+== Aufbau ==
+
+<br>Diese Teile werden benötigt
+
+
+
+
+Anschließend kann per USB eine kompatible Applikation geladen werden. KNX und USB dürfen nicht gleichzeitig ohne Isolator angeschlossen werden.
+
