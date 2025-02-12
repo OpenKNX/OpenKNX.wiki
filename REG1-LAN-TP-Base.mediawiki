@@ -42,4 +42,20 @@
 
 == Aufbau ==
 
-tbd
+<br>Diese Teile werden benötigt
+
+<br>Frontplatine mit dem Controller-PCB verbinden und zum Funktionstest per USB passende FW aufspielen<br>
+Funktionstest (mit angestecktem USB) durchführen:<br>
+- die "IP" LED sollte bei eingestecktem Ethernet grün oder gelb leuchten<br>
+- die Prog-LED sollte beim drücken der Progtaste den Zustand wechseln<br>
+nach erfolgreichem Funktonstest Frontplatine incl. Kabel sowie Ethernet wieder abstecken.<br>
+
+<br>Pads für die Nano BCU V2 wie abgebildet verzinnen.
+
+<br>die BCU mit geeigneter Unterlage im rechten Winkel ausrichten. Es wird empfohlen erst eine Verbindung zu löten und anschließend die Ausrichtung zu kontrollieren und ggf. nachzuarbeiten. Dann alle Pads verlöten.<br>
+
+<br>Front und Controller verbinden, und wie abgebildet in das Gehäuse einlegen, anschließend die Frontabdeckung einsetzen. Anschließend den Deckel schließen und verschrauben.
+
+Anschließend kann per USB eine kompatible Applikation geladen werden. KNX und USB dürfen nicht gleichzeitig ohne Isolator angeschlossen werden.<br>
+Sofern ein USB-Isolator zum zeitgleichem Anschluss verwendet wird, ist zwingend zuerste KNX, und dann USB zu verbinden.
+
