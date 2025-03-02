@@ -40,19 +40,13 @@
 
 Hinweis: Zwischendurch sollte immer wieder, vor jeder finalen Fixierung, die Passung im Gehäuse geprüft werden. Den Deckel erst montieren, wenn alles abgeschlossen ist.
 
-1. ProgButton anlöten (vor dem Xiao in Schritt 3, der blockiert den Zugang von der Seite)
-
-2. KNX-Pins - Pins in Bus-Klemme stecken, Busklemme in Deckel stecken und Platine in die Nut vom Deckel stecken. Ausrichten, so dass Deckel-Front orthogonal zur Platine sitzt. Die Pins liegen dabei u.U. nicht direkt auf der Platine auf. Mit reichlich Lötzinn befestigen, so dass eine mechanisch stabile Verbindung entsteht. Bemerkung: Richtig kontrollieren kann man den Sitz erst mit dem Xiao drauf im nächsten Schritt. Erst dann ist klar, ob es wirklich passt
-
-3. Xiao auf Oberseite festlöten, beginnend mit einer Ecke, dann noch mal kontrollieren: Testweise ins Gehäuse stecken, ohne den Deckel schon einzurasten. Fall es nicht passt müssten ggf. auch die KNX-Pins nachjustiert werden
-
-4. Xiao-Debug durchkontaktieren - die sitzen u.U. nicht mittig
-
-5. Connector für Kabelpeitsche löten: Zunächst seitlich anlöten, wenn Ausrichtung passt dann auch die kleinen Pins. Anschließend auf Kurzschlüsse prüfen, bevor mit dem nächsten Schritt fortgesetzt wird.
-
-6. BCU-Stiftleiste einlöten
-
-7. BCU flach auflöten - Höhe im Gehäuse beachten! Zum Positionieren zweilagig Papier unterlegen als Abstandhalter.
+# ProgButton anlöten (vor dem Xiao in Schritt 3, der blockiert den Zugang von der Seite)
+# KNX-Pins - Pins in Bus-Klemme stecken, Busklemme in Deckel stecken und Platine in die Nut vom Deckel stecken. Ausrichten, so dass Deckel-Front orthogonal zur Platine sitzt. Die Pins liegen dabei u.U. nicht direkt auf der Platine auf. Mit reichlich Lötzinn befestigen, so dass eine mechanisch stabile Verbindung entsteht. Bemerkung: Richtig kontrollieren kann man den Sitz erst mit dem Xiao drauf im nächsten Schritt. Erst dann ist klar, ob es wirklich passt
+# Xiao auf Oberseite festlöten, beginnend mit einer Ecke, dann noch mal kontrollieren: Testweise ins Gehäuse stecken, ohne den Deckel schon einzurasten. Fall es nicht passt müssten ggf. auch die KNX-Pins nachjustiert werden
+# Xiao-Debug durchkontaktieren - die sitzen u.U. nicht mittig
+# Connector für Kabelpeitsche löten: Zunächst seitlich anlöten, wenn Ausrichtung passt dann auch die kleinen Pins. Anschließend auf Kurzschlüsse prüfen, bevor mit dem nächsten Schritt fortgesetzt wird.
+# BCU-Stiftleiste einlöten
+# BCU flach auflöten - Höhe im Gehäuse beachten! Zum Positionieren zweilagig Papier unterlegen als Abstandhalter.
 
 
 Anschließend kann per USB eine kompatible Applikation geladen werden. KNX und USB dürfen nicht gleichzeitig ohne Isolator angeschlossen werden.
