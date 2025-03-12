@@ -215,7 +215,7 @@ Dazu gibt es noch die Möglichkeit, bis zu 4 Binäreingänge (potentialfrei) fü
 | Fingerprint-Leser
 | Release
 | RP2040
-| [https://github.com/OpenKNX/OAM-Fingerprint OAM-Fingerprint]
+| [https://github.com/OpenKNX/OAM-AccessControl OAM-AccessControl]
 | [https://www.ab-smarthouse.com/produkt/openknx-fingerprint-leser/ AB-SmartHouse]
 |-
 | colspan="5" |Fingerprint-Leser für Zutrittskontrolle mit Synchronisationsmöglichkeit der Fingerdaten zwischen verschiedenen Lesegeräten über den Bus.
