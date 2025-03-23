@@ -49,6 +49,14 @@ This list is not yet complete! Please contribute, at least with your own modules
 |-
 | OFM || . || . || X || ? ||(X)|| GEN || Alpha || [https://github.com/cornelius-koepp/ cornelius-koepp] 
 |-
+| OFM || . || . || X || ? ||(X)|| APP || DEV || [https://github.com/cornelius-koepp/ cornelius-koepp] 
+|-
+| OFM || . || . || X || ? ||(X)|| GAC || DEV || [https://github.com/cornelius-koepp/ cornelius-koepp] 
+|-
+| OFM || . || . || X || ? ||(X)|| GMC || DEV || [https://github.com/cornelius-koepp/ cornelius-koepp] 
+|-
+| OFM || . || . || X || ? ||(X)|| GEM || DEV || [https://github.com/cornelius-koepp/ cornelius-koepp] 
+|-
 | OFM || . || . || X || - || - || PDG || Alpha || [https://github.com/cornelius-koepp/ cornelius-koepp] 
 |-
 | OFM || . || . || X || - ||(X)|| HMG || Alpha || [https://github.com/cornelius-koepp/ cornelius-koepp] 
