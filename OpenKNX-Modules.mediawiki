@@ -64,6 +64,14 @@ This list is not yet complete! Please contribute, at least with your own modules
 | OFM || [https://github.com/OpenKNX/OFM-SensorModule SensorModule] || (I2C-) Sensormodul || ? || ? || ? || SENS || Prod. || [https://github.com/mumpf mumpf]
 |-
 | OFM || [https://github.com/OpenKNX/OFM-BinaryInput BinaryInput] || Binäreingänge || ? || ? || ? || BI || Prod. || [https://github.com/traxanos traxanos ]
+|-
+| . || . || GardenControl || ? || - || ? || BEM || ? || [https://github.com/Matsifi Matsifi] 
+|-
+| . || . || GardenControlRelais || ? || - || ? || REL || ? || [https://github.com/Matsifi Matsifi] 
+|-
+| . || . || InputADC || ? || - || ? || ADC || ? || [https://github.com/Matsifi Matsifi] 
+|-
+| . || . || Input_4_20mA || ? || - || ? || CUR || ? || [https://github.com/Matsifi Matsifi] 
 |}
 
 1) Keine offizielle Release verfügbar (eigenes Build ist notwendig), aber das Modul wurde bereits mit ESP32 getestet.
