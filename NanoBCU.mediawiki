@@ -34,7 +34,7 @@ Eine gerade oder gewinkelte 1x7 Stift- oder Buchsenleiste RM 2.54mm einlöten.
 * [https://github.com/OpenKNX/OpenKNX/blob/NanoBCU_V02.00/accessories/NanoBCU/doc/NanoBCU_V02.00_wSilk.stp 3D-Modell mit Schrift V02.00]
 * [https://github.com/OpenKNX/OpenKNX/blob/NanoBCU_V02.00/accessories/NanoBCU/doc/NanoBCU_V02.00_Bestueckungsplan.pdf Bestueckungsplan V02.00]
 
-* [https://github.com/OpenKNX/OpenKNX/tree/main/accessories/NanoBCU Docu-Repository]
+* [https://github.com/OpenKNX/OpenKNX/tree/main/Hardware/OpenKNX/NanoBCU Docu-Repository]
 
 == Software-Integration ==
 Es existieren diverse Bibliotheken mit denen eine NanoBCU genutzt werden kann.<br>
