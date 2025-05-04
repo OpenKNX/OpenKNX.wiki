@@ -1,8 +1,5 @@
 ## User
-* **[Start](https://github.com/OpenKNX/OpenKNX/wiki/Home)**
-* **[FAQ](https://openknx.atlassian.net/wiki/spaces/OpenKNX/pages/64192548/Fragen+und+Antworten)**
-* **[[Information for Users]]**
-
+* **[Anwenderwiki](http://wiki.openknx.de)**
 
 ### [Applications](https://github.com/OpenKNX/OpenKNX/wiki/Application-Overview)
 - [LogicModule](https://github.com/OpenKNX/OAM-LogicModule)
