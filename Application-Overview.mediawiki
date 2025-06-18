@@ -364,6 +364,15 @@ Eine OpenKNX Applicationen besteht aus einer Produktdatenbank (knxprod) sowie ei
 |-
 | colspan="4" |Jalousiensteuerung: Beschattung, Fensteröffnung, Nacht
 
+|-
+| rowspan="2" | 0xAE34 (Dev: 0xAE33)
+| <b>Touch Display</b>
+| 
+| [https://github.com/OpenKNX/OAM-TouchDisplay OAM-TouchDisplay]
+| 
+|-
+| colspan="4" |Touch Display
+
 |}
 
 Hinweise zur Pflege dieser Liste:
