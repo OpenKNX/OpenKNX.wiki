@@ -225,6 +225,15 @@ Eine OpenKNX Applicationen besteht aus einer Produktdatenbank (knxprod) sowie ei
 |-
 | colspan="4" |Dali Gateway mit einer Dali Linie
 
+|-
+| rowspan="2" | 0xA402
+| <b>Omote</b>
+| Closed Dev
+| <!--[https://github.com/OpenKNX/GW-REG1-Dali GW-REG1-Dali]-->
+| <!--[[REG1-Dali]]-->
+|-
+| colspan="4" |KNX FW für Omote
+
 
 <!-- ############################## AB-SmartHouse 0xA6 ############################## -->
 |-
