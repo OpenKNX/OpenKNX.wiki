@@ -382,6 +382,16 @@ Eine OpenKNX Applicationen besteht aus einer Produktdatenbank (knxprod) sowie ei
 |-
 | colspan="4" |Touch Display
 
+|-
+| rowspan="2" | 0xAE36 (Dev: 0xAE35)
+| <b>Air Condition</b>
+| 
+| [https://github.com/OpenKNX/OAM-Aircondition OAM-TouchAircondition]
+| 
+|-
+| colspan="4" | Air Condition
+
+
 |}
 
 Hinweise zur Pflege dieser Liste:
