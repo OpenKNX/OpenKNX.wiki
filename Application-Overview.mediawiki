@@ -389,7 +389,7 @@ Eine OpenKNX Applicationen besteht aus einer Produktdatenbank (knxprod) sowie ei
 | [https://github.com/OpenKNX/OAM-Aircondition OAM-TouchAircondition]
 | 
 |-
-| colspan="4" | Air Condition
+| colspan="4" | Klimanlagen KNX Adapter: Toshiba, Midea, Mitsubishi, Daikin
 
 
 |}
