@@ -134,4 +134,9 @@ Ausgenommen davon sind das FileTransferModule, sowie das Dali-GW.
 | OFM-PresenceModule
 | Kommandos für den VPM
 
+|-
+| 7
+| OFM-Homematic
+| 
+
 |}
