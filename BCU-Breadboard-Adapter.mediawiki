@@ -7,7 +7,7 @@ You can use it with [[NanoBCU]], MicroBCU2 or MicroBCU. Also SiemensBCU is possi
 You can isolate the BCU by use of the Adum1201 or just bridge it together. The Adum can also be used to shift levels (3V3 vs. 5V).<br>
 Be carefull when the Adum1201 is solderd - Rx and Tx should not be bridged in that case, just bridge Vcc and GND for a non-isolated setup.<br>
 There is a possibility to connect the second voltage from the BCU to the lower Rail or to connect a external voltage.
-| [[https://github.com/OpenKNX/OpenKNX/tree/main/Hardware/OpenKNX/BCU_Breadboard_Adapter/doc/Pictures/IMG_20210620_102247178.jpg|width=300px]]
+| [[https://raw.githubusercontent.com/OpenKNX/OpenKNX/refs/heads/main/Hardware/OpenKNX/BCU_Breadboard_Adapter/doc/Pictures/IMG_20210620_102247178.jpg|width=300px]]
 |}
 
 
@@ -23,8 +23,8 @@ There is a possibility to connect the second voltage from the BCU to the lower R
 The PCB with its silkscreen is pretty simple and self-explaining, assemble it so that it fits your needs.
 
 === Schematic ===
-* [https://github.com/OpenKNX/OpenKNX/tree/main/Hardware/OpenKNX/BCU_Breadboard_Adapter/doc/BCU_Breadboard_Adapter_Schematic_V00.01.pdf Schematic V00.01]
-* [https://github.com/OpenKNX/OpenKNX/tree/main/Hardware/OpenKNX/BCU_Breadboard_Adapter/doc/BCU_Breadboard_Adapter_Schematic_V00.02.pdf Schematic V00.02]
+* [https://raw.githubusercontent.com/OpenKNX/OpenKNX/refs/heads/main/Hardware/OpenKNX/BCU_Breadboard_Adapter/doc/BCU_Breadboard_Adapter_Schematic_V00.01.pdf Schematic V00.01]
+* [https://raw.githubusercontent.com/OpenKNX/OpenKNX/refs/heads/main/Hardware/OpenKNX/BCU_Breadboard_Adapter/doc/BCU_Breadboard_Adapter_Schematic_V00.02.pdf Schematic V00.02]
 
 
 == Developer Documentation ==
@@ -44,14 +44,14 @@ The PCB with its silkscreen is pretty simple and self-explaining, assemble it so
 
 === V00.02 ===
 
-[[https://github.com/OpenKNX/OpenKNX/tree/main/Hardware/OpenKNX/BCU_Breadboard_Adapter/doc/Pictures/IMG_20210620_102247178.jpg]]
+[[https://raw.githubusercontent.com/OpenKNX/OpenKNX/refs/heads/main/Hardware/OpenKNX/BCU_Breadboard_Adapter/doc/Pictures/IMG_20210620_102247178.jpg]]
 
 === V00.01 ===
 
-[[https://github.com/OpenKNX/OpenKNX/tree/main/Hardware/OpenKNX/BCU_Breadboard_Adapter/doc/Pictures/IMG_20210105_175816365.jpg]]
+[[https://raw.githubusercontent.com/OpenKNX/OpenKNX/refs/heads/main/Hardware/OpenKNX/BCU_Breadboard_Adapter/doc/Pictures/IMG_20210105_175816365.jpg]]
 
-[[https://github.com/OpenKNX/OpenKNX/tree/main/Hardware/OpenKNX/BCU_Breadboard_Adapter/doc/Pictures/IMG_20210105_175842864.jpg]]
+[[https://raw.githubusercontent.com/OpenKNX/OpenKNX/refs/heads/main/Hardware/OpenKNX/BCU_Breadboard_Adapter/doc/Pictures/IMG_20210105_175842864.jpg]]
 
-[[https://github.com/OpenKNX/OpenKNX/tree/main/Hardware/OpenKNX/BCU_Breadboard_Adapter/doc/Pictures/IMG_20210105_155521760.jpg]]
+[[https://raw.githubusercontent.com/OpenKNX/OpenKNX/refs/heads/main/Hardware/OpenKNX/BCU_Breadboard_Adapter/doc/Pictures/IMG_20210105_155521760.jpg]]
 
-[[https://github.com/OpenKNX/OpenKNX/tree/main/Hardware/OpenKNX/BCU_Breadboard_Adapter/doc/Pictures/IMG_20210105_162945018.jpg]]
+[[https://raw.githubusercontent.com/OpenKNX/OpenKNX/refs/heads/main/Hardware/OpenKNX/BCU_Breadboard_Adapter/doc/Pictures/IMG_20210105_162945018.jpg]]
