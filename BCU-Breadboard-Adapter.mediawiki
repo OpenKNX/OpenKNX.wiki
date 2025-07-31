@@ -13,7 +13,7 @@ There is a possibility to connect the second voltage from the BCU to the lower R
 
 == Verfügbarkeit ==
 
-* Das [https://github.com/OpenKNX/OpenKNX/blob/main/accessories/BCU_Breadboard_Adapter KiCAD Projekt] incl Gerberdaten ist unter der freien [https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode.de CC-BY-NC-SA] verfügbar.
+* Das [https://github.com/OpenKNX/OpenKNX/blob/main/Hardware/OpenKNX/BCU_Breadboard_Adapter KiCAD Projekt] incl Gerberdaten ist unter der freien [https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode.de CC-BY-NC-SA] verfügbar.
 * Platinen, sowie die [[NanoBCU]] können erworben werden, siehe [[Bezugsquelle-Ing-Dom]]
 * Teileliste bei [https://www.reichelt.de/my/1797127 Reichelt]
 
