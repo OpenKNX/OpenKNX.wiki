@@ -139,4 +139,9 @@ Ausgenommen davon sind das FileTransferModule, sowie das Dali-GW.
 | OFM-Homematic
 | 
 
+|-
+| 8
+| OGM-Common
+| 
+
 |}
