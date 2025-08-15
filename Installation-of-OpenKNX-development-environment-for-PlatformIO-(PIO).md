@@ -3,7 +3,7 @@ Tested on Windows 10, Windows 11 should work, too!
 # Installation Steps
 
 ## Windows Configuration
-Set your Windows to "Developer Mode" [as described here](https://consumer.huawei.com/en/support/content/en-us15594140/)
+Set your Windows to "Developer Mode" [as described here](https://learn.microsoft.com/en-us/windows/apps/get-started/enable-your-device-for-development#activate-developer-mode)
 
 <kbd>![Developer mode](https://user-images.githubusercontent.com/14316138/224475367-bf24628f-eca6-48a6-9e12-7cd1860a9ae1.png)</kbd>
 
