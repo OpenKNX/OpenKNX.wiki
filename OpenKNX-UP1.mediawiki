@@ -30,6 +30,7 @@ Things that help you develop an own UP1 device
 * [[ UP1-Case]]: a 3D model of a 3D-printable case. Available as STL or CATIA
 * [[UP1-Breadboardadapter]]: supports hardware developement (UP1-Applications) on breadboard
 * example sketch
+* [https://knx-user-forum.de/forum/projektforen/openknx/1748567-openknx-up1-system-hardware-integrationsplattform-f%C3%BCr-diy-unterputzger%C3%A4te Thread in KNX-User-Forum]
 
 == Repository ==
 
