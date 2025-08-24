@@ -392,6 +392,15 @@ Eine OpenKNX Applicationen besteht aus einer Produktdatenbank (knxprod) sowie ei
 | colspan="4" | Klimanlagen KNX Adapter: Toshiba, Midea, Mitsubishi, Daikin
 
 
+|-
+| rowspan="2" | 0xAE38 (Dev: 0xAE37)
+| <b>Nuki</b>
+| 
+| [https://github.com/OpenKNX/OAM-Nuki OAM-Nuki]
+| 
+|-
+| colspan="4" | Nuki Steuerung über Bluetooth
+
 |}
 
 Hinweise zur Pflege dieser Liste:
