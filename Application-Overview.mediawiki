@@ -401,6 +401,15 @@ Eine OpenKNX Applicationen besteht aus einer Produktdatenbank (knxprod) sowie ei
 |-
 | colspan="4" | Nuki Steuerung über Bluetooth
 
+|-
+| rowspan="2" | 0xAE39 (Dev: 0xAE38)
+| <b>Nuki</b>
+| 
+| [https://github.com/OpenKNX/OAM-TouchDisplay OAM-TouchDisplay]
+| 
+|-
+| colspan="4" | Touch Display
+
 |}
 
 Hinweise zur Pflege dieser Liste:
