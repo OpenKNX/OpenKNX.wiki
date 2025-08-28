@@ -406,7 +406,7 @@ Eine OpenKNX Applicationen besteht aus einer Produktdatenbank (knxprod) sowie ei
 | <b>Nuki</b>
 | 
 | [https://github.com/OpenKNX/OAM-TouchDisplay OAM-TouchDisplay]
-| [Waveshare ESP32-S3 4.3inch Display Development Board, 800×480](https://www.waveshare.com/esp32-s3-touch-lcd-4.3.htm?sku=25948)
+| [https://www.waveshare.com/esp32-s3-touch-lcd-4.3.htm?sku=25948 Waveshare ESP32-S3 4.3inch Display Development Board, 800×480]
 |-
 | colspan="4" | Touch Display
 
