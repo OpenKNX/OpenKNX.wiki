@@ -24,7 +24,7 @@ Ausgenommen davon sind das FileTransferModule, sowie das Dali-GW.
 
 |-
 | 2
-| Unsupported ETS Modules
+| Unsupported
 | List of all hardware unsupported ets modules
 
 
