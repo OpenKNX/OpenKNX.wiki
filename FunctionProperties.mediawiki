@@ -22,6 +22,11 @@ Ausgenommen davon sind das FileTransferModule, sowie das Dali-GW.
 | Echo
 | Receives bytes and returns them 1:1. Can also be used for an APDU long check
 
+|-
+| 2
+| Unsupported ETS Modules
+| List of all hardware unsupported ets modules
+
 
 <!-- ############################## ObjectIndex 0x9F (159) ############################## -->
 |-
