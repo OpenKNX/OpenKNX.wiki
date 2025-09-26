@@ -340,7 +340,7 @@ Eine OpenKNX Applicationen besteht aus einer Produktdatenbank (knxprod) sowie ei
 | <b>SmartHomeBridge</b>
 | 
 | [https://github.com/OpenKNX/OAM-SmartHomeBridge OAM-SmartHomeBridge]
-| ESP32 Dev Boards 
+| [http://device.openknx.de/REG1-LAN-TP-Base REG1-LAN-TP-Base] [https://github.com/OpenKNX/OpenKNX/wiki/Adafruit-ESP32-Feather-V2 Adafruit ESP32 Feather V2]
 |-
 | colspan="4" |KNX Geräte in Apple HomeKit und mit Alexa (Philips Hue Emulation) verwenden
 
@@ -350,7 +350,7 @@ Eine OpenKNX Applicationen besteht aus einer Produktdatenbank (knxprod) sowie ei
 | <b>Sonos</b>
 | 
 | [https://github.com/OpenKNX/OAM-Sonos OAM-Sonos]
-| ESP32 Dev Boards 
+| [http://device.openknx.de/REG1-LAN-TP-Base REG1-LAN-TP-Base] [https://github.com/OpenKNX/OpenKNX/wiki/Adafruit-ESP32-Feather-V2 Adafruit ESP32 Feather V2]
 |-
 | colspan="4" |Sonos Steuerung über KNX
 
@@ -360,7 +360,7 @@ Eine OpenKNX Applicationen besteht aus einer Produktdatenbank (knxprod) sowie ei
 | <b>InternetServices</b>
 | 
 | [https://github.com/OpenKNX/OAM-InternetServices OAM-InternetServices]
-| [[REG1-Eth]], ESP32 Dev Boards
+| [[REG1-Eth]], [http://device.openknx.de/REG1-LAN-TP-Base REG1-LAN-TP-Base] [https://github.com/OpenKNX/OpenKNX/wiki/Adafruit-ESP32-Feather-V2 Adafruit ESP32 Feather V2]
 |-
 | colspan="4" |Internet Services: Wheater, SIP
 
@@ -371,7 +371,7 @@ Eine OpenKNX Applicationen besteht aus einer Produktdatenbank (knxprod) sowie ei
 | 
 |  
 |-
-| colspan="4" |Internet Services: Wheater, SIP
+| colspan="4" |
 
 |-
 | rowspan="2" | 0xAE32 (Dev: 0xAE31)
