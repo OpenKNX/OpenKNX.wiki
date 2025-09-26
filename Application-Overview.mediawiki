@@ -329,11 +329,11 @@ Eine OpenKNX Applicationen besteht aus einer Produktdatenbank (knxprod) sowie ei
 |-
 | colspan="4" |Deterministischer endlicher Automat
 
-<!-- ############################## mgeramb 0xAC ############################## -->
+<!-- ############################## mgeramb 0xAE29 ############################## -->
 |-
 ! colspan="5" | 
 |-
-! colspan="5" | 0xAE2A [https://github.com/mgeramb mgeramb ]
+! colspan="5" | 0xAE29 [https://github.com/mgeramb mgeramb ]
 
 |-
 | rowspan="2" | 0xAE2A (Dev:0xAE29)
