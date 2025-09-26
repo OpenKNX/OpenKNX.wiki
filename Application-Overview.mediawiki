@@ -299,7 +299,7 @@ Eine OpenKNX Applicationen besteht aus einer Produktdatenbank (knxprod) sowie ei
 | rowspan="2" | 0xA607
 | <b>LED-Dimmer</b>
 | Public Beta
-| [https://github.com/OpenKNX/OAM-LedDimmerAB OAM-LedDimmerAB]
+| [https://github.com/OpenKNX/OAM-LedDimmer-AB OAM-LedDimmer-AB]
 | [https://www.ab-smarthouse.com/produkt/openknx-led-dimmer-constant-voltage-unterputz-6-fach/ LED-Dimmer CV/CC UP/REG]
 |-
 | colspan="4" |Div. LED-Dimmer für Constant Voltage und Current für UP und 6 TE REG, 6-16 Kanäle.
