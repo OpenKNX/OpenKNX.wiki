@@ -360,16 +360,16 @@ Eine OpenKNX Applicationen besteht aus einer Produktdatenbank (knxprod) sowie ei
 | <b>InternetServices</b>
 | 
 | [https://github.com/OpenKNX/OAM-InternetServices OAM-InternetServices]
-| [[REG1-Eth]]
+| [[REG1-Eth]], ESP32 Dev Boards
 |-
 | colspan="4" |Internet Services: Wheater, SIP
 
 |-
 | rowspan="2" | 0xAE30 (Dev: 0xAE2F)
-| <b>InternetServices (WLAN)</b>
+| <b>Not Used</b>
 | 
-| [https://github.com/OpenKNX/OAM-InternetServices OAM-InternetServices]
-| ESP32 Dev Boards 
+| 
+|  
 |-
 | colspan="4" |Internet Services: Wheater, SIP
 
@@ -410,14 +410,6 @@ Eine OpenKNX Applicationen besteht aus einer Produktdatenbank (knxprod) sowie ei
 |-
 | colspan="4" | Nuki Steuerung über Bluetooth
 
-|-
-| rowspan="2" | 0xAE3A (Dev: 0xAE39)
-| <b>Nuki</b>
-| 
-| [https://github.com/OpenKNX/OAM-TouchDisplay OAM-TouchDisplay]
-| [https://www.waveshare.com/esp32-s3-touch-lcd-4.3.htm?sku=25948 Waveshare ESP32-S3 4.3inch Display Development Board, 800×480]
-|-
-| colspan="4" | Touch Display
 
 |}
 
