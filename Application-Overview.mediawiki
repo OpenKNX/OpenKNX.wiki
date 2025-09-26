@@ -262,7 +262,7 @@ Eine OpenKNX Applicationen besteht aus einer Produktdatenbank (knxprod) sowie ei
 |-
 | rowspan="2" | 0xA603
 | <b>Binäruhr</b>
-| Public Beta
+| Release
 | [https://github.com/OpenKNX/OAM-BinaryClock OAM-BinaryClock]
 | [https://www.ab-smarthouse.com/produkt/openknx-wanduhr-binaer/ Binär-Wanduhr]
 |-
@@ -271,7 +271,7 @@ Eine OpenKNX Applicationen besteht aus einer Produktdatenbank (knxprod) sowie ei
 |-
 | rowspan="2" | 0xA604
 | <b>Touch-Display (rund)</b>
-| In Entwicklung
+| Release
 | [https://github.com/OpenKNX/OAM-TouchRound OAM-TouchRound]
 | [https://www.ab-smarthouse.com/produkt/openknx-touch-display/ Touch-Display (rund)]
 |-
@@ -303,6 +303,15 @@ Eine OpenKNX Applicationen besteht aus einer Produktdatenbank (knxprod) sowie ei
 | [https://www.ab-smarthouse.com/produkt/openknx-led-dimmer-constant-voltage-unterputz-6-fach/ LED-Dimmer CV/CC UP/REG]
 |-
 | colspan="4" |Div. LED-Dimmer für Constant Voltage und Current für UP und 6 TE REG, 6-16 Kanäle.
+
+|-
+| rowspan="2" | 0xA608
+| <b>Busspannungsversorgung</b>
+| In Entwicklung
+| [https://github.com/OpenKNX/OAM-BusPowerSupply OAM-BusPowerSupply]
+| (in Arbeit)
+|-
+| colspan="4" |Busstromversorgung 1280 mA in 6 TE, optional auch redundant.
 
 
 <!-- ############################## cornelius-koepp 0xAC ############################## -->
