@@ -149,4 +149,9 @@ Ausgenommen davon sind das FileTransferModule, sowie das Dali-GW.
 | OGM-Common
 | 
 
+|-
+| 9
+| OFM-Nuki
+| Bluetooth Pairing
+
 |}
