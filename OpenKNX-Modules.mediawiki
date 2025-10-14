@@ -65,6 +65,8 @@ This list is not yet complete! Please contribute, at least with your own modules
 |-
 | OFM || [https://github.com/OpenKNX/OFM-BinaryInput BinaryInput] || Binäreingänge || ? || ? || ? || BI || Prod. || [https://github.com/traxanos traxanos ]
 |-
+| OFM || [https://github.com/OpenKNX/OFM-DeviceDisplay DeviceDisplay] || Geräte-Display || ? || ? || ? || DDC || Alpha || [https://github.com/GeminiServer GeminiServer]
+|-
 | . || . || GardenControl || ? || - || ? || BEM || ? || [https://github.com/Matsifi Matsifi] 
 |-
 | . || . || GardenControlRelais || ? || - || ? || REL || ? || [https://github.com/Matsifi Matsifi] 
