@@ -1,0 +1,15 @@
+List of reserved Ranges
+
+{| class="wikitable"
+! Ranges
+! Module
+|-
+| 0-99
+| Common, Network
+|-
+| 100-199
+| Logic
+|-
+| 200-299
+| SML
+|}
