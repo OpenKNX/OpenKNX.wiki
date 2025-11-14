@@ -38,10 +38,10 @@ Eine OpenKNX Applicationen besteht aus einer Produktdatenbank (knxprod) sowie ei
 | colspan="4" | Das ist die OpenKNX Dummy Applikation. Sie wird benötigt, wenn man virtuelle Geräte oder Server in seiner Topologie nutzen möchte und Filtertabellen korrekt berechnet werden sollen. Die Applikation gibt es als Release-Version mit bis zu 99 Kanälen und als Big-Version mit bis zu 999 Kanälen. 
 
 |-
-| rowspan="2" | 0xA0??
-| <b>Sensormodul</b>
+| rowspan="2" | 0xA011<br>0xA012
+| <b>RaumController</b>
 | 
-| [https://github.com/OpenKNX/OAM-SensorModule OAM-SensorModule]
+| [https://github.com/OpenKNX/OAM-RaumController OAM-RaumController]
 | [https://www.smart-mf.de/ Sensormodul]
 |-
 | colspan="4" | hier Beschreibung einfügen
