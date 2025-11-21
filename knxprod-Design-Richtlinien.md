@@ -11,7 +11,7 @@ Diese Richtlinien sind dazu gedacht, ein möglichst einheitliches Bild über Mod
 In einzelnen Fällen kann der Entwickler wenn es für die Funktion sinnvoll erscheint, von den Regeln abweichen.
 
 ## Generelles Ziel:
-- Die Spalte 'Name' (ComObjectRef Text-Attribute) sollte über das Modul hinweg eindeutig sein
+- Die Spalte 'Name' (ComObjectRef Text-Attribute) sollte über die Anwendung hinweg eindeutig sein
 - Die Spalte 'Name' (ComObjectRef Text-Attribute) sollte eine Kanalkennung/Namen und eine Semantische Beschreibung beinhalten
 - Die Spalte 'Objekt Funktion' (ComObjectRef FunctionText-Attribute) enthält sollte das Modul, die Kanalnummer, Ein-/Ausgang und technische Informationen enthalten
 
