@@ -29,23 +29,23 @@ Abhängig davon ob ein Modul die Benennung Kanälen und/oder einzelnen Gruppenob
 
 Kanalbezeichnung: „" (nicht ausgefüllt)
 
-|Name                    |Objektfunktion                            |
-|------------------------|------------------------------------------|
-|Jalousie 1: Auf/Ab      |Jalousie 1: Eingang, Schritt, 0=Auf, 1=Ab |
-|Jalousie 1: Position    |Jalousie 1: Eingang, Prozent              |
+|Name                    |Objektfunktion                             |
+|------------------------|-------------------------------------------|
+|Jalousie 1: Auf/Ab      |Jalousie 1: Eingang, Schritt, Auf=0 / Ab=1 |
+|Jalousie 1: Position    |Jalousie 1: Eingang, Prozent               |
 
 Kanalbezeichnung: „Wohnzimmer" (ausgefüllt):
 
-|Name                    |Objektfunktion                            |
-|------------------------|------------------------------------------|
-|Wohnzimmer: Auf/Ab      |Jalousie 1: Eingang, Schritt, 0=Auf, 1=Ab |
-|Wohnzimmer: Position    |Jalousie 1: Eingang, Prozent              |
+|Name                    |Objektfunktion                             |
+|------------------------|-------------------------------------------|
+|Wohnzimmer: Auf/Ab      |Jalousie 1: Eingang, Schritt, Auf=0 / Ab=1 |
+|Wohnzimmer: Position    |Jalousie 1: Eingang, Prozent               |
 
 Definition im XML:
 
 ```XML
-<ComObjectRef Text="{{0: Jalousie %C%: Auf/Ab}}"   FunctionText="Jalousie %C%: Eingang, Schritt, 0=Auf, 1=Ab" [...] />
-<ComObjectRef Text="{{0: Jalousie %C%: Position}}" FunctionText="Jalousie %C%: Eingang, Prozent"              [...] />                      
+<ComObjectRef Text="{{0: Jalousie %C%: Auf/Ab}}"   FunctionText="Jalousie %C%: Eingang, Schritt, Auf=0 / Ab=1" [...] />
+<ComObjectRef Text="{{0: Jalousie %C%: Position}}" FunctionText="Jalousie %C%: Eingang, Prozent"               [...] />                      
 ```
 
 ### Beispiel für die Nennung eines KO's:
