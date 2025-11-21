@@ -38,8 +38,10 @@ You can multiply channels and use other openknx modules.
  - [Kaenx-Creator](https://github.com/OpenKNX/Kaenx-Creator)  
 Create your knxprod with a UI.  
 Don't mind the memory or ids they will be calculated automaticly.
- - [Information about KnxProd](/OpenKNX/OpenKNX/wiki/Information-about-KnxProd)  
+ - [knxprod - technical informations](/OpenKNX/OpenKNX/wiki/Information-about-KnxProd)  
 ApplicationNumber, ApplicationVersion, Loadprocedures , OrderNumber, OpenKNXproducer
+ - [knxprod - Design Richtlinien](/OpenKNX/wiki/knxprod-Design-Richtlinien)   
+Describe, how your application should look like
 
 
 ### Hardware Deveopement
