@@ -1,3 +1,10 @@
+# Design-Richtlinien
+
+für ein einheitliches Look & Feel zwischen den verschiedenen OpenKNX Modulen gibt es folgende Richtlinien:
+* Kanalunabhängige, "allgmeine" Einstellungen im Modul werden unter dem ersten Menüpunkt "Allgemein" mit dem Zahnrad-Symbol "cog-outline"
+* Dokumentation / Beschreibung / Hilfe erfolgt optional im zweiten Menüpunkt mit dem Namen "Dokumentation" mit dem "i" Symbol "information-outline"
+* Die Gliederung auf einer Parameterseite erfolgt ....
+
 # Benennung von Gruppenkommunikationsobjekten (KO)
 
 Diese Richtlinien sind dazu gedacht, ein möglichst einheitliches Bild über Modulgrenzen hinweg zu erzeugen.
