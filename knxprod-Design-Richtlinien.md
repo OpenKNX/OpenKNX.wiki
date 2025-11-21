@@ -51,7 +51,9 @@ Definition im XML:
 ### Beispiel für die Nennung eines KO's:
 
 Eingang 1: "Küche: Fenster groß offen" (ausgefüllt)
+
 Eingang 2: "Küche: Fenster klein offen" (ausgefüllt)
+
 Hinweis: ist auch einen Kanalbezeichnung vorhanden, wird diese ignoriert
 
 |Name                       |Objektfunktion                            |
@@ -60,7 +62,9 @@ Hinweis: ist auch einen Kanalbezeichnung vorhanden, wird diese ignoriert
 |Küche: Fenster klein offen | Logik 1: Eingang 2, 1 Bit                |
 
 Eingang 1: "" (nicht ausgefüllt)
+
 Eingang 2: "" (nicht ausgefüllt)
+
 Hinweis: ist auch einen Kanalbezeichnung vorhanden, wird diese ignoriert
 
 |Name                       |Objektfunktion                            |
