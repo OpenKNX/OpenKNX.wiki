@@ -12,7 +12,7 @@ In einzelnen Fällen kann der Entwickler wenn es für die Funktion sinnvoll ersc
 
 ## Generelles Ziel:
 - Die Spalte 'Name' (ComObjectRef Text-Attribute) sollte über die Anwendung hinweg eindeutig sein
-- Die Spalte 'Name' (ComObjectRef Text-Attribute) sollte eine Kanalkennung/Namen und eine semantische Beschreibung beinhalten
+- Die Spalte 'Name' (ComObjectRef FunctionText-Attribute) sollte eine Kanalkennung/Namen und eine semantische Beschreibung beinhalten
 - Die Spalte 'Objekt Funktion' (ComObjectRef FunctionText-Attribute)sollte das Modul, die Kanalnummer, Ein-/Ausgang und technische Informationen enthalten
 
 Name: `<Eindeutige Kanalkennung>: <Semantik>`
