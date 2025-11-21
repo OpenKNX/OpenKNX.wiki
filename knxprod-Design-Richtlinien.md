@@ -8,7 +8,7 @@ für ein einheitliches Look & Feel zwischen den verschiedenen OpenKNX Modulen gi
 # Benennung von Gruppenkommunikationsobjekten (KO)
 
 Diese Richtlinien sind dazu gedacht, ein möglichst einheitliches Bild über Modulgrenzen hinweg zu erzeugen.
-In einzelnen Fällen kann der Entwickler wenn es für die Funktion sinnvoll erscheint, von den Regeln abweichen.
+In einzelnen Fällen kann der Entwickler wenn es für die Funktion sinnvoll erscheint, von den Bennungsregeln abweichen.
 
 ## Generelles Ziel:
 - Die Spalte 'Name' (ComObjectRef Text-Attribute) sollte über die Anwendung hinweg eindeutig sein
@@ -16,7 +16,9 @@ In einzelnen Fällen kann der Entwickler wenn es für die Funktion sinnvoll ersc
 - Die Spalte 'Objekt Funktion' (ComObjectRef FunctionText-Attribute)sollte das Modul, die Kanalnummer, Ein-/Ausgang und technische Informationen enthalten
 
 Name: `<Eindeutige Kanalkennung>: <Semantik>`
+
 Objektfunktion: `<Modul> <Kanalnummer>: <Eingang|Ausgang|Ein-/Ausgang> [, <Attribute> ...]`
+
 Hinweis: Statt des Modulnamen kann auch eine Typenbezeichnung verwendet werden, wenn innerhalb des Moduls verschieden Type verwendet werden (z.B. Tonquelle, Sonoslautsprecher)
 
 ## Pattern
