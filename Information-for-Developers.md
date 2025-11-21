@@ -40,7 +40,7 @@ Create your knxprod with a UI.
 Don't mind the memory or ids they will be calculated automaticly.
  - [knxprod - technical informations](/OpenKNX/OpenKNX/wiki/Information-about-KnxProd)  
 ApplicationNumber, ApplicationVersion, Loadprocedures , OrderNumber, OpenKNXproducer
- - [knxprod - design guidlines](/OpenKNX/wiki/knxprod-Design-Richtlinien)   
+ - [knxprod - design guidlines](/OpenKNX/OpenKNX/wiki/knxprod-Design-Richtlinien)   
 Describe, how your application should look like
 
 
