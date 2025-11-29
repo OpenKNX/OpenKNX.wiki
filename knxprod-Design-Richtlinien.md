@@ -99,4 +99,20 @@ Z.B:
 |Name                       |Objektfunktion                            |
 |---------------------------|------------------------------------------|
 |Uhrzeit.                   | Allgemein: Eingang                       |
-|Diagnose                   | Allgemein: Ein-/Ausgang                  |
+|Diagnose                   | Allgemein: Ein- / Ausgang                |
+
+
+## Beschreibungsattribute
+
+Werden in der Objektfunktion die Möglichen Werte ausgewählt ist das Empfohlene Format:
+
+`<Name>=<Wert> / <Name>=<Wert> / <Name>=<Wert> ...`  
+
+Beispiele:
+
+|Name                        |Objektfunktion                               |
+|----------------------------|---------------------------------------------|
+|Wohnzimmer: Auf/Ab          |Jalousie 1: Eingang, Schritt, Auf=0 / Ab=1   |
+|Küche Klimaanlage: Modus    |Klima 1: Eingang, Kühlen=1 / Heizen=2 / Aus=3|
+|Bad Bewegungsmelder: Sperre |BWM 1: Eingang, Entsperrt=0 / Sperre=1     |
+
