@@ -114,5 +114,9 @@ Beispiele:
 |----------------------------|---------------------------------------------|
 |Wohnzimmer: Auf/Ab          |Jalousie 1: Eingang, Schritt, Auf=0 / Ab=1   |
 |Küche Klimaanlage: Modus    |Klima 1: Eingang, Kühlen=1 / Heizen=2 / Aus=3|
-|Bad Bewegungsmelder: Sperre |BWM 1: Eingang, Entsperrt=0 / Sperre=1     |
+|Bad Bewegungsmelder: Sperre |BWM 1: Eingang, Entsperrt=0 / Sperre=1       |
+
+## Schreibweisen
+
+- Stopp wird mit doppelten "p" geschieben, entsprechen der gültigen deutschen Rechtschreibung (Ein Einfachs "p" gilt als veraltet)
 
