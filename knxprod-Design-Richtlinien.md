@@ -101,6 +101,21 @@ Z.B:
 |Uhrzeit.                   | Allgemein: Eingang                       |
 |Diagnose                   | Allgemein: Ein- / Ausgang                |
 
+## Benennung generischer Gruppenobjekte
+
+```
+Funktion %C%: Eingang, 1 Bit                         
+Funktion %C%: Eingang, 0-255                         
+Funktion %C%: Eingang, Prozent                       
+Funktion %C%: Eingang, -128 - +127                   
+Funktion %C%: Eingang, 0-65.535                      
+Funktion %C%: Eingang, -32.768 - +32.767             
+Funktion %C%: Eingang, 2-Byte, Gleitkommawert        
+Funktion %C%: Eingang, 4-Byte, Wert vorzeichenlos    
+Funktion %C%: Eingang, 4-Byte, Wert vorzeichenbehaftet
+Funktion %C%: Eingang, 4-Byte, Gleitkommawert        
+Funktion %C%: Eingang, 14-Byte, Zeichenfolge         
+```
 
 ## Beschreibungsattribute
 
