@@ -15,4 +15,7 @@ List of reserved Ranges
 |-
 | 300-399
 | WeatherWN90LP
+|-
+| 400-499
+| MGERAMB, Global LEDs
 |}
