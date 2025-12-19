@@ -68,3 +68,28 @@ It is recommende to use
 0x00 00 Ap nn vv 00  
 where Ap nn is the ApplicationNumber  
 and vv is the ApplicationVersion 
+
+## OpenKNX Application (OAM) Versioning
+
+The OAM should be versioned within the following scheme:
+
+`v<x>.<y>.<z>[-<Suffix>]`
+
+with:
+
+`<x>` = major version, 0..15  
+`<y>` = minor version, 0..15  
+`<z>` = firmware revision, 0..255  
+`<Suffix>` = optional identifier of a seperate ApplicationID within one OAM
+
+Examples:
+
+* v0.2.0
+* v1.3.5-Dev
+* v4.0.35-Big
+
+Do **not** use:
+
+* V1.2.3 (v is in minor letter)
+* V2.3 (the .0 for z is **not** optional)
+* v1.2.3-Release (do not indicate the "default" or main application with -Release
