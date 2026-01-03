@@ -19,6 +19,6 @@ List of reserved Ranges
 | 300-399
 | WeatherWN90LP
 |-
-| 400-499
-| MGERAMB, Global LEDs
+| 400-499 
+| MGERAMB, 401 NFC Player
 |}
