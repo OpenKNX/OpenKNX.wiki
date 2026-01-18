@@ -74,6 +74,78 @@ This list is not yet complete! Please contribute, at least with your own modules
 | . || . || InputADC || ? || - || ? || ADC || ? || [https://github.com/Matsifi Matsifi] 
 |-
 | . || . || Input_4_20mA || ? || - || ? || CUR || ? || [https://github.com/Matsifi Matsifi] 
+|-
+| . || . || AccessControl || ? || - || ? || ACC || ? || (internes Modul)
+|-
+| . || . || AirCondition || ? || - || ? || AIR || ? || (internes Modul)
+|-
+| . || . || BinaryInputModule || ? || - || ? || BIN || ? || ?
+|-
+| . || . || BinaryInputModule || ? || - || ? || BIN || ? || ?
+|-
+| OFM || . || [https://github.com/OpenKNX/OFM-OFM-SmartHomeBridge OFM-SmartHomeBridge] || ? || - || ? || BRI || ? || ?
+|-
+| . || . || VirtualButton Verknüpfung || ? || - || ? || BUTTONLINK || ? || ?
+|-
+| . || . || ? || ? || - || ? || DEV || ? || ?
+|-
+| . || . || TestApp-Dummy || ? || - || ? || DMY || ? || ?
+|-
+| . || . || Dummy-Applikation || ? || - || ? || DUMMY || ? || ?
+|-
+| . || . || ? || ? || - || ? || DOR || ? || ?
+|-
+| . || . || ? || ? || - || ? || ENO || ? || ?
+|-
+| . || . || ? || ? || - || ? || FINACT || ? || ?
+|-
+| . || . || ? || ? || - || ? || FINACTSER || ? || ?
+|-
+| . || . || ? || ? || - || ? || HTA || ? || ?
+|-
+| . || . || InfraredGateway || ? || - || ? || IR || ? || ?
+|-
+| . || . || LedDimmer || ? || - || ? || LED || ? || ?
+|-
+| . || . || ? || ? || - || ? || LED_AB || ? || ?
+|-
+| . || . || ? || ? || - || ? || LED_RGB || ? || ?
+|-
+| . || . || ? || ? || - || ? || LED_SC || ? || ?
+|-
+| . || . || ? || ? || - || ? || LED_TW || ? || ?
+|-
+| . || . || ? || ? || - || ? || NFCACT || ? || ?
+|-
+| . || . || ? || ? || - || ? || NFCACTSER || ? || ?
+|-
+| . || . || Nuki || ? || - || ? || NUK || ? || ?
+|-
+| . || . || ??? || ? || - || ? || OAM || ? || ?
+|-
+| . || . || ? || ? || - || ? || PLY || ? || ?
+|-
+| . || . || ? || ? || - || ? || ROUTE || ? || ?
+|-
+| . || . || ? || ? || - || ? || (!) SENUP18XTH || ? || ?
+|-
+| . || . || ? || ? || - || ? || SML || ? || ?
+|-
+| . || . || ? || ? || - || ? || SON || ? || ?
+|-
+| . || . || ? || ? || - || ? || SONSRC || ? || ?
+|-
+| . || . || ? || ? || - || ? || SWA || ? || ?
+|-
+| . || . || ? || ? || - || ? || TAS || ? || ?
+|-
+| . || . || ? || ? || - || ? || TCH || ? || ?
+|-
+| . || . || ? || ? || - || ? || (!) W90 || ? || ?
+|-
+| . || . || ? || ? || - || ? || WIRE || ? || ?
+
+
 |}
 
 1) Keine offizielle Release verfügbar (eigenes Build ist notwendig), aber das Modul wurde bereits mit ESP32 getestet.
