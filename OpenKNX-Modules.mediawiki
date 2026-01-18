@@ -87,7 +87,7 @@ This list is not yet complete! Please contribute, at least with your own modules
 |-
 | . || . || VirtualButton Verknüpfung || ? || - || ? || BUTTONLINK || ? || ?
 |-
-| . || . || ? || ? || - || ? || DEV || ? || ?
+| . || . || ? || ? || - || ? || (!) DEV || ? || ?
 |-
 | . || . || TestApp-Dummy || ? || - || ? || DMY || ? || ?
 |-
