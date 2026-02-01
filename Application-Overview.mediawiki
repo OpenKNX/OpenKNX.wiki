@@ -416,7 +416,7 @@ Eine OpenKNX Applicationen besteht aus einer Produktdatenbank (knxprod) sowie ei
 
 |-
 | rowspan="2" | 0xAE3A (Dev: 0xAE39)
-| <b>Nuki</b>
+| <b>Klima Controller (HVAC)</b>
 | 
 | [https://github.com/OpenKNX/OAM-ClimateControl OAM-ClimateControl]
 | 
