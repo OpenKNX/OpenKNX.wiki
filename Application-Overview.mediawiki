@@ -369,12 +369,12 @@ Eine OpenKNX Applicationen besteht aus einer Produktdatenbank (knxprod) sowie ei
 
 |-
 | rowspan="2" | 0xAE30 (Dev: 0xAE2F)
-| <b>Not Used</b>
+| <b>Sonos NFC Player</b>
 | 
-| 
+| [https://github.com/OpenKNX/OAM-SonosNFCPlayer OAM-SonosNFCPlayer]
 |  
 |-
-| colspan="4" |
+| colspan="4" | Sonos NFC-Tag Plattenspieler
 
 |-
 | rowspan="2" | 0xAE32 (Dev: 0xAE31)
@@ -413,6 +413,15 @@ Eine OpenKNX Applicationen besteht aus einer Produktdatenbank (knxprod) sowie ei
 |-
 | colspan="4" | Nuki Steuerung über Bluetooth
 
+
+|-
+| rowspan="2" | 0xAE3A (Dev: 0xAE39)
+| <b>Nuki</b>
+| 
+| [https://github.com/OpenKNX/OAM-ClimateControl OAM-ClimateControl]
+| 
+|-
+| colspan="4" | Steuerung von zwei Heiz-/Kühlsystemen über ein HVAC Gruppenobjekt
 
 |}
 
