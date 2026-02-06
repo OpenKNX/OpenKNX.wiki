@@ -325,6 +325,15 @@ Eine OpenKNX Applicationen besteht aus einer Produktdatenbank (knxprod) sowie ei
 |-
 | colspan="4" |Vollständig durch den Bus versorgtes RGBW-Orientierungslicht.
 
+|-
+| rowspan="2" | 0xA60A
+| <b>Leckage-Sensor</b>
+| In Entwicklung
+| [https://github.com/OpenKNX/OAM-LeakageSensor OAM-LeakageSensor]
+| (in Arbeit)
+|-
+| colspan="4" |Leckage-Sensor zur Früherkennung von Wasserschäden.
+
 
 <!-- ############################## cornelius-koepp 0xAC ############################## -->
 |-
