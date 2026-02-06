@@ -316,6 +316,15 @@ Eine OpenKNX Applicationen besteht aus einer Produktdatenbank (knxprod) sowie ei
 |-
 | colspan="4" |Busstromversorgung 1280 mA in 6 TE, optional auch redundant.
 
+|-
+| rowspan="2" | 0xA609
+| <b>Orientierungslicht</b>
+| In Entwicklung
+| [https://github.com/OpenKNX/OAM-GuideLight OAM-GuideLight]
+| (in Arbeit)
+|-
+| colspan="4" |Vollständig durch den Bus versorgtes RGBW-Orientierungslicht.
+
 
 <!-- ############################## cornelius-koepp 0xAC ############################## -->
 |-
