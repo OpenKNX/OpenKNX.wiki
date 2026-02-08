@@ -10,8 +10,11 @@ List of reserved Ranges
 | 90-99
 | Logic (Waldemar)
 |-
-| 100-199
-| wieder frei
+| 100-109
+| VPM (Waldemar)
+|-
+| 110-199
+| (Waldemar)
 |-
 | 200-299
 | SML
