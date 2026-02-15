@@ -27,6 +27,11 @@ Ausgenommen davon sind das FileTransferModule, sowie das Dali-GW.
 | Unsupported
 | List of all hardware unsupported ets modules
 
+|-
+| 3
+| APDU aware wrapper
+| Invokes any functionProperty by splitting all telegrams into APDU‑compliant packets
+
 
 <!-- ############################## ObjectIndex 0x9F (159) ############################## -->
 |-
