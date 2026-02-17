@@ -44,8 +44,8 @@ Kanalbezeichnung: „Wohnzimmer" (ausgefüllt):
 Definition im XML:
 
 ```XML
-<ComObjectRef Text="{{0: Jalousie %C%}}: Auf/Ab"   FunctionText="Jalousie %C%: Eingang, Schritt, Auf=0 / Ab=1" [...] />
-<ComObjectRef Text="{{0: Jalousie %C%}}: Position" FunctionText="Jalousie %C%: Eingang, Prozent"               [...] />                      
+<ComObjectRef Text="{{0:Jalousie %C%}}: Auf/Ab"   FunctionText="Jalousie %C%: Eingang, Schritt, Auf=0 / Ab=1" [...] />
+<ComObjectRef Text="{{0:Jalousie %C%}}: Position" FunctionText="Jalousie %C%: Eingang, Prozent"               [...] />                      
 ```
 
 ### Beispiel für die Nennung eines KO's:
@@ -75,8 +75,8 @@ Hinweis: ist auch einen Kanalbezeichnung vorhanden, wird diese ignoriert
 Definition im XML:
 
 ```XML
-<ComObjectRef Text="{{0: Logik %C%: Eingang 1}}" FunctionText="Logik %C%: Eingang 1, 1 Bit" [...] />
-<ComObjectRef Text="{{0: Logik %C%: Eingang 2}}" FunctionText="Logik %C%: Eingang 2, 1 Bit" [...] />                      
+<ComObjectRef Text="{{0:Logik %C%: Eingang 1}}" FunctionText="Logik %C%: Eingang 1, 1 Bit" [...] />
+<ComObjectRef Text="{{0:Logik %C%: Eingang 2}}" FunctionText="Logik %C%: Eingang 2, 1 Bit" [...] />                      
 ```
 
 ### Globale KO's
