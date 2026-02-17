@@ -75,8 +75,8 @@ Hinweis: ist auch einen Kanalbezeichnung vorhanden, wird diese ignoriert
 Definition im XML:
 
 ```XML
-<ComObjectRef Text="{{0: Logik %C%: Eingang 1}}" FunctionText="Logik 1: Eingang 1, 1 Bit" [...] />
-<ComObjectRef Text="{{0: Logik %C%: Eingang 2}}" FunctionText="Logik 1: Eingang 2, 1 Bit" [...] />                      
+<ComObjectRef Text="{{0: Logik %C%: Eingang 1}}" FunctionText="Logik %C%: Eingang 1, 1 Bit" [...] />
+<ComObjectRef Text="{{0: Logik %C%: Eingang 2}}" FunctionText="Logik %C%: Eingang 2, 1 Bit" [...] />                      
 ```
 
 ### Globale KO's
@@ -98,7 +98,7 @@ Hinweis: Für die globalen KO's in Common, wird 'Allgemein' als Typenbezeichnung
 Z.B:
 |Name                       |Objektfunktion                            |
 |---------------------------|------------------------------------------|
-|Uhrzeit.                   | Allgemein: Eingang                       |
+|Uhrzeit                    | Allgemein: Eingang                       |
 |Diagnose                   | Allgemein: Ein- / Ausgang                |
 
 ## Benennung generischer Gruppenobjekte
