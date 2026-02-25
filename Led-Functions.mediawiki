@@ -24,4 +24,7 @@ List of reserved Ranges
 |-
 | 400-499 
 | MGERAMB, 401 NFC Player
+||-
+| 500-599 
+| Dali
 |}
