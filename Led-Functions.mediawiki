@@ -23,7 +23,7 @@ List of reserved Ranges
 | WeatherWN90LP
 |-
 | 400-499 
-| MGERAMB, 401 NFC Player
+| MGERAMB 400 FunctionBlocks: Time Signal (flashing), 401 Function Blocks: Value Monitor, 402 Sonos NFC Player: Player State, 403 Sonos NFC Player: Has Tab, 404 ClimateControl: SummerWinterOperation
 |-
 | 500-509 
 | Dali
