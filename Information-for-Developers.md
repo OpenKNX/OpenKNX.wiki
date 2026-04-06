@@ -29,6 +29,8 @@ Some helpful information if you want to debug your device.
 Get information about our versioning tools.
  - [[FunctionProperties]]
 Liste von OpenKNX FunctionProperty IDs und Beschreibung
+- [[Led-Functions]] 
+ Liste von OpenKNX verwendeten status led function IDs
 
 ### KNX Product Database (knxprod)
 
