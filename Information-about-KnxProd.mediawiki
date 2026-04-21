@@ -21,6 +21,8 @@ Wir haben uns auf die Nutzung des Bereiches 0xA000 to 0xAFFF geeinigt:
 <tr><td>0xAD00 to 0xADFF</td><td>44288 to 44543</td><td>Single ID Space</td></tr>
 <tr><td>0xAD00</td><td>44288</td><td>OAM-Neopixel</td></tr>
 <tr><td>0xAD01</td><td>44289</td><td>OAM-Neopixel (Dev)</td></tr>
+<tr><td>0xAD02</td><td>44289</td><td>OAM-HueGateway</td></tr>
+<tr><td>0xAD03</td><td>44290</td><td>OAM-HueGateway (Dev)</td></tr>
 <tr><td>0xAE00 to 0xAE28</td><td>44544 to 44584</td><td><a href="https://github.com/ginkel">ginkel</a></td></tr>
 <tr><td>0xAE29 to 0xAE69</td><td>44585 to 44649</td><td><a href="https://github.com/mgeramb">mgeramb</a></td></tr>
 <!-- Platzhalter für Erweiterung: <tr><td>0xAE6A to 0xAE7F</td> -->
