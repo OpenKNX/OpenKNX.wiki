@@ -312,7 +312,7 @@ Eine OpenKNX Applicationen besteht aus einer Produktdatenbank (knxprod) sowie ei
 | <b>Busspannungsversorgung</b>
 | In Entwicklung
 | [https://github.com/OpenKNX/OAM-BusPowerSupply OAM-BusPowerSupply]
-| (in Arbeit)
+| [https://www.ab-smarthouse.com/produkt/openknx-busspannungsversorgung-1280-ma-6-te-diagnose-redundant/ Busspannungsversorgung 1280 mA]
 |-
 | colspan="4" |Busstromversorgung 1280 mA in 6 TE, optional auch redundant.
 
@@ -333,6 +333,33 @@ Eine OpenKNX Applicationen besteht aus einer Produktdatenbank (knxprod) sowie ei
 | (in Arbeit)
 |-
 | colspan="4" |Leckage-Sensor zur Früherkennung von Wasserschäden.
+
+|-
+| rowspan="2" | 0xA60B
+| <b>Tischlampe</b>
+| In Entwicklung
+| [https://github.com/OpenKNX/OAM-DeskLamp OAM-DeskLamp]
+| (in Arbeit)
+|-
+| colspan="4" |Tischlampe tunable-white mit lokaler Bedienung.
+
+|-
+| rowspan="2" | 0xA60C
+| <b>Wassersteuerung</b>
+| In Entwicklung
+| [https://github.com/OpenKNX/OAM-WaterControl OAM-WaterControl]
+| (in Arbeit)
+|-
+| colspan="4" |Wassersteuerung für Bad/Dusche/Waschbecken.
+
+|-
+| rowspan="2" | 0xA60D
+| <b>Steuerung für Kaffeemaschine</b>
+| In Entwicklung
+| [https://github.com/OpenKNX/OAM-CoffeeMachineControl OAM-CoffeeMachineControl]
+| (in Arbeit)
+|-
+| colspan="4" |Remote-Steuerung für Sage Kaffeemaschinen.
 
 
 <!-- ############################## cornelius-koepp 0xAC ############################## -->
