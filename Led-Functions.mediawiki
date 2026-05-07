@@ -31,6 +31,6 @@ List of reserved Ranges
 | 510-599 
 | thewhobox
 ||-
-| 600-699 
+| 600-799 
 | OFM-BinaryInput
 |}
