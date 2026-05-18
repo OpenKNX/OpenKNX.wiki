@@ -144,7 +144,8 @@ This list is not yet complete! Please contribute, at least with your own modules
 | . || . || ? || ? || - || ? || (!) W90 || ? || ?
 |-
 | . || . || ? || ? || - || ? || WIRE || ? || ?
-
+|-
+| OFM || LightManager || Lichtsteuerung u.A. abhängig von Tageszeit || ? || - || ? || LMG || DEV || [https://github.com/estebanri87/ estebanri87]
 
 |}
 
