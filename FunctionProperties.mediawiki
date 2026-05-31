@@ -159,4 +159,8 @@ Ausgenommen davon sind das FileTransferModule, sowie das Dali-GW.
 | OFM-Nuki
 | Bluetooth Pairing
 
+|-
+| 10
+| OFM-IOHomeControl
+| Kommandos für Pairing und Status
 |}
