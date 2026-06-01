@@ -163,4 +163,9 @@ Ausgenommen davon sind das FileTransferModule, sowie das Dali-GW.
 | 10
 | OFM-IOHomeControl
 | Kommandos für Pairing und Status
+
+|-
+| 11
+| OAM-NeoPixel
+| Kommandos für Hardware Erkennung, Szenen sync/export, Segment sync/export
 |}
