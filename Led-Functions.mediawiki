@@ -19,7 +19,7 @@ List of reserved Ranges
 | 200-219
 | SML (traxanos)
 |-
-| 220-249 
+| 220-299 
 | Wireless MBus (traxanos)
 |-
 | 300-399
