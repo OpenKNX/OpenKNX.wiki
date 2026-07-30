@@ -17,10 +17,10 @@ List of reserved Ranges
 | (Waldemar)
 |-
 | 200-219
-| SML
+| SML (traxanos)
 |-
 | 220-249 
-| OFM-WirelessMBus
+| Wireless MBus (traxanos)
 |-
 | 300-399
 | WeatherWN90LP
