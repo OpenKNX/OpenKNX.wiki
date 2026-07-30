@@ -16,8 +16,11 @@ List of reserved Ranges
 | 110-199
 | (Waldemar)
 |-
-| 200-299
+| 200-219
 | SML
+|-
+| 220-249 
+| OFM-WirelessMBus
 |-
 | 300-399
 | WeatherWN90LP
@@ -27,10 +30,11 @@ List of reserved Ranges
 |-
 | 500-509 
 | Dali
-||-
+|-
 | 510-599 
 | thewhobox
-||-
+|-
 | 600-799 
 | OFM-BinaryInput
+|-
 |}
