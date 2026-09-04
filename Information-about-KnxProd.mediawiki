@@ -15,7 +15,7 @@ Wir haben uns auf die Nutzung des Bereiches 0xA000 to 0xAFFF geeinigt:
 <tr><td>0xA200 to 0xA2FF</td><td>41472 to 41727</td><td><a href="https://github.com/Smart-MF">Masifi</a></td></tr>
 <tr><td>0xA300 to 0xA3FF</td><td>41728 to 41983</td><td><a href="https://github.com/traxanos">traxanos</a></td></tr>
 <tr><td>0xA400 to 0xA4FF</td><td>41984 to 42239</td><td><a href="https://github.com/thewhobox">thewhobox</a></td></tr>
-<tr><td>0xA500 to 0xA5FF</td><td>42240 to 42495</td><td>damic</td></tr>
+<tr><td>0xA500 to 0xA5FF</td><td>42240 to 42495</td><td> <a href="https://github.com/GeminiServer">GeminiServer</a></td></tr>
 <tr><td>0xA600 to 0xA60F</td><td>42496 to 42512</td><td>ab-tools</td></tr>
 <tr><td>0xAC00 to 0xACFF</td><td>44032 to 44287</td><td><a href="https://github.com/cornelius-koepp">cornelius-koepp</a></td></tr>
 <tr><td>0xAD00 to 0xADFF</td><td>44288 to 44543</td><td>Single ID Space</td></tr>
