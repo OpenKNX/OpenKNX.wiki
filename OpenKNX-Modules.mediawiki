@@ -146,7 +146,8 @@ This list is not yet complete! Please contribute, at least with your own modules
 | . || . || ? || ? || - || ? || WIRE || ? || ?
 |-
 | OFM || LightManager || Lichtsteuerung u.A. abhängig von Tageszeit || ? || - || ? || LMG || DEV || [https://github.com/estebanri87/ estebanri87]
-
+|-
+| OFM || Irregation || Ermittelt Bewässerungsbedarf || X || - || ? || IRR || DEV || [https://github.com/muletto42/ muletto42]
 |}
 
 1) Keine offizielle Release verfügbar (eigenes Build ist notwendig), aber das Modul wurde bereits mit ESP32 getestet.
