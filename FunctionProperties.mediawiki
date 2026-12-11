@@ -178,4 +178,9 @@ Ausgenommen davon sind das FileTransferModule, sowie das Dali-GW.
 | 12
 | OFM-FunctionBlocks
 | Kommandos für die Funktionsblöcke
+
+|-
+| 13
+| OFM-DBusGateway
+| Kommandos für das D-Bus-Gateway
 |}
