@@ -32,6 +32,11 @@ Ausgenommen davon sind das FileTransferModule, sowie das Dali-GW.
 | APDU aware wrapper
 | Invokes any functionProperty by splitting all telegrams into APDU‑compliant packets
 
+|-
+| 4
+| Hardware-Profil
+| OGM-HardwareConfig: Geräteabfrage „Vom Gerät lesen“ (HW-ID, Fähigkeiten, Werte)
+
 
 <!-- ############################## ObjectIndex 0x9F (159) ############################## -->
 |-
@@ -168,4 +173,9 @@ Ausgenommen davon sind das FileTransferModule, sowie das Dali-GW.
 | 11
 | OAM-NeoPixel
 | Kommandos für Hardware Erkennung, Szenen sync/export, Segment sync/export
+
+|-
+| 12
+| OFM-FunctionBlocks
+| Kommandos für die Funktionsblöcke
 |}
