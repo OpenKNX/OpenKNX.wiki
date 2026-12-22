@@ -183,4 +183,9 @@ Ausgenommen davon sind das FileTransferModule, sowie das Dali-GW.
 | 13
 | OFM-DBusGateway
 | Kommandos für das D-Bus-Gateway
+
+|-
+| 20
+| OFM-Alexa
+| Echo-Geräte aus dem Amazon-Konto lesen (Gerätesuche starten, Stand abfragen, Gerät n lesen)
 |}
